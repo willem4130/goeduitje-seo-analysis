@@ -1,13 +1,140 @@
 {
-  "buildCommand": "python3 generate_static_social_overview.py",
-  "outputDirectory": ".",
-  "installCommand": "echo 'No dependencies to install'",
-  "framework": null,
+  "version": 2,
+  "name": "goeduitje-social-analysis",
   "public": true,
+  "github": {
+    "silent": true
+  },
+  "build": {
+    "env": {
+      "ENABLE_EXPERIMENTAL_COREPACK": "1",
+      "NODE_ENV": "production",
+      "CI": "true"
+    }
+  },
+  "buildCommand": "set -e && python3 generate_static_social_overview.py && cd content-calendar/frontend && npm ci && npm run build",
+  "outputDirectory": ".",
+  "installCommand": "cd content-calendar/frontend && npm ci --prefer-offline --no-audit",
+  "framework": null,
+  "functions": {
+    "content-calendar/frontend/api/**/*.js": {
+      "runtime": "nodejs18.x"
+    }
+  },
   "rewrites": [
     {
-      "source": "/",
-      "destination": "/index.html"
+      "source": "/calendar/(.*)",
+      "destination": "/content-calendar/frontend/$1"
+    },
+    {
+      "source": "/dashboard/(.*)",
+      "destination": "/content-calendar/frontend/$1"
+    },
+    {
+      "source": "/api/calendar/(.*)",
+      "destination": "/content-calendar/frontend/api/$1"
+    },
+    {
+      "source": "/api/optimization/(.*)",
+      "destination": "/api/optimization/$1"
+    },
+    {
+      "source": "/api/social/(.*)",
+      "destination": "/api/social/$1"
+    },
+    {
+      "source": "/api/(.*)",
+      "destination": "/content-calendar/frontend/api/$1"
     }
-  ]
+  ],
+  "redirects": [
+    {
+      "source": "/calendar",
+      "destination": "/content-calendar/frontend",
+      "permanent": false
+    },
+    {
+      "source": "/dashboard",
+      "destination": "/content-calendar/frontend",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "https://goeduitje-social-analysis.vercel.app"
+        },
+        {
+          "key": "Access-Control-Allow-Methods",
+          "value": "GET, POST, PUT, DELETE, OPTIONS"
+        },
+        {
+          "key": "Access-Control-Allow-Headers",
+          "value": "X-Requested-With, Content-Type, Authorization"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "src": "/favicon.ico",
+      "dest": "/assets/favicon.ico"
+    },
+    {
+      "src": "/static/(.*)",
+      "dest": "/static-reports/$1"
+    },
+    {
+      "src": "/reports/(.*)",
+      "dest": "/static-reports/$1"
+    },
+    {
+      "src": "/(facebook-content-strategy|linkedin-content-tips|instagram-content-tips|social-posts-overview)\\.html",
+      "dest": "/$1.html",
+      "headers": {
+        "Cache-Control": "s-maxage=86400"
+      }
+    },
+    {
+      "src": "/(.*\\.(css|js|png|jpg|jpeg|gif|ico|svg))",
+      "dest": "/$1",
+      "headers": {
+        "Cache-Control": "s-maxage=31536000, immutable"
+      }
+    },
+    {
+      "src": "/calendar/(.*)",
+      "dest": "/content-calendar/frontend/$1"
+    },
+    {
+      "src": "/dashboard/(.*)",
+      "dest": "/content-calendar/frontend/$1"
+    },
+    {
+      "src": "/api/(.*)",
+      "dest": "/content-calendar/frontend/api/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ],
+  "cleanUrls": false,
+  "trailingSlash": false
 }

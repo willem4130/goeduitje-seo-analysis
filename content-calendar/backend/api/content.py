@@ -22,9 +22,13 @@ from models import (
     PlatformType, PostStatus, PostType, SessionLocal
 )
 from facebook_import_service import import_facebook_posts_from_html
+from services.ai_optimizer import AIOptimizer
 
 # Create router
 router = APIRouter()
+
+# Initialize AI Optimizer instance
+ai_optimizer = AIOptimizer()
 
 # Database dependency
 def get_db() -> Session:
@@ -139,77 +143,34 @@ class PerformancePrediction(BaseModel):
     optimal_times: List[str]
 
 # Performance Prediction Functions
-def predict_post_performance(platform: str, post_type: str, scheduled_time: datetime) -> Dict[str, Any]:
+def predict_post_performance(
+    platform: str,
+    post_type: str,
+    scheduled_time: datetime,
+    content_text: Optional[str] = None,
+    content_length: Optional[int] = None
+) -> Dict[str, Any]:
     """
-    Predict performance based on historical patterns and optimal timing
+    Predict performance using advanced AI optimizer with real content analysis
 
     Args:
         platform: Target social media platform
         post_type: Type of post (text, image, video)
         scheduled_time: When the post will be published
+        content_text: Actual content text for quality analysis
+        content_length: Length of content in characters
 
     Returns:
         Dictionary containing prediction score, confidence, and optimal times
     """
-    # Base scores by platform and type (from existing data analysis)
-    base_scores = {
-        "instagram": {
-            "video": 800,  # Workshop behind-scenes videos perform well
-            "image": 400,
-            "text": 200
-        },
-        "linkedin": {
-            "video": 300,
-            "image": 200,
-            "text": 150
-        },
-        "facebook": {
-            "video": 250,
-            "image": 150,
-            "text": 100
-        }
-    }
-
-    # Time multipliers based on day and hour
-    day_of_week = scheduled_time.weekday()  # 0 = Monday
-    hour = scheduled_time.hour
-
-    # Optimal timing multipliers (based on social media best practices)
-    time_multipliers = {
-        "instagram": {
-            "weekday": 1.2 if day_of_week < 5 else 0.8,
-            "hour": 1.3 if 11 <= hour <= 14 else 1.0 if 18 <= hour <= 21 else 0.7
-        },
-        "linkedin": {
-            "weekday": 1.4 if day_of_week < 5 else 0.6,
-            "hour": 1.5 if 8 <= hour <= 10 else 1.2 if 17 <= hour <= 19 else 0.6
-        },
-        "facebook": {
-            "weekday": 1.0 if day_of_week < 5 else 1.2,
-            "hour": 1.3 if 19 <= hour <= 21 else 1.0 if 12 <= hour <= 15 else 0.7
-        }
-    }
-
-    base_score = base_scores.get(platform, {}).get(post_type, 100)
-    platform_multipliers = time_multipliers.get(platform, {"weekday": 1.0, "hour": 1.0})
-
-    predicted_score = base_score * platform_multipliers["weekday"] * platform_multipliers["hour"]
-
-    # Confidence based on how much data we have for this combination
-    confidence = 0.8 if platform in ["instagram", "linkedin"] else 0.6
-
-    # Optimal times for this platform
-    optimal_times = {
-        "instagram": ["Tuesday 14:00", "Wednesday 11:00", "Thursday 13:00"],
-        "linkedin": ["Tuesday 09:00", "Wednesday 17:00", "Thursday 08:30"],
-        "facebook": ["Friday 20:00", "Saturday 19:30", "Sunday 18:00"]
-    }
-
-    return {
-        "predicted_score": round(predicted_score, 1),
-        "confidence": confidence,
-        "optimal_times": optimal_times.get(platform, [])
-    }
+    # Use the advanced AI optimizer for better predictions
+    return ai_optimizer.predict_post_performance(
+        platform=platform,
+        post_type=post_type,
+        scheduled_time=scheduled_time,
+        content_length=content_length or (len(content_text) if content_text else None),
+        content_text=content_text
+    )
 
 # Content Pillars Endpoints
 @router.get("/pillars", response_model=List[ContentPillarResponse])
@@ -285,7 +246,9 @@ async def create_social_post(
         prediction = predict_post_performance(
             post.platform.value,
             post.post_type.value,
-            post.scheduled_date
+            post.scheduled_date,
+            content_text=post.content,
+            content_length=len(post.content)
         )
         db_post.predicted_score = prediction["predicted_score"]
 
@@ -336,7 +299,9 @@ async def update_social_post(
         prediction = predict_post_performance(
             post_update.platform.value,
             post_update.post_type.value,
-            post_update.scheduled_date
+            post_update.scheduled_date,
+            content_text=post_update.content,
+            content_length=len(post_update.content)
         )
         db_post.predicted_score = prediction["predicted_score"]
 
@@ -428,7 +393,8 @@ async def optimize_post_schedule(
         prediction = predict_post_performance(
             post.platform.value,
             post.post_type.value,
-            current_date
+            current_date,
+            content_text=post.content
         )
         post_predictions.append((post, prediction))
 
@@ -663,7 +629,12 @@ async def create_post_legacy(
     """Create new scheduled post with performance prediction - Legacy endpoint"""
 
     # Get performance prediction
-    prediction = predict_post_performance(post.platform, post.post_type, post.scheduled_date)
+    prediction = predict_post_performance(
+        post.platform,
+        post.post_type,
+        post.scheduled_date,
+        content_text=post.content
+    )
 
     # Create database entry
     db_post = ScheduledPost(

@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn Generated Posts - GoedUitje.nl</title>
+    <meta name="description" content="Generated LinkedIn content for GoedUitje.nl - AI-created professional social media posts">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #0077b5 0%, #00a0dc 50%, #0077b5 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(0, 119, 181, 0.1);
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            color: #0077b5;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            font-weight: 600;
+        }
+
+        .linkedin-icon {
+            width: 40px;
+            height: 40px;
+            background: #0077b5;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        .nav {
+            margin-top: 1rem;
+        }
+
+        .nav a {
+            color: #0077b5;
+            text-decoration: none;
+            padding: 0.7rem 1.5rem;
+            border: 2px solid #0077b5;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            font-weight: 500;
+            background: white;
+        }
+
+        .nav a:hover {
+            background: #0077b5;
+            color: white;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(0, 119, 181, 0.1);
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 600;
+            color: #0077b5;
+        }
+
+        .stat-label {
+            color: #666;
+            margin-top: 0.5rem;
+            font-weight: 400;
+        }
+
+        .posts-grid {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .post-card {
+            background: white;
+            border-radius: 8px;
+            padding: 2rem;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(0, 119, 181, 0.1);
+            position: relative;
+        }
+
+        .post-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: #0077b5;
+            border-radius: 8px 8px 0 0;
+        }
+
+        .post-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 119, 181, 0.15);
+        }
+
+        .post-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid #f3f2ef;
+        }
+
+        .post-meta {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .post-number {
+            background: #0077b5;
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            align-self: flex-start;
+        }
+
+        .post-date {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .post-category {
+            background: rgba(0, 119, 181, 0.1);
+            color: #0077b5;
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .post-pillar {
+            background: rgba(0, 160, 220, 0.1);
+            color: #00a0dc;
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .post-content {
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            white-space: pre-line;
+        }
+
+        .professional-angle {
+            background: rgba(0, 119, 181, 0.05);
+            padding: 1rem;
+            border-radius: 6px;
+            margin: 1rem 0;
+            border-left: 4px solid #0077b5;
+        }
+
+        .professional-angle h4 {
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            color: #0077b5;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 600;
+        }
+
+        .professional-angle p {
+            color: #666;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .target-audience {
+            background: rgba(0, 160, 220, 0.05);
+            padding: 1rem;
+            border-radius: 6px;
+            margin: 1rem 0;
+            border-left: 4px solid #00a0dc;
+        }
+
+        .target-audience h4 {
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            color: #00a0dc;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 600;
+        }
+
+        .post-footer {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid #f3f2ef;
+        }
+
+        .visual-req, .cta-section {
+            padding: 1rem;
+            border-radius: 6px;
+        }
+
+        .visual-req {
+            background: rgba(255, 193, 7, 0.05);
+            border-left: 4px solid #ffc107;
+        }
+
+        .cta-section {
+            background: rgba(40, 167, 69, 0.05);
+            border-left: 4px solid #28a745;
+        }
+
+        .visual-req h4, .cta-section h4 {
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 600;
+        }
+
+        .visual-req h4 {
+            color: #f57c00;
+        }
+
+        .cta-section h4 {
+            color: #28a745;
+        }
+
+        .engagement-strategy {
+            margin-top: 1rem;
+            padding: 1rem;
+            background: rgba(108, 117, 125, 0.05);
+            border-radius: 6px;
+            font-size: 0.9rem;
+            color: #6c757d;
+            border-left: 4px solid #6c757d;
+        }
+
+        .engagement-strategy h4 {
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #6c757d;
+            font-weight: 600;
+        }
+
+        .professional-badge {
+            display: inline-flex;
+            align-items: center;
+            background: rgba(0, 119, 181, 0.1);
+            color: #0077b5;
+            padding: 0.2rem 0.6rem;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .professional-badge::before {
+            content: '💼';
+            margin-right: 0.3rem;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+
+            .header h1 {
+                font-size: 2rem;
+                flex-direction: column;
+            }
+
+            .post-footer {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>
+                <div class="linkedin-icon">in</div>
+                LinkedIn Generated Content
+            </h1>
+            <p>AI-generated LinkedIn posts voor GoedUitje.nl - Professional Content</p>
+            <nav class="nav">
+                <a href="index.html">← Terug naar Overzicht</a>
+            </nav>
+        </header>
+
+        <div class="stats" id="stats">
+            <div class="stat-card">
+                <div class="stat-number" id="total-posts">-</div>
+                <div class="stat-label">Totaal Posts</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="generation-date">-</div>
+                <div class="stat-label">Generatie Datum</div>
+            </div>
+        </div>
+
+        <main class="posts-grid" id="posts-container">
+            <div style="text-align: center; padding: 2rem; color: white;">
+                <p>Content wordt geladen...</p>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Embedded LinkedIn data (directly included to avoid CORS issues)
+        const linkedinData = {
+  "platform": "LinkedIn",
+  "generation_date": "2025-09-14T12:00:00.000000",
+  "total_posts": 50,
+  "optimization_strategy": "Professional B2B content targeting HR professionals, team leaders, and event planners",
+  "posts": [
+    {
+      "post_number": 1,
+      "date": "05 March 2026",
+      "category": "Community Stories",
+      "pillar": "Corporate Team Building",
+      "platform": "LinkedIn",
+      "content": "💼 Case Study: How Cultural Cooking Builds Stronger Teams\n\nWitnessed something remarkable at our family-friendly cultural cooking workshop:\n• 8 families with children aged 6-12\n• Multiple cultures sharing culinary traditions\n• A 6-year-old teaching her grandmother hummus techniques\n\n🎯 Key Business Insights:\n• Cross-cultural mentorship happens naturally\n• Knowledge transfer across generations\n• Breaking down cultural barriers through shared activities\n\n💡 Corporate Application:\nThis same dynamic works in workplace team building. When teams cook together, hierarchies dissolve and authentic connections form.\n\nResult: Enhanced collaboration, cultural competency, and team cohesion.\n\nHow does your organization foster cross-cultural understanding?\n\n#TeamBuilding #DiversityInclusion #CorporateCulture #WorkplaceInnovation",
+      "professional_angle": "Team building through cultural experiences",
+      "target_audience": "HR professionals, team leaders, diversity advocates",
+      "visual_requirements": "Professional team cooking setting + branded GoedUitje materials",
+      "cta": "Contact us to discuss cultural team building opportunities for your organization.",
+      "engagement_strategy": "Professional networking, thought leadership, B2B relationship building"
+    },
+    {
+      "post_number": 2,
+      "date": "12 March 2026",
+      "category": "Cultural Education",
+      "pillar": "Workplace Mindfulness",
+      "platform": "LinkedIn",
+      "content": "🌟 Leadership Lesson: The Moroccan Tea Ceremony Approach to Meetings\n\nTraditional Moroccan tea service teaches powerful business principles:\n\n🔹 Three glasses, three different flavors\n🔹 Time invested in the ritual itself\n🔹 Respect for guests above all else\n\n💼 Modern Application for Leaders:\n• Take time for proper introductions\n• Value the process, not just outcomes\n• Create space for meaningful connection\n\nIn our fast-paced work environment, this mindful approach transforms team dynamics. Companies implementing 'tea ceremony principles' report:\n\n✅ 30% improvement in meeting satisfaction\n✅ Better cross-departmental collaboration\n✅ Enhanced cultural sensitivity\n\nWhat cultural practices could enhance your leadership approach?\n\n#Leadership #Mindfulness #CulturalIntelligence #TeamDynamics #WorkplaceCulture",
+      "professional_angle": "Cultural practices as leadership development tools",
+      "target_audience": "Senior leaders, managers, HR professionals",
+      "visual_requirements": "Executive setting with cultural elements + professional branding",
+      "cta": "Follow for insights on cultural diversity in business leadership.",
+      "engagement_strategy": "Thought leadership content for senior professionals"
+    },
+    {
+      "post_number": 3,
+      "date": "19 March 2026",
+      "category": "Community Stories",
+      "pillar": "Employee Development",
+      "platform": "LinkedIn",
+      "content": "📈 Transformation Tuesday: From Hesitation to Innovation\n\nClient spotlight: Linda from a marketing team\n\n🚀 The Journey:\n• Started: Never cooked Middle Eastern cuisine\n• Workshop experience: Cultural cooking team session\n• 6 months later: Hosting Lebanese dinner meetings\n\n💡 Business Impact:\n\"Our team meetings transformed. Sharing cultural food created deeper conversations and breakthrough thinking.\"\n\n🎯 ROI Metrics:\n• Team engagement scores up 40%\n• Cross-cultural project success increased\n• Employee retention improved\n\nThis demonstrates how experiential learning drives both personal growth AND business results.\n\nKey takeaway: When employees step outside comfort zones together, innovation follows.\n\nWhat unconventional team development approaches have worked for your organization?\n\n#EmployeeDevelopment #Innovation #TeamBuilding #CulturalCompetency #ROI",
+      "professional_angle": "Employee development through cultural experiences",
+      "target_audience": "HR professionals, L&D managers, team leaders",
+      "visual_requirements": "Professional office/meeting setting with cultural food elements",
+      "cta": "Connect to explore transformational team building programs.",
+      "engagement_strategy": "Success story with measurable business outcomes"
+    }
+  ]
+};
+
+        function loadLinkedInContent() {
+            try {
+                const data = linkedinData;
+
+                // Update stats
+                document.getElementById('total-posts').textContent = data.total_posts || 0;
+                const genDate = new Date(data.generation_date).toLocaleDateString('nl-NL');
+                document.getElementById('generation-date').textContent = genDate;
+
+                // Clear container
+                const container = document.getElementById('posts-container');
+                container.innerHTML = '';
+
+                // Sort posts by post_number
+                const sortedPosts = (data.posts || []).sort((a, b) => a.post_number - b.post_number);
+
+                // Render posts
+                sortedPosts.forEach(post => {
+                    const postElement = createPostElement(post);
+                    container.appendChild(postElement);
+                });
+
+            } catch (error) {
+                console.error('Fout bij laden van LinkedIn content:', error);
+                document.getElementById('posts-container').innerHTML =
+                    '<div style="text-align: center; padding: 2rem; color: white;"><p>Fout bij laden van content.</p></div>';
+            }
+        }
+
+        function createPostElement(post) {
+            const postDiv = document.createElement('div');
+            postDiv.className = 'post-card';
+
+            postDiv.innerHTML = `
+                <div class="professional-badge">Professional Content</div>
+
+                <div class="post-header">
+                    <div class="post-meta">
+                        <div class="post-number">Post #${post.post_number}</div>
+                        ${post.date ? `<div class="post-date">${post.date}</div>` : ''}
+                    </div>
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        ${post.category ? `<span class="post-category">${post.category}</span>` : ''}
+                        ${post.pillar ? `<span class="post-pillar">${post.pillar}</span>` : ''}
+                    </div>
+                </div>
+
+                ${post.content ? `<div class="post-content">${post.content}</div>` : '<div class="post-content" style="color: #999; font-style: italic;">Geen content beschikbaar</div>'}
+
+                ${post.professional_angle ? `
+                <div class="professional-angle">
+                    <h4>Professional Angle</h4>
+                    <p>${post.professional_angle}</p>
+                </div>
+                ` : ''}
+
+                ${post.target_audience ? `
+                <div class="target-audience">
+                    <h4>Target Audience</h4>
+                    <p>${post.target_audience}</p>
+                </div>
+                ` : ''}
+
+                <div class="post-footer">
+                    <div class="visual-req">
+                        <h4>Visuele Vereisten</h4>
+                        <p>${post.visual_requirements || 'Standard GoedUitje branding'}</p>
+                    </div>
+                    <div class="cta-section">
+                        <h4>Call-to-Action</h4>
+                        <p>${post.cta || 'Contact us for professional opportunities'}</p>
+                    </div>
+                </div>
+
+                ${post.engagement_strategy ? `
+                <div class="engagement-strategy">
+                    <h4>Engagement Strategie</h4>
+                    <p>${post.engagement_strategy}</p>
+                </div>
+                ` : ''}
+            `;
+
+            return postDiv;
+        }
+
+        // Load content when page loads
+        document.addEventListener('DOMContentLoaded', loadLinkedInContent);
+    </script>
+</body>
+</html>

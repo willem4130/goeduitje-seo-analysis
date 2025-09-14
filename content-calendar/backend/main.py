@@ -1,51 +1,85 @@
 from fastapi import FastAPI, HTTPException, Depends
 from fastapi.middleware.cors import CORSMiddleware
-from sqlalchemy import create_engine, Column, Integer, String, DateTime, Float, Text
-from sqlalchemy.orm import declarative_base
-from sqlalchemy.orm import sessionmaker, Session
+from sqlalchemy.orm import Session
 from pydantic import BaseModel
 from datetime import datetime, timedelta
 import json
 import os
 from typing import List, Optional
 import sqlite3
+from models import (
+    ContentPillar, SocialPost, PlatformOptimization, ScheduledPost,
+    PlatformType, PostStatus, PostType, SessionLocal, create_all_tables
+)
+from facebook_import_service import import_facebook_posts_from_html
 
-app = FastAPI(title="Content Calendar API", version="1.0.0")
+# Import modular API routes
+from api import api_router
+from api.content import predict_post_performance
 
-# CORS middleware for Next.js frontend
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://localhost:3001"],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
+app = FastAPI(
+    title="Content Calendar API",
+    version="1.0.0",
+    description="Comprehensive social media content management and scheduling platform",
+    docs_url="/docs",
+    redoc_url="/redoc"
 )
 
-# Database setup
-SQLALCHEMY_DATABASE_URL = "sqlite:///./content_calendar.db"
-engine = create_engine(SQLALCHEMY_DATABASE_URL, connect_args={"check_same_thread": False})
-SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)
-Base = declarative_base()
+# CORS middleware for Next.js frontend and static HTML
+# Secure origin configuration - NO WILDCARDS IN PRODUCTION
+if os.getenv("NODE_ENV", "development") == "production":
+    ALLOWED_ORIGINS = [
+        # Production origins only
+        "https://goeduitje-social-analysis.vercel.app",
+        "https://social.goeduitje.com",  # Custom domain if configured
+    ]
+else:
+    ALLOWED_ORIGINS = [
+        # Development origins
+        "http://localhost:3000",
+        "http://localhost:3001",
+        "http://localhost:3002",
+        "http://localhost:3003",  # Frontend is running on 3003
+        "http://localhost:8888",  # Standardized development port
+        "http://127.0.0.1:3000",
+        "http://127.0.0.1:3001",
+        "http://127.0.0.1:3002",
+        "http://127.0.0.1:3003",
+        "http://127.0.0.1:8888",
+    ]
 
-# Database Models
-class ScheduledPost(Base):
-    __tablename__ = "scheduled_posts"
+allowed_origins = ALLOWED_ORIGINS
 
-    id = Column(Integer, primary_key=True, index=True)
-    title = Column(String(200), nullable=False)
-    content = Column(Text, nullable=False)
-    platform = Column(String(50), nullable=False)  # instagram, linkedin, facebook
-    post_type = Column(String(50), nullable=False)  # image, video, text
-    scheduled_date = Column(DateTime, nullable=False)
-    predicted_score = Column(Float, default=0.0)
-    actual_score = Column(Float, nullable=True)
-    status = Column(String(20), default="scheduled")  # scheduled, published, cancelled
-    hashtags = Column(Text, nullable=True)
-    media_url = Column(String(500), nullable=True)
-    created_at = Column(DateTime, default=datetime.utcnow)
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=allowed_origins,
+    allow_credentials=True,
+    allow_methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    allow_headers=[
+        "Accept",
+        "Accept-Language",
+        "Content-Language",
+        "Content-Type",
+        "Authorization",
+        "X-Requested-With",
+        "X-CSRF-Token",
+    ],
+    expose_headers=["X-Total-Count", "X-Page-Count"],
+)
 
-# Pydantic models for API
+# Database dependency
+def get_db() -> Session:
+    """Database session dependency for FastAPI endpoints"""
+    db = SessionLocal()
+    try:
+        yield db
+    finally:
+        db.close()
+
+# Legacy Pydantic Models for Backward Compatibility
+# These are kept in main.py for legacy endpoints
 class PostCreate(BaseModel):
+    """Legacy post creation model for backward compatibility"""
     title: str
     content: str
     platform: str
@@ -55,6 +89,7 @@ class PostCreate(BaseModel):
     media_url: Optional[str] = None
 
 class PostResponse(BaseModel):
+    """Legacy post response model for backward compatibility"""
     id: int
     title: str
     content: str
@@ -69,6 +104,7 @@ class PostResponse(BaseModel):
     created_at: datetime
 
 class PerformancePrediction(BaseModel):
+    """Performance prediction model for legacy endpoints"""
     platform: str
     post_type: str
     scheduled_time: datetime
@@ -76,112 +112,54 @@ class PerformancePrediction(BaseModel):
     confidence: float
     optimal_times: List[str]
 
-# Create tables
-Base.metadata.create_all(bind=engine)
-
-# Database dependency
-def get_db():
-    db = SessionLocal()
-    try:
-        yield db
-    finally:
-        db.close()
-
-# Performance prediction logic using existing scoring system
+# Legacy scoring functions kept for backward compatibility
 def calculate_instagram_score(likes: int, comments: int, video_views: int = 0, video_plays: int = 0) -> float:
-    """Original Instagram scoring from existing system"""
+    """Original Instagram scoring from existing system - Legacy function"""
     return (likes * 1) + (comments * 5) + (video_views * 0.1) + (video_plays * 0.5)
 
 def calculate_linkedin_score(likes: int, total_reactions: int, comments: int, shares: int) -> float:
-    """Original LinkedIn scoring from existing system"""
+    """Original LinkedIn scoring from existing system - Legacy function"""
     return (likes * 2) + (total_reactions * 2) + (comments * 10) + (shares * 15)
 
-def predict_post_performance(platform: str, post_type: str, scheduled_time: datetime) -> dict:
-    """Predict performance based on historical patterns"""
+# Include modular API routes
+app.include_router(api_router)
 
-    # Base scores by platform and type (from existing data analysis)
-    base_scores = {
-        "instagram": {
-            "video": 800,  # Workshop behind-scenes videos perform well
-            "image": 400,
-            "text": 200
-        },
-        "linkedin": {
-            "video": 300,
-            "image": 200,
-            "text": 150
-        },
-        "facebook": {
-            "video": 250,
-            "image": 150,
-            "text": 100
-        }
-    }
-
-    # Time multipliers based on day and hour
-    day_of_week = scheduled_time.weekday()  # 0 = Monday
-    hour = scheduled_time.hour
-
-    # Optimal timing multipliers (based on social media best practices)
-    time_multipliers = {
-        "instagram": {
-            "weekday": 1.2 if day_of_week < 5 else 0.8,
-            "hour": 1.3 if 11 <= hour <= 14 else 1.0 if 18 <= hour <= 21 else 0.7
-        },
-        "linkedin": {
-            "weekday": 1.4 if day_of_week < 5 else 0.6,
-            "hour": 1.5 if 8 <= hour <= 10 else 1.2 if 17 <= hour <= 19 else 0.6
-        },
-        "facebook": {
-            "weekday": 1.0 if day_of_week < 5 else 1.2,
-            "hour": 1.3 if 19 <= hour <= 21 else 1.0 if 12 <= hour <= 15 else 0.7
-        }
-    }
-
-    base_score = base_scores.get(platform, {}).get(post_type, 100)
-    platform_multipliers = time_multipliers.get(platform, {"weekday": 1.0, "hour": 1.0})
-
-    predicted_score = base_score * platform_multipliers["weekday"] * platform_multipliers["hour"]
-
-    # Confidence based on how much data we have for this combination
-    confidence = 0.8 if platform in ["instagram", "linkedin"] else 0.6
-
-    # Optimal times for this platform
-    optimal_times = {
-        "instagram": ["Tuesday 14:00", "Wednesday 11:00", "Thursday 13:00"],
-        "linkedin": ["Tuesday 09:00", "Wednesday 17:00", "Thursday 08:30"],
-        "facebook": ["Friday 20:00", "Saturday 19:30", "Sunday 18:00"]
-    }
-
-    return {
-        "predicted_score": round(predicted_score, 1),
-        "confidence": confidence,
-        "optimal_times": optimal_times.get(platform, [])
-    }
-
-# API Routes
+# Root endpoint
 @app.get("/")
 async def root():
-    return {"message": "Content Calendar API is running"}
+    """Health check and API information endpoint"""
+    return {
+        "message": "Content Calendar API is running",
+        "version": "1.0.0",
+        "docs": "/docs",
+        "api_endpoints": {
+            "social_media": "/api/social",
+            "content_pillars": "/api/social/pillars",
+            "posts": "/api/social/posts",
+            "calendar": "/api/social/calendar",
+            "analytics": "/api/social/analytics",
+            "legacy": "/api/social/legacy"
+        }
+    }
 
+# Legacy endpoints for backward compatibility - these now proxy to the new API structure
 @app.get("/posts", response_model=List[PostResponse])
-async def get_all_posts(db: Session = Depends(get_db)):
-    """Get all scheduled posts"""
+async def get_all_posts_legacy(db: Session = Depends(get_db)):
+    """Get all scheduled posts - Legacy endpoint, redirected to new API"""
     posts = db.query(ScheduledPost).order_by(ScheduledPost.scheduled_date).all()
     return posts
 
 @app.get("/posts/{post_id}", response_model=PostResponse)
-async def get_post(post_id: int, db: Session = Depends(get_db)):
-    """Get specific post by ID"""
+async def get_post_legacy(post_id: int, db: Session = Depends(get_db)):
+    """Get specific post by ID - Legacy endpoint"""
     post = db.query(ScheduledPost).filter(ScheduledPost.id == post_id).first()
     if not post:
         raise HTTPException(status_code=404, detail="Post not found")
     return post
 
 @app.post("/posts", response_model=PostResponse)
-async def create_post(post: PostCreate, db: Session = Depends(get_db)):
-    """Create new scheduled post with performance prediction"""
-
+async def create_post_legacy(post: PostCreate, db: Session = Depends(get_db)):
+    """Create new scheduled post with performance prediction - Legacy endpoint"""
     # Get performance prediction
     prediction = predict_post_performance(post.platform, post.post_type, post.scheduled_date)
 
@@ -204,9 +182,8 @@ async def create_post(post: PostCreate, db: Session = Depends(get_db)):
     return db_post
 
 @app.put("/posts/{post_id}", response_model=PostResponse)
-async def update_post(post_id: int, post: PostCreate, db: Session = Depends(get_db)):
-    """Update existing post and recalculate prediction"""
-
+async def update_post_legacy(post_id: int, post: PostCreate, db: Session = Depends(get_db)):
+    """Update existing post and recalculate prediction - Legacy endpoint"""
     db_post = db.query(ScheduledPost).filter(ScheduledPost.id == post_id).first()
     if not db_post:
         raise HTTPException(status_code=404, detail="Post not found")
@@ -230,9 +207,8 @@ async def update_post(post_id: int, post: PostCreate, db: Session = Depends(get_
     return db_post
 
 @app.delete("/posts/{post_id}")
-async def delete_post(post_id: int, db: Session = Depends(get_db)):
-    """Delete scheduled post"""
-
+async def delete_post_legacy(post_id: int, db: Session = Depends(get_db)):
+    """Delete scheduled post - Legacy endpoint"""
     db_post = db.query(ScheduledPost).filter(ScheduledPost.id == post_id).first()
     if not db_post:
         raise HTTPException(status_code=404, detail="Post not found")
@@ -243,13 +219,12 @@ async def delete_post(post_id: int, db: Session = Depends(get_db)):
     return {"message": "Post deleted successfully"}
 
 @app.post("/predict", response_model=PerformancePrediction)
-async def get_performance_prediction(
+async def get_performance_prediction_legacy(
     platform: str,
     post_type: str,
     scheduled_time: datetime
 ):
-    """Get performance prediction for post parameters"""
-
+    """Get performance prediction for post parameters - Legacy endpoint"""
     prediction = predict_post_performance(platform, post_type, scheduled_time)
 
     return PerformancePrediction(
@@ -262,9 +237,8 @@ async def get_performance_prediction(
     )
 
 @app.get("/analytics/optimal-times/{platform}")
-async def get_optimal_times(platform: str):
-    """Get optimal posting times for platform"""
-
+async def get_optimal_times_legacy(platform: str):
+    """Get optimal posting times for platform - Legacy endpoint"""
     optimal_schedules = {
         "instagram": {
             "best_days": ["Tuesday", "Wednesday", "Thursday"],
@@ -288,6 +262,69 @@ async def get_optimal_times(platform: str):
 
     return optimal_schedules[platform]
 
+# Application startup and shutdown events
+@app.on_event("startup")
+async def startup_event():
+    """Initialize database and default content pillars on application startup"""
+    print("🚀 Starting Content Calendar API...")
+
+    # Create all database tables using modular schema
+    create_all_tables()
+
+    db = SessionLocal()
+
+    try:
+        # Check if pillars already exist
+        existing_pillars = db.query(ContentPillar).count()
+        if existing_pillars > 0:
+            print(f"✅ Found {existing_pillars} existing content pillars")
+            return
+
+        # Default content pillars from Facebook posts
+        default_pillars = [
+            {"name": "Proef de wereld", "color": "#28a745", "description": "Cultural food education and international cuisine"},
+            {"name": "Kijkje in de keuken", "color": "#17a2b8", "description": "Behind-the-scenes cooking and preparation"},
+            {"name": "Behind the scenes", "color": "#795548", "description": "Team and workshop insights"},
+            {"name": "Teamuitje tips", "color": "#dc3545", "description": "Team building and event suggestions"},
+            {"name": "Door onze ogen", "color": "#e91e63", "description": "Personal stories and experiences"},
+            {"name": "Stadsspel snapshot", "color": "#007bff", "description": "City game highlights and moments"},
+            {"name": "Aankondigingen", "color": "#6f42c1", "description": "News and announcements"},
+            {"name": "Impressie van boekingen", "color": "#343a40", "description": "Customer experiences and testimonials"}
+        ]
+
+        for pillar_data in default_pillars:
+            pillar = ContentPillar(**pillar_data)
+            db.add(pillar)
+
+        db.commit()
+        print("✅ Initialized default content pillars")
+        print("🌟 Content Calendar API ready!")
+
+    except Exception as e:
+        print(f"❌ Error initializing database: {e}")
+        db.rollback()
+    finally:
+        db.close()
+
+@app.on_event("shutdown")
+async def shutdown_event():
+    """Clean up resources on application shutdown"""
+    print("👋 Shutting down Content Calendar API...")
+
+# Note: All social media API endpoints have been moved to the /api/social/ namespace
+# and are handled by the modular API router. The endpoints above are legacy endpoints
+# maintained for backward compatibility.
+
+# Application entry point
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=3001)
+    print("🎯 Starting Content Calendar API Server")
+    print("📚 API Documentation: http://localhost:8888/docs")
+    print("🔍 API Explorer: http://localhost:8888/redoc")
+    uvicorn.run(
+        app,
+        host="0.0.0.0",
+        port=8888,
+        reload=True,  # Enable auto-reload in development
+        log_level="info"
+    )

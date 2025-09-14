@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Generated Posts - GoedUitje.nl</title>
+    <meta name="description" content="Generated Facebook content for GoedUitje.nl - AI-created social media posts">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #1877f2 0%, #42a5f5 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            color: #1877f2;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .facebook-icon {
+            width: 40px;
+            height: 40px;
+            background: #1877f2;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        .nav {
+            margin-top: 1rem;
+        }
+
+        .nav a {
+            color: #1877f2;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border: 2px solid #1877f2;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .nav a:hover {
+            background: #1877f2;
+            color: white;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #1877f2;
+        }
+
+        .stat-label {
+            color: #666;
+            margin-top: 0.5rem;
+        }
+
+        .posts-grid {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .post-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .post-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .post-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid #f0f2f5;
+        }
+
+        .post-meta {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .post-number {
+            background: #1877f2;
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            align-self: flex-start;
+        }
+
+        .post-date {
+            color: #65676b;
+            font-size: 0.9rem;
+        }
+
+        .post-category {
+            background: rgba(24, 119, 242, 0.1);
+            color: #1877f2;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .post-pillar {
+            background: rgba(66, 165, 245, 0.1);
+            color: #42a5f5;
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .post-content {
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            white-space: pre-line;
+        }
+
+        .post-footer {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid #f0f2f5;
+        }
+
+        .visual-req, .cta-section {
+            padding: 1rem;
+            border-radius: 10px;
+        }
+
+        .visual-req {
+            background: rgba(255, 193, 7, 0.1);
+            border-left: 4px solid #ffc107;
+        }
+
+        .cta-section {
+            background: rgba(40, 167, 69, 0.1);
+            border-left: 4px solid #28a745;
+        }
+
+        .visual-req h4, .cta-section h4 {
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .visual-req h4 {
+            color: #ff8f00;
+        }
+
+        .cta-section h4 {
+            color: #28a745;
+        }
+
+        .requirements {
+            margin-top: 1rem;
+            padding: 1rem;
+            background: rgba(108, 117, 125, 0.1);
+            border-radius: 8px;
+            font-size: 0.9rem;
+            color: #6c757d;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+
+            .header h1 {
+                font-size: 2rem;
+                flex-direction: column;
+            }
+
+            .post-footer {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>
+                <div class="facebook-icon">f</div>
+                Facebook Generated Content
+            </h1>
+            <p>AI-generated Facebook posts voor GoedUitje.nl</p>
+            <nav class="nav">
+                <a href="index.html">← Terug naar Overzicht</a>
+            </nav>
+        </header>
+
+        <div class="stats" id="stats">
+            <div class="stat-card">
+                <div class="stat-number" id="total-posts">-</div>
+                <div class="stat-label">Totaal Posts</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" id="generation-date">-</div>
+                <div class="stat-label">Generatie Datum</div>
+            </div>
+        </div>
+
+        <main class="posts-grid" id="posts-container">
+            <div style="text-align: center; padding: 2rem; color: white;">
+                <p>Content wordt geladen...</p>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Embedded Facebook data (directly included to avoid CORS issues)
+        const facebookData = {
+  "generation_date": "2025-09-13T15:47:14.097257",
+  "total_posts": 30,
+  "distribution": {
+    "Community Stories": 6,
+    "Cultural Education": 8,
+    "Seasonal": 5,
+    "Behind-Scenes": 5,
+    "Announcements": 1,
+    "Team Building": 2,
+    "Expert Spotlights": 3
+  },
+  "posts": [
+    {
+      "post_number": 21,
+      "date": "05 March 2026",
+      "category": "Community Stories",
+      "pillar": "Impressie boekingen",
+      "content": "🎉 Community Highlight: Kids Cultural Cooking Day\n\nWat een magische avond! 8 families met kinderen 6-12 jaar kwamen samen voor Kindvriendelijke Middle Eastern snacks 🍽️\n\n**Het hoogtepunt:** 6-jarige Emma leerde haar oma hummus maken ✨\n\n**Mooie momenten:**\n👥 Interculturale kindervriendschappen\n📚 Ouders leerden van elkaar\n\nDit is wat community betekent - samen leren, delen en groeien door de universele taal van voedsel! 🌍❤️\n\nOnze GoedUitje familie wordt elke dag sterker. Iedereen die ooit een workshop heeft gevolgd, hoort erbij! 🤗\n\nMis je onze community events? Volg ons voor updates over speciale bijeenkomsten!\n\nTag een GoedUitje vriend die dit zou waarderen! 👇\n\n#GoedUitje #Community #Together #MiddleEasternFood #Nijmegen",
+      "visual_requirements": "Zwarte achtergrond",
+      "cta": "Book je volgende workshop!",
+      "requirements": "Consent geregeld, authentieke ervaringen"
+    },
+    {
+      "post_number": 22,
+      "date": "12 March 2026",
+      "category": "Cultural Education",
+      "pillar": "Door Onze Ogen",
+      "content": "🕌 Traditie Spotlight: Moroccan tea ceremony\n\nThee zetten als gastvrijheidsritueel - een prachtige culturele praktijk die we kunnen leren! 💫\n\nTraditionele elementen:\n🔸 Drie glazen thee drinken\n🔸 Verschillende smaken per glas\n🔸 Respect voor gasten\n\n🌍 **Moderne toepassing:** Mindfulness voor drukke tijden\n\n💡 **De wijsheid:** Tijd nemen voor verbinding\n\nIn Nederland kunnen we deze mooie tradities omarmen en aanpassen aan ons leven. Het gaat om de intentie achter de handeling! ❤️\n\nHeb jij wel eens een culturele traditie ervaren die je raakte? Deel je verhaal! 👇\n\n#GoedUitje #CulturalTraditions #Mindfulness #Community",
+      "visual_requirements": "Roze achtergrond 'Door Onze Ogen'",
+      "cta": "Volg voor meer world-bites",
+      "requirements": "1 feit + 1 toepassing, waardig, geen stereotypering"
+    },
+    {
+      "post_number": 23,
+      "date": "19 March 2026",
+      "category": "Community Stories",
+      "pillar": "Impressie boekingen",
+      "content": "⭐ Verhaal van de week: Linda van de Berg\n\nKwam met vriendinnengroep voor verjaardagsworkshop en wat een transformatie! 🌟\n\n**Voor de workshop:** Had nog nooit Middle Eastern gekookt\n**Na de workshop:** Organiseert nu zelf Lebanese avonden thuis\n\n💬 \"GoedUitje heeft mijn keuken horizon verbreed. Mijn gasten zijn elke keer onder de indruk!\"\n\n🚀 **Het resultaat:** Kookt nu wekelijks Middle Eastern gerechten\n\nDit is waarom we doen wat we doen - voedsel brengt mensen samen en opent nieuwe werelden! 🌍❤️\n\nHeb jij ook een GoedUitje verhaal? We horen het graag! Deel het in de comments of tag ons in je posts! 👇\n\n#GoedUitje #CustomerStory #Transformation #Community #Nijmegen",
+      "visual_requirements": "Zwarte achtergrond",
+      "cta": "Book je volgende workshop!",
+      "requirements": "Consent geregeld, authentieke ervaringen"
+    },
+    {
+      "post_number": 24,
+      "date": "26 March 2026",
+      "category": "Community Stories",
+      "pillar": "Impressie boekingen",
+      "content": "🎯 Success Story: Mark\n\nEen prachtige reis van Van keuken-angst naar confidence in 6 maanden, 4 workshops! 📈\n\n**De mijlpalen:**\n✅ Eerste workshop: kon alleen pasta koken\n✅ Tweede workshop: durfde te experimenteren\n✅ Nu: kookt voor familie en vrienden\n\n🌟 **Waar staan ze nu:** Plant eigen Middle Eastern dinner party\n\n💫 **De transformatie:** Koken werd van stress naar passie\n\nVoedsel heeft de kracht om levens te veranderen. Niet alleen wat we eten, maar hoe we ons verhouden tot koken, cultuur en elkaar! 🤝\n\nBen jij toe aan jouw eigen food transformation? Onze volgende workshop staat open voor nieuwe verhalen! 🚀\n\nWelke kookuitdaging wil jij aangaan? Deel het met ons! 👇\n\n#GoedUitje #SuccessStory #Transformation #Confidence #Community",
+      "visual_requirements": "Zwarte achtergrond",
+      "cta": "Book je volgende workshop!",
+      "requirements": "Consent geregeld, authentieke ervaringen"
+    },
+    {
+      "post_number": 25,
+      "date": "02 April 2026",
+      "category": "Seasonal",
+      "pillar": "Proef de wereld",
+      "content": "🎉 Pasen Fusion Idea: Middle Eastern twist op Paas brunch\n\nWie zegt dat Nederlandse feestdagen alleen Nederlandse gerechten moeten hebben? 🇳🇱🌍\n\n**Ons fusion menu:**\n🧡 Shakshuka met verse kruiden\n🧡 Za'atar bread\n🧡 Rose water fruit salad\n\n**Waarom dit werkt:** Lente vieringen bestaan in alle culturen ❤️\n\n**Perfect voor:** Perfect voor extended familie gatherings 👨‍👩‍👧‍👦\n\nNederland wordt mooier als we tradities delen en mengen. Pasen met een internationaal tintje - dat is het nieuwe Nederland! 🌈\n\nGa jij dit proberen tijdens Pasen? Tag ons in je fusion experimenten! 📸\n\n#GoedUitje #PasenFusion #CulturalMixing #ModernTraditions #Netherlands",
+      "visual_requirements": "Groene achtergrond 'Proef de wereld'",
+      "cta": "Volg voor meer world cooking + teamtips",
+      "requirements": "Hook in 2 sec, 3-5 stappen, tekstoverlays, culturele bron benoemen"
+    },
+    {
+      "post_number": 26,
+      "date": "09 April 2026",
+      "category": "Cultural Education",
+      "pillar": "Door Onze Ogen",
+      "content": "🌍 Wist je dat Za'atar uit Levant region komt?\n\nDeze authentieke ingrediënt heeft een fascinerende geschiedenis! 📚\n\nInteressante feiten:\n✨ Bestaat uit 4 basis ingrediënten: sumak, tijm, sesam, zout\n✨ Elke familie heeft eigen recept\n✨ Wordt gegeten met olijfolie en brood\n\n💡 Culturele wijsheid: In Palestina zeggen ze: 'Za'atar maakt je slim!'\n\nLeer je eigen za'atar blend maken in onze workshop! 👨‍🍳\n\nWelk Middle Eastern ingrediënt wil jij beter leren kennen? Reageer in de comments! 👇\n\n#GoedUitje #MiddleEasternCuisine #CulturalEducation #Nijmegen",
+      "visual_requirements": "Roze achtergrond 'Door Onze Ogen'",
+      "cta": "Volg voor meer world-bites",
+      "requirements": "1 feit + 1 toepassing, waardig, geen stereotypering"
+    },
+    {
+      "post_number": 27,
+      "date": "16 April 2026",
+      "category": "Seasonal",
+      "pillar": "Aankondigingen",
+      "content": "🌟 Special Event: Lente Awakening Workshop\n\nFresh herbs en nieuwe begin - Perfect voor lente energie! 🎯\n\n**Wat maakt dit speciaal:**\n✨ Garden-to-table cooking\n✨ Seasonal menu aangepast aan het weer\n✨ Limited edition workshop\n✨ Extra focus op seizoen ingrediënten\n\nDeze workshops zijn altijd snel uitverkocht omdat we echt inspelen op het seizoen en wat je lichaam nodig heeft! 💚\n\n📅 Data komen binnenkort online\n🎫 Early bird korting voor onze community\n👥 Beperkt aantal plekken\n\nInteresse? Reageer met 🙋‍♀️ of 🙋‍♂️ dan houden we je op de hoogte!\n\n#GoedUitje #SeasonalWorkshop #LimitedEdition #Community #SpecialEvent",
+      "visual_requirements": "Roodpaarse achtergrond",
+      "cta": "Boek nu je plek!",
+      "requirements": "Datum, tijd, locatie, beschikbaarheid"
+    },
+    {
+      "post_number": 28,
+      "date": "23 April 2026",
+      "category": "Cultural Education",
+      "pillar": "Door Onze Ogen",
+      "content": "👨‍🍳 Het geheim van Perfect Hummus volgens Noura!\n\n🔍 **Chef's secret:** IJsblokjes tijdens mixen\n❓ **Waarom werkt dit?** Maakt de hummus extra romig\n\nDe stappen:\n1️⃣ Kikkererwten 24h weken\n2️⃣ Kook met bakingsoda\n3️⃣ Mix met ijsblokjes\n4️⃣ Tahini langzaam toevoegen\n\n💪 Pro tip: Dit kleine detail maakt het verschil tussen 'goed' en 'restaurant-kwaliteit'!\n\nProbeer je dit thuis? Laat ons weten hoe het ging! 📸\n\nIn onze workshops leer je alle chef's secrets van onze expert instructeurs! 🌟\n\n#GoedUitje #ChefSecrets #MiddleEasternCooking #HomeCooking",
+      "visual_requirements": "Roze achtergrond 'Door Onze Ogen'",
+      "cta": "Volg voor meer world-bites",
+      "requirements": "1 feit + 1 toepassing, waardig, geen stereotypering"
+    },
+    {
+      "post_number": 29,
+      "date": "30 April 2026",
+      "category": "Behind-Scenes",
+      "pillar": "Behind the Scenes",
+      "content": "🎬 Behind the Scenes: 48 uur voor workshop dag\n\nJullie zien de magische 3 uur workshop, maar kijk eens wat er allemaal gebeurt vooraf! 👀\n\n**2 dagen voor:**\n🛒 Boodschappen bij onze trusted Middle Eastern suppliers\n📋 Menu final check met instructeurs\n🥄 Spice blends voorbereiden\n\n**1 dag voor:**\n🌿 Verse kruiden sorteren en wassen\n🥖 Broden bakken voor authentieke smaak\n📦 Alle materialen checken en inpakken\n\n**Workshop dag:**\n⏰ 3 uur voor start: Locatie setup\n🔥 2 uur voor start: Kookstations voorbereiden\n👨‍🍳 1 uur voor start: Chef briefing en finale check\n\n**Het resultaat:** Jullie kunnen meteen beginnen met leren en genieten! ✨\n\nQuality heeft geen shortcuts. Elke workshop moet perfect zijn! 💯\n\nWaardeer je deze aandacht voor detail? Laat het ons weten! ❤️\n\n#GoedUitje #BehindTheScenes #Quality #Preparation #AttentionToDetail",
+      "visual_requirements": "Bruine achtergrond 'Binnen bij Goeduitje'",
+      "cta": "Volg voor meer 'building in public'",
+      "requirements": "Situatie → les → next step, concreet voorbeeld"
+    },
+    {
+      "post_number": 30,
+      "date": "07 May 2026",
+      "category": "Behind-Scenes",
+      "pillar": "Behind the Scenes",
+      "content": "🎬 Behind the Scenes: 48 uur voor workshop dag\n\nJullie zien de magische 3 uur workshop, maar kijk eens wat er allemaal gebeurt vooraf! 👀\n\n**2 dagen voor:**\n🛒 Boodschappen bij onze trusted Middle Eastern suppliers\n📋 Menu final check met instructeurs\n🥄 Spice blends voorbereiden\n\n**1 dag voor:**\n🌿 Verse kruiden sorteren en wassen\n🥖 Broden bakken voor authentieke smaak\n📦 Alle materialen checken en inpakken\n\n**Workshop dag:**\n⏰ 3 uur voor start: Locatie setup\n🔥 2 uur voor start: Kookstations voorbereiden\n👨‍🍳 1 uur voor start: Chef briefing en finale check\n\n**Het resultaat:** Jullie kunnen meteen beginnen met leren en genieten! ✨\n\nQuality heeft geen shortcuts. Elke workshop moet perfect zijn! 💯\n\nWaardeer je deze aandacht voor detail? Laat het ons weten! ❤️\n\n#GoedUitje #BehindTheScenes #Quality #Preparation #AttentionToDetail",
+      "visual_requirements": "Bruine achtergrond 'Binnen bij Goeduitje'",
+      "cta": "Volg voor meer 'building in public'",
+      "requirements": "Situatie → les → next step, concreet voorbeeld"
+    },
+    {
+      "post_number": 31,
+      "date": "14 May 2026",
+      "category": "Community Stories",
+      "pillar": "Impressie boekingen",
+      "content": "⭐ Verhaal van de week: Team Radboud UMC\n\nTeambuilding workshop voor 12 collega's en wat een transformatie! 🌟\n\n**Voor de workshop:** Kenden elkaar vooral van werk\n**Na de workshop:** Ontdekten elkaars persoonlijke verhalen\n\n💬 \"We leerden niet alleen koken, maar ook over elkaars achtergronden. Onze samenwerking is echt verbeterd!\"\n\n🚀 **Het resultaat:** Organiseren nu maandelijkse teamlunches\n\nDit is waarom we doen wat we doen - voedsel brengt mensen samen en opent nieuwe werelden! 🌍❤️\n\nHeb jij ook een GoedUitje verhaal? We horen het graag! Deel het in de comments of tag ons in je posts! 👇\n\n#GoedUitje #CustomerStory #Transformation #Community #Nijmegen",
+      "visual_requirements": "Zwarte achtergrond",
+      "cta": "Book je volgende workshop!",
+      "requirements": "Consent geregeld, authentieke ervaringen"
+    },
+    {
+      "post_number": 32,
+      "date": "21 May 2026",
+      "category": "Behind-Scenes",
+      "pillar": "Behind the Scenes",
+      "content": "💪 Uitdaging & Groei: Authentiek blijven vs toegankelijk maken\n\n**De situatie:** Nederlandse gasten vs traditionele recepten\n\n**Onze aanpak:** Basis authentiek houden, opties voor aanpassingen 🎯\n\n**Wat we ontdekten:** Cultuur delen betekent ook uitleggen waarom 💡\n\n**Het succes:** Mensen waarderen de verhalen achter gerechten ✨\n\nElke uitdaging is een kans om beter te worden. We leren net zoveel van onze deelnemers als zij van ons! 🤝\n\nDeze obstacles maken ons sterker en creatiever in hoe we culturen verbinden door voedsel.\n\nWelke uitdagingen heb jij overwonnen die je sterker maakten? Inspireer ons! 👇\n\n#GoedUitje #Growth #Challenges #Learning #CulturalBridge",
+      "visual_requirements": "Bruine achtergrond 'Binnen bij Goeduitje'",
+      "cta": "Volg voor meer 'building in public'",
+      "requirements": "Situatie → les → next step, concreet voorbeeld"
+    },
+    {
+      "post_number": 33,
+      "date": "28 May 2026",
+      "category": "Behind-Scenes",
+      "pillar": "Behind the Scenes",
+      "content": "🎬 Behind the Scenes: 48 uur voor workshop dag\n\nJullie zien de magische 3 uur workshop, maar kijk eens wat er allemaal gebeurt vooraf! 👀\n\n**2 dagen voor:**\n🛒 Boodschappen bij onze trusted Middle Eastern suppliers\n📋 Menu final check met instructeurs\n🥄 Spice blends voorbereiden\n\n**1 dag voor:**\n🌿 Verse kruiden sorteren en wassen\n🥖 Broden bakken voor authentieke smaak\n📦 Alle materialen checken en inpakken\n\n**Workshop dag:**\n⏰ 3 uur voor start: Locatie setup\n🔥 2 uur voor start: Kookstations voorbereiden\n👨‍🍳 1 uur voor start: Chef briefing en finale check\n\n**Het resultaat:** Jullie kunnen meteen beginnen met leren en genieten! ✨\n\nQuality heeft geen shortcuts. Elke workshop moet perfect zijn! 💯\n\nWaardeer je deze aandacht voor detail? Laat het ons weten! ❤️\n\n#GoedUitje #BehindTheScenes #Quality #Preparation #AttentionToDetail",
+      "visual_requirements": "Bruine achtergrond 'Binnen bij Goeduitje'",
+      "cta": "Volg voor meer 'building in public'",
+      "requirements": "Situatie → les → next step, concreet voorbeeld"
+    },
+    {
+      "post_number": 34,
+      "date": "04 June 2026",
+      "category": "Cultural Education",
+      "pillar": "Proef de wereld",
+      "content": "🕌 Traditie Spotlight: Lebanese mezze culture\n\nKleine gerechten delen met grote groepen - een prachtige culturele praktijk die we kunnen leren! 💫\n\nTraditionele elementen:\n🔸 Vele kleine schaaltjes\n🔸 Iedereen proeft alles\n🔸 Gesprekken tijdens eten\n\n🌍 **Moderne toepassing:** Perfect voor moderne borrelcultuur\n\n💡 **De wijsheid:** Delen verbindt mensen\n\nIn Nederland kunnen we deze mooie tradities omarmen en aanpassen aan ons leven. Het gaat om de intentie achter de handeling! ❤️\n\nHeb jij wel eens een culturele traditie ervaren die je raakte? Deel je verhaal! 👇\n\n#GoedUitje #CulturalTraditions #Mindfulness #Community",
+      "visual_requirements": "Groene achtergrond 'Proef de wereld'",
+      "cta": "Volg voor meer world cooking + teamtips",
+      "requirements": "Hook in 2 sec, 3-5 stappen, tekstoverlays, culturele bron benoemen"
+    },
+    {
+      "post_number": 35,
+      "date": "11 June 2026",
+      "category": "Cultural Education",
+      "pillar": "Door Onze Ogen",
+      "content": "🕌 Traditie Spotlight: Lebanese mezze culture\n\nKleine gerechten delen met grote groepen - een prachtige culturele praktijk die we kunnen leren! 💫\n\nTraditionele elementen:\n🔸 Vele kleine schaaltjes\n🔸 Iedereen proeft alles\n🔸 Gesprekken tijdens eten\n\n🌍 **Moderne toepassing:** Perfect voor moderne borrelcultuur\n\n💡 **De wijsheid:** Delen verbindt mensen\n\nIn Nederland kunnen we deze mooie tradities omarmen en aanpassen aan ons leven. Het gaat om de intentie achter de handeling! ❤️\n\nHeb jij wel eens een culturele traditie ervaren die je raakte? Deel je verhaal! 👇\n\n#GoedUitje #CulturalTraditions #Mindfulness #Community",
+      "visual_requirements": "Roze achtergrond 'Door Onze Ogen'",
+      "cta": "Volg voor meer world-bites",
+      "requirements": "1 feit + 1 toepassing, waardig, geen stereotypering"
+    },
+    {
+      "post_number": 36,
+      "date": "18 June 2026",
+      "category": "Cultural Education",
+      "pillar": "Proef de wereld",
+      "content": "🌍 Wist je dat Za'atar uit Levant region komt?\n\nDeze authentieke ingrediënt heeft een fascinerende geschiedenis! 📚\n\nInteressante feiten:\n✨ Bestaat uit 4 basis ingrediënten: sumak, tijm, sesam, zout\n✨ Elke familie heeft eigen recept\n✨ Wordt gegeten met olijfolie en brood\n\n💡 Culturele wijsheid: In Palestina zeggen ze: 'Za'atar maakt je slim!'\n\nLeer je eigen za'atar blend maken in onze workshop! 👨‍🍳\n\nWelk Middle Eastern ingrediënt wil jij beter leren kennen? Reageer in de comments! 👇\n\n#GoedUitje #MiddleEasternCuisine #CulturalEducation #Nijmegen",
+      "visual_requirements": "Groene achtergrond 'Proef de wereld'",
+      "cta": "Volg voor meer world cooking + teamtips",
+      "requirements": "Hook in 2 sec, 3-5 stappen, tekstoverlays, culturele bron benoemen"
+    },
+    {
+      "post_number": 37,
+      "date": "25 June 2026",
+      "category": "Announcements",
+      "pillar": "Aankondigingen",
+      "content": "🌟 SPECIAL EVENT: GoedUitje Cultural Food Festival\n\n6 keukens, 1 dag, unlimited learning - coming soon to Nijmegen! 🎪\n\n**Format:** Mini workshops van 45 min elk 📋\n\n**Featuring:** Al onze chef instructeurs + special guests 👨‍🍳\n\n**Tickets:** Day pass voor alle workshops 🎫\n\n**Special features:**\n🎯 Live cooking demonstrations\n🎯 Cultural music performances\n🎯 Family-friendly activities\n🎯 Take-home recipe book\n\n**Locatie:** Grote zaal in Nijmegen centrum 📍\n\n**Limited:** Slechts 100 tickets beschikbaar ⚡\n\nDit wordt onze grootste event tot nu toe! Een viering van food, cultuur en community in Nijmegen. 🌍❤️\n\n**Early bird interesse? Reageer met 🎪**\nJe krijgt dan first access zodra tickets beschikbaar zijn!\n\nDeze events zijn altijd binnen uren uitverkocht!\n\n#GoedUitje #SpecialEvent #CulturalFestival #Nijmegen #Community #LimitedTickets",
+      "visual_requirements": "Roodpaarse achtergrond",
+      "cta": "Boek nu je plek!",
+      "requirements": "Datum, tijd, locatie, beschikbaarheid"
+    },
+    {
+      "post_number": 38,
+      "date": "02 July 2026",
+      "category": "Team Building",
+      "pillar": "Stadsspel Snapshot",
+      "content": "🗺️ Stadsspel Spotlight: Nijmegen Food Story Hunt\n\nOntdek verhalen achter international food shops door het hart van Nijmegen! 🏃‍♀️🏃‍♂️\n\n**Format:** 3 uur cultural immersion | **Teams:** 3-5 personen per team 👥\n\n**De challenges:**\n🎯 Interview shop owner over food history\n🎯 Taste test challenge bij 3 shops\n🎯 Find secret ingredient lokale market\n\n**Wat teams leren:**\n✅ Communication skills\n✅ Cultural curiosity\n✅ Community connection\n\n**Het eindspel:** Presentation over ontdekte food stories 🏆\n\n**Team building magic:** Samen onbekende gesprekken aangaan 🤝\n\nDit is veel meer dan een stadsspel - het is cultural exploration met je collega's! Je ontdekt niet alleen Nijmegen, maar ook elkaars problem-solving skills.\n\nPlanning een uniek teamuitje? Dit kan! DM voor beschikbaarheid! 📅\n\n#GoedUitje #Stadsspel #TeamBuilding #Nijmegen #CulturalExploration",
+      "visual_requirements": "Blauwe achtergrond 'Stadsspel snapshot'",
+      "cta": "Volg voor formats & prijsinfo",
+      "requirements": "Duur, groepsgrootte, gebied, leerdoelen"
+    },
+    {
+      "post_number": 39,
+      "date": "09 July 2026",
+      "category": "Cultural Education",
+      "pillar": "Proef de wereld",
+      "content": "🌍 Wist je dat Za'atar uit Levant region komt?\n\nDeze authentieke ingrediënt heeft een fascinerende geschiedenis! 📚\n\nInteressante feiten:\n✨ Bestaat uit 4 basis ingrediënten: sumak, tijm, sesam, zout\n✨ Elke familie heeft eigen recept\n✨ Wordt gegeten met olijfolie en brood\n\n💡 Culturele wijsheid: In Palestina zeggen ze: 'Za'atar maakt je slim!'\n\nLeer je eigen za'atar blend maken in onze workshop! 👨‍🍳\n\nWelk Middle Eastern ingrediënt wil jij beter leren kennen? Reageer in de comments! 👇\n\n#GoedUitje #MiddleEasternCuisine #CulturalEducation #Nijmegen",
+      "visual_requirements": "Groene achtergrond 'Proef de wereld'",
+      "cta": "Volg voor meer world cooking + teamtips",
+      "requirements": "Hook in 2 sec, 3-5 stappen, tekstoverlays, culturele bron benoemen"
+    },
+    {
+      "post_number": 40,
+      "date": "16 July 2026",
+      "category": "Seasonal",
+      "pillar": "Proef de wereld",
+      "content": "🌟 Special Event: Zomer Sunset Cooking\n\nOutdoor Middle Eastern BBQ - Lange zomeravonden benutten! 🎯\n\n**Wat maakt dit speciaal:**\n✨ Cooking onder sterren\n✨ Seasonal menu aangepast aan het weer\n✨ Limited edition workshop\n✨ Extra focus op seizoen ingrediënten\n\nDeze workshops zijn altijd snel uitverkocht omdat we echt inspelen op het seizoen en wat je lichaam nodig heeft! 💚\n\n📅 Data komen binnenkort online\n🎫 Early bird korting voor onze community\n👥 Beperkt aantal plekken\n\nInteresse? Reageer met 🙋‍♀️ of 🙋‍♂️ dan houden we je op de hoogte!\n\n#GoedUitje #SeasonalWorkshop #LimitedEdition #Community #SpecialEvent",
+      "visual_requirements": "Groene achtergrond 'Proef de wereld'",
+      "cta": "Volg voor meer world cooking + teamtips",
+      "requirements": "Hook in 2 sec, 3-5 stappen, tekstoverlays, culturele bron benoemen"
+    },
+    {
+      "post_number": 41,
+      "date": "23 July 2026",
+      "category": "Expert Spotlights",
+      "pillar": "Kijkje in de keuken",
+      "content": "🎯 Master Class: Spice Bloom Technique\n\n**Level:** Beginner 📊\n\n**Waarom lastig:** Timing is alles - verbrand snel 🤔\n\n**Het geheim:** Koude pan start, medium heat max ✨\n\n**Stap voor stap:**\n1️⃣ Droge pan, koude start\n2️⃣ Kruiden toevoegen voor heat\n3️⃣ Geuren vrijkomen = klaar\n4️⃣ Onmiddellijk van vuur\n\n👨‍🍳 **Chef wisdom:** Amira: 'Je neus vertelt je wanneer - vertrouw je zintuigen'\n\n❌ **Vermijd:** Te hoge temperatuur - bittere smaak\n\nIn onze workshops krijg je hands-on guidance bij dit soort technieken. Theory is leuk, maar practice makes perfect! 💪\n\nGa je dit proberen? Share je result met #GoedUitjeChallenge! 📸\n\n#GoedUitje #CookingTechnique #MasterClass #SkillBuilding #MiddleEasternCooking",
+      "visual_requirements": "Lichtblauwe achtergrond 'Kijkje in de keuken'",
+      "cta": "Volg voor cases & formats",
+      "requirements": "Praktische info (duur, groepsgrootte), learning outcomes"
+    },
+    {
+      "post_number": 42,
+      "date": "30 July 2026",
+      "category": "Expert Spotlights",
+      "pillar": "Kijkje in de keuken",
+      "content": "🎯 Master Class: Perfect Rice Texture\n\n**Level:** Intermediate 📊\n\n**Waarom lastig:** Balans tussen fluffy en sticky 🤔\n\n**Het geheim:** Absorption method met steam finish ✨\n\n**Stap voor stap:**\n1️⃣ Spoelen tot water helder\n2️⃣ 1:1.5 ratio rijst:water\n3️⃣ Kook tot bubbels stoppen\n4️⃣ 20 min stomen op laag vuur\n\n👨‍🍳 **Chef wisdom:** Mohammed: 'Laatste 20 min nooit deksel optillen - patience!'\n\n❌ **Vermijd:** Te vaak roeren tijdens koken\n\nIn onze workshops krijg je hands-on guidance bij dit soort technieken. Theory is leuk, maar practice makes perfect! 💪\n\nGa je dit proberen? Share je result met #GoedUitjeChallenge! 📸\n\n#GoedUitje #CookingTechnique #MasterClass #SkillBuilding #MiddleEasternCooking",
+      "visual_requirements": "Lichtblauwe achtergrond 'Kijkje in de keuken'",
+      "cta": "Volg voor cases & formats",
+      "requirements": "Praktische info (duur, groepsgrootte), learning outcomes"
+    },
+    {
+      "post_number": 43,
+      "date": "06 August 2026",
+      "category": "Behind-Scenes",
+      "pillar": "Behind the Scenes",
+      "content": "🎬 Behind the Scenes: 48 uur voor workshop dag\n\nJullie zien de magische 3 uur workshop, maar kijk eens wat er allemaal gebeurt vooraf! 👀\n\n**2 dagen voor:**\n🛒 Boodschappen bij onze trusted Middle Eastern suppliers\n📋 Menu final check met instructeurs\n🥄 Spice blends voorbereiden\n\n**1 dag voor:**\n🌿 Verse kruiden sorteren en wassen\n🥖 Broden bakken voor authentieke smaak\n📦 Alle materialen checken en inpakken\n\n**Workshop dag:**\n⏰ 3 uur voor start: Locatie setup\n🔥 2 uur voor start: Kookstations voorbereiden\n👨‍🍳 1 uur voor start: Chef briefing en finale check\n\n**Het resultaat:** Jullie kunnen meteen beginnen met leren en genieten! ✨\n\nQuality heeft geen shortcuts. Elke workshop moet perfect zijn! 💯\n\nWaardeer je deze aandacht voor detail? Laat het ons weten! ❤️\n\n#GoedUitje #BehindTheScenes #Quality #Preparation #AttentionToDetail",
+      "visual_requirements": "Bruine achtergrond 'Binnen bij Goeduitje'",
+      "cta": "Volg voor meer 'building in public'",
+      "requirements": "Situatie → les → next step, concreet voorbeeld"
+    },
+    {
+      "post_number": 44,
+      "date": "13 August 2026",
+      "category": "Seasonal",
+      "pillar": "Aankondigingen",
+      "content": "🌟 Special Event: Zomer Sunset Cooking\n\nOutdoor Middle Eastern BBQ - Lange zomeravonden benutten! 🎯\n\n**Wat maakt dit speciaal:**\n✨ Cooking onder sterren\n✨ Seasonal menu aangepast aan het weer\n✨ Limited edition workshop\n✨ Extra focus op seizoen ingrediënten\n\nDeze workshops zijn altijd snel uitverkocht omdat we echt inspelen op het seizoen en wat je lichaam nodig heeft! 💚\n\n📅 Data komen binnenkort online\n🎫 Early bird korting voor onze community\n👥 Beperkt aantal plekken\n\nInteresse? Reageer met 🙋‍♀️ of 🙋‍♂️ dan houden we je op de hoogte!\n\n#GoedUitje #SeasonalWorkshop #LimitedEdition #Community #SpecialEvent",
+      "visual_requirements": "Roodpaarse achtergrond",
+      "cta": "Boek nu je plek!",
+      "requirements": "Datum, tijd, locatie, beschikbaarheid"
+    },
+    {
+      "post_number": 45,
+      "date": "20 August 2026",
+      "category": "Cultural Education",
+      "pillar": "Proef de wereld",
+      "content": "🕌 Traditie Spotlight: Lebanese mezze culture\n\nKleine gerechten delen met grote groepen - een prachtige culturele praktijk die we kunnen leren! 💫\n\nTraditionele elementen:\n🔸 Vele kleine schaaltjes\n🔸 Iedereen proeft alles\n🔸 Gesprekken tijdens eten\n\n🌍 **Moderne toepassing:** Perfect voor moderne borrelcultuur\n\n💡 **De wijsheid:** Delen verbindt mensen\n\nIn Nederland kunnen we deze mooie tradities omarmen en aanpassen aan ons leven. Het gaat om de intentie achter de handeling! ❤️\n\nHeb jij wel eens een culturele traditie ervaren die je raakte? Deel je verhaal! 👇\n\n#GoedUitje #CulturalTraditions #Mindfulness #Community",
+      "visual_requirements": "Groene achtergrond 'Proef de wereld'",
+      "cta": "Volg voor meer world cooking + teamtips",
+      "requirements": "Hook in 2 sec, 3-5 stappen, tekstoverlays, culturele bron benoemen"
+    },
+    {
+      "post_number": 46,
+      "date": "27 August 2026",
+      "category": "Community Stories",
+      "pillar": "Impressie boekingen",
+      "content": "⭐ Verhaal van de week: Linda van de Berg\n\nKwam met vriendinnengroep voor verjaardagsworkshop en wat een transformatie! 🌟\n\n**Voor de workshop:** Had nog nooit Middle Eastern gekookt\n**Na de workshop:** Organiseert nu zelf Lebanese avonden thuis\n\n💬 \"GoedUitje heeft mijn keuken horizon verbreed. Mijn gasten zijn elke keer onder de indruk!\"\n\n🚀 **Het resultaat:** Kookt nu wekelijks Middle Eastern gerechten\n\nDit is waarom we doen wat we doen - voedsel brengt mensen samen en opent nieuwe werelden! 🌍❤️\n\nHeb jij ook een GoedUitje verhaal? We horen het graag! Deel het in de comments of tag ons in je posts! 👇\n\n#GoedUitje #CustomerStory #Transformation #Community #Nijmegen",
+      "visual_requirements": "Zwarte achtergrond",
+      "cta": "Book je volgende workshop!",
+      "requirements": "Consent geregeld, authentieke ervaringen"
+    },
+    {
+      "post_number": 47,
+      "date": "03 September 2026",
+      "category": "Community Stories",
+      "pillar": "Impressie boekingen",
+      "content": "🎉 Community Highlight: Kids Cultural Cooking Day\n\nWat een magische avond! 8 families met kinderen 6-12 jaar kwamen samen voor Kindvriendelijke Middle Eastern snacks 🍽️\n\n**Het hoogtepunt:** 6-jarige Emma leerde haar oma hummus maken ✨\n\n**Mooie momenten:**\n👥 Interculturale kindervriendschappen\n📚 Ouders leerden van elkaar\n\nDit is wat community betekent - samen leren, delen en groeien door de universele taal van voedsel! 🌍❤️\n\nOnze GoedUitje familie wordt elke dag sterker. Iedereen die ooit een workshop heeft gevolgd, hoort erbij! 🤗\n\nMis je onze community events? Volg ons voor updates over speciale bijeenkomsten!\n\nTag een GoedUitje vriend die dit zou waarderen! 👇\n\n#GoedUitje #Community #Together #MiddleEasternFood #Nijmegen",
+      "visual_requirements": "Zwarte achtergrond",
+      "cta": "Book je volgende workshop!",
+      "requirements": "Consent geregeld, authentieke ervaringen"
+    },
+    {
+      "post_number": 48,
+      "date": "10 September 2026",
+      "category": "Seasonal",
+      "pillar": "Proef de wereld",
+      "content": "🎉 Koningsdag Fusion Idea: Oranje themed Middle Eastern party food\n\nWie zegt dat Nederlandse feestdagen alleen Nederlandse gerechten moeten hebben? 🇳🇱🌍\n\n**Ons fusion menu:**\n🧡 Carrot hummus\n🧡 Oranje kruidenmix\n🧡 Saffron rice balls\n\n**Waarom dit werkt:** Samen vieren in diverse gemeenschap ❤️\n\n**Perfect voor:** Picknick vriendelijk en anders dan gewoon 👨‍👩‍👧‍👦\n\nNederland wordt mooier als we tradities delen en mengen. Koningsdag met een internationaal tintje - dat is het nieuwe Nederland! 🌈\n\nGa jij dit proberen tijdens Koningsdag? Tag ons in je fusion experimenten! 📸\n\n#GoedUitje #KoningsdagFusion #CulturalMixing #ModernTraditions #Netherlands",
+      "visual_requirements": "Groene achtergrond 'Proef de wereld'",
+      "cta": "Volg voor meer world cooking + teamtips",
+      "requirements": "Hook in 2 sec, 3-5 stappen, tekstoverlays, culturele bron benoemen"
+    },
+    {
+      "post_number": 49,
+      "date": "17 September 2026",
+      "category": "Expert Spotlights",
+      "pillar": "Kijkje in de keuken",
+      "content": "👨‍🍳 Chef Spotlight: Meet Mohammed!\n\nAlexandrië opvoeding, master van Egyptian street food classics 🌍\n\n**Expertise:** Leerde authentic ful medames van straatverkopers\n\n**Nederland journey:** 2 jaar in Nederland, fascinated door Dutch food culture 🇳🇱\n\n**Teaching stijl:** Energetic en interactive, houdt van kook competitions 📚\n\n**Signature dish:** Zijn Egyptian bread technique is workshop favoriet ⭐\n\n**Persoonlijke touch:** Elke workshop begint met Egyptian welkomst ritueel ❤️\n\nMohammed brengt niet alleen authentieke recepten, maar ook de warmte en tradities van Egypt naar onze Nederlandse keuken!\n\nVolgende workshop met Mohammed: Binnenkort aangekondigd!\n\nWelke Egypt gerecht wil jij leren van Mohammed? Laat het ons weten! 👇\n\n#GoedUitje #ChefSpotlight #Mohammed #EgyptCuisine #CulturalHeritage",
+      "visual_requirements": "Lichtblauwe achtergrond 'Kijkje in de keuken'",
+      "cta": "Volg voor cases & formats",
+      "requirements": "Praktische info (duur, groepsgrootte), learning outcomes"
+    },
+    {
+      "post_number": 50,
+      "date": "24 September 2026",
+      "category": "Team Building",
+      "pillar": "Teamuitje Tip",
+      "content": "🏆 Teamhack van de Week: De 'Proef & Gok' Methode\n\n**Het probleem:** Teamleden durven geen feedback te geven 😕\n\n**Onze oplossing:** Blind taste test van elkaars creaties 💡\n\n**Hoe het werkt:**\n1️⃣ Iedereen maakt hetzelfde gerecht\n2️⃣ Blind proeven zonder weten wie wat maakte\n3️⃣ Constructieve feedback in positieve setting\n\n**Waarom zo effectief:** Haalt persoonlijke gevoelens weg uit feedback ✨\n\n**Resultaat voor teams:** Eerlijke communicatie in veilige omgeving 🎯\n\n**Ook toepasbaar bij:** Meeting feedback, project reviews 🔄\n\nDeze technique gebruiken we standaard in onze teambuilding workshops omdat het zo goed werkt!\n\nWil je deze method uitproberen met je team? We kunnen een workshop op maat maken!\n\n**Kopieer & plak dit in je team chat! 📋**\n\n#GoedUitje #TeamHack #Teambuilding #Leadership #WorkshopTips",
+      "visual_requirements": "Rode achtergrond 'Teamuitje Tip'",
+      "cta": "Volg voor meer organiser-tools",
+      "requirements": "Toepasbaar (checklist, template), saves stimuleren"
+    }
+  ]
+};
+
+        function loadFacebookContent() {
+            try {
+                const data = facebookData;
+
+                // Update stats
+                document.getElementById('total-posts').textContent = data.total_posts || 0;
+                const genDate = new Date(data.generation_date).toLocaleDateString('nl-NL');
+                document.getElementById('generation-date').textContent = genDate;
+
+                // Clear container
+                const container = document.getElementById('posts-container');
+                container.innerHTML = '';
+
+                // Sort posts by post_number
+                const sortedPosts = (data.posts || []).sort((a, b) => a.post_number - b.post_number);
+
+                // Render posts
+                sortedPosts.forEach(post => {
+                    const postElement = createPostElement(post);
+                    container.appendChild(postElement);
+                });
+
+            } catch (error) {
+                console.error('Fout bij laden van Facebook content:', error);
+                document.getElementById('posts-container').innerHTML =
+                    '<div style="text-align: center; padding: 2rem; color: white;"><p>Fout bij laden van content.</p></div>';
+            }
+        }
+
+        function createPostElement(post) {
+            const postDiv = document.createElement('div');
+            postDiv.className = 'post-card';
+
+            postDiv.innerHTML = `
+                <div class="post-header">
+                    <div class="post-meta">
+                        <div class="post-number">Post #${post.post_number}</div>
+                        ${post.date ? `<div class="post-date">${post.date}</div>` : ''}
+                    </div>
+                    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                        ${post.category ? `<span class="post-category">${post.category}</span>` : ''}
+                        ${post.pillar ? `<span class="post-pillar">${post.pillar}</span>` : ''}
+                    </div>
+                </div>
+
+                <div class="post-content">${post.content || 'Geen content beschikbaar'}</div>
+
+                <div class="post-footer">
+                    <div class="visual-req">
+                        <h4>Visuele Vereisten</h4>
+                        <p>${post.visual_requirements || 'Geen specifieke vereisten'}</p>
+                    </div>
+                    <div class="cta-section">
+                        <h4>Call-to-Action</h4>
+                        <p>${post.cta || 'Geen CTA gespecificeerd'}</p>
+                    </div>
+                </div>
+
+                ${post.requirements ? `<div class="requirements"><strong>Extra Vereisten:</strong> ${post.requirements}</div>` : ''}
+            `;
+
+            return postDiv;
+        }
+
+        // Load content when page loads
+        document.addEventListener('DOMContentLoaded', loadFacebookContent);
+    </script>
+</body>
+</html>

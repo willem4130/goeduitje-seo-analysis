@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Posts Extended - GoedUitje.nl</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 2rem;
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .header h1 {
+            font-size: 2rem;
+            background: linear-gradient(135deg, #1877f2 0%, #42a5f5 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .nav-links {
+            margin-bottom: 1rem;
+        }
+
+        .nav-link {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            margin: 0 0.5rem;
+            background: #e9ecef;
+            border-radius: 6px;
+            text-decoration: none;
+            color: #495057;
+            transition: all 0.2s ease;
+            font-size: 0.9rem;
+        }
+
+        .nav-link:hover {
+            background: #dee2e6;
+        }
+
+        .posts-section {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .posts-section h2 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .post-example {
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-left: 4px solid #1877f2;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+
+        /* Content Pillar Color Coding */
+        .proef-de-wereld { border-left-color: #28a745; }
+        .kijkje-keuken { border-left-color: #17a2b8; }
+        .behind-scenes { border-left-color: #795548; }
+        .teamuitje-tip { border-left-color: #dc3545; }
+        .door-onze-ogen { border-left-color: #e91e63; }
+        .stadsspel-snapshot { border-left-color: #007bff; }
+        .aankondigingen { border-left-color: #6f42c1; }
+        .impressie-boekingen { border-left-color: #343a40; }
+
+        .post-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .post-date {
+            background: #1877f2;
+            color: white;
+            padding: 0.3rem 0.7rem;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+
+        .post-type {
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: white;
+        }
+
+        /* Post Type Colors */
+        .type-proef { background: #28a745; }
+        .type-kijkje { background: #17a2b8; }
+        .type-behind { background: #795548; }
+        .type-teamuitje { background: #dc3545; }
+        .type-door { background: #e91e63; }
+        .type-stadsspel { background: #007bff; }
+        .type-aankondiging { background: #6f42c1; }
+        .type-impressie { background: #343a40; }
+
+        .post-content {
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        .post-meta {
+            background: #fff3cd;
+            padding: 0.5rem;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            color: #856404;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .quarter-section {
+            background: #e3f2fd;
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 4px solid #1877f2;
+        }
+
+        .quarter-section h3 {
+            color: #1565c0;
+            margin-bottom: 0.5rem;
+        }
+
+        .content-breakdown {
+            background: #e8f5e8;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            border-left: 4px solid #28a745;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>📋 Facebook Posts Extended (21-50)</h1>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">🏠 Hoofdmenu</a>
+                <a href="facebook-posts-planning.html" class="nav-link">📘 Posts 1-20</a>
+                <a href="instagram-posts-overview.html" class="nav-link">📸 Instagram Versies</a>
+                <a href="linkedin-posts-overview.html" class="nav-link">💼 LinkedIn Versies</a>
+            </div>
+            <p>30 nieuwe Facebook posts met 8 content pillars en kleurcoding</p>
+            <p><small>Posts 21-50 - Content Strategy Fase 3: Expansion & Innovation</small></p>
+        </header>
+
+        <!-- Content Strategy Overview -->
+        <section class="posts-section">
+            <h2>🎯 Content Strategy voor Posts 21-50</h2>
+
+            <div class="content-breakdown">
+                <strong>📊 Content Mix (30 posts):</strong><br>
+                • <strong>25% Cultural Education</strong> (7 posts) - Food history, cooking science, cultural traditions<br>
+                • <strong>20% Community Stories</strong> (6 posts) - Customer success stories, testimonials<br>
+                • <strong>15% Behind-the-Scenes</strong> (5 posts) - Business transparency, chef preparations<br>
+                • <strong>15% Seasonal Content</strong> (5 posts) - Holiday fusion, seasonal ingredients<br>
+                • <strong>10% Expert Spotlights</strong> (3 posts) - Chef backgrounds, specialties<br>
+                • <strong>10% DIY Recipes</strong> (3 posts) - Take-home value, workshop teasers<br>
+                • <strong>5% Team Building Focus</strong> (1 post) - Corporate success stories
+            </div>
+
+            <div class="content-grid">
+                <div class="quarter-section">
+                    <h3>🏺 8 Content Pillars</h3>
+                    <p><span style="color: #28a745;">●</span> <strong>Proef de wereld</strong> (Recipes)<br>
+                    <span style="color: #17a2b8;">●</span> <strong>Kijkje in de keuken</strong> (Workshops)<br>
+                    <span style="color: #795548;">●</span> <strong>Behind the Scenes</strong><br>
+                    <span style="color: #dc3545;">●</span> <strong>Teamuitje Tip</strong></p>
+                </div>
+                <div class="quarter-section">
+                    <h3>🎨 Meer Pillars</h3>
+                    <p><span style="color: #e91e63;">●</span> <strong>Door Onze Ogen</strong> (Cultural)<br>
+                    <span style="color: #007bff;">●</span> <strong>Stadsspel Snapshot</strong><br>
+                    <span style="color: #6f42c1;">●</span> <strong>Aankondigingen</strong><br>
+                    <span style="color: #343a40;">●</span> <strong>Impressie boekingen</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Posts 21-30 -->
+        <section class="posts-section">
+            <h2>📱 Posts 21-30: Cultural Education & Innovation</h2>
+
+            <!-- Post 21 -->
+            <div class="post-example proef-de-wereld">
+                <div class="post-header">
+                    <div class="post-date">5 maart 2026</div>
+                    <div class="post-type type-proef">🌍 Proef de wereld</div>
+                </div>
+                <div class="post-content">
+                    <strong>De geheimen van za'atar: Het groene goud van het Midden-Oosten! 🌿</strong><br><br>
+
+                    Deze magische kruidenmix staat centraal in bijna elke Midden-Oosterse keuken, maar wist je dat er meer dan 20 verschillende varianten bestaan? 🤯<br><br>
+
+                    <strong>De basis ingrediënten:</strong><br>
+                    🌿 <strong>Gedroogde thyme:</strong> Voor de earthy smaak<br>
+                    🧂 <strong>Sumac:</strong> Geeft de zure kick<br>
+                    🌰 <strong>Sesamzaad:</strong> Voor de nootachtige textuur<br>
+                    🧄 <strong>Zout:</strong> Bindt alle smaken samen<br><br>
+
+                    <strong>Regionale verschillen:</strong><br>
+                    🇱🇧 <strong>Libanese:</strong> Extra sumac, fruitiger<br>
+                    🇵🇸 <strong>Palestijnse:</strong> Meer thyme, kruidige<br>
+                    🇯🇴 <strong>Jordaanse:</strong> Met marjoram, zoeter<br><br>
+
+                    <strong>Pro tip van Noura:</strong> Maak het vers voor de beste smaak - gedroogde kruiden verliezen na 6 maanden hun power! ⚡<br><br>
+
+                    In onze volgende workshop maken we 3 verschillende za'atar blends - welke zou jij willen proberen? Reageer met je landen vlag! 🇱🇧🇵🇸🇯🇴
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Cultural education + ingredient deep-dive |
+                    📸 <strong>Visual:</strong> Different za'atar blends in bowls with ingredients |
+                    🎯 <strong>CTA:</strong> Interactive flag reactions + workshop interest
+                </div>
+            </div>
+
+            <!-- Post 22 -->
+            <div class="post-example door-onze-ogen">
+                <div class="post-header">
+                    <div class="post-date">12 maart 2026</div>
+                    <div class="post-type type-door">👁️ Door Onze Ogen</div>
+                </div>
+                <div class="post-content">
+                    <strong>Amira's verhaal: Van Casablanca keukentje tot Nijmegen workshops 🇲🇦➡️🇳🇱</strong><br><br>
+
+                    "Toen ik 8 jaar geleden naar Nederland kwam, miste ik vooral de geuren van oma's keuken," vertelt Amira terwijl ze ras el hanout mixt. "Nederlandse kruiden roken zo... netjes." 😄<br><br>
+
+                    <strong>Amira's Nederlandse ontdekkingen:</strong><br>
+                    🧀 "Jullie kaas is eigenlijk best lekker in couscous"<br>
+                    🥔 "Aardappelen in tagine? Waarom niet!"<br>
+                    🌿 "Peterselie uit de Albert Heijn is... oké"<br>
+                    ☕ "Koffie met speculoos? Geniaal!"<br><br>
+
+                    <strong>Maar het moeilijkste:</strong><br>
+                    💬 "Nederlanders eten zo stil! In Marokko praten we de hele maaltijd. Eten is conversatie, eten is liefde, eten is familie bij elkaar houden."<br><br>
+
+                    <strong>Daarom love ik onze workshops:</strong> Mensen ontdekken dat eten veel meer is dan voeding. Het is cultuur, het is connection, het is thuis voelen. ❤️<br><br>
+
+                    <strong>Amira's droom:</strong> Dat elke Nederlandse familie minstens één Marokkaans gerecht in hun repertoire heeft. 🥘<br><br>
+
+                    Wat is jullie favoriete "fusion" gerecht geworden? Nederlands + buitenlands? 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Personal cultural story + integration challenges |
+                    📸 <strong>Visual:</strong> Amira cooking with Dutch ingredients + Moroccan spices |
+                    🎯 <strong>CTA:</strong> Cultural fusion food sharing
+                </div>
+            </div>
+
+            <!-- Post 23 -->
+            <div class="post-example kijkje-keuken">
+                <div class="post-header">
+                    <div class="post-date">19 maart 2026</div>
+                    <div class="post-type type-kijkje">👨‍🍳 Kijkje in de keuken</div>
+                </div>
+                <div class="post-content">
+                    <strong>Workshop highlight: Perfect hummus maken in 6 stappen! 🥣</strong><br><br>
+
+                    Gisteren leerde groep van ABN AMRO de art van silky smooth hummus. Hun eerste poging: "Waarom is dit zo dik?" Hun eindresultaat: "Dit is beter dan de winkel!" 🙌<br><br>
+
+                    <strong>De 6 geheimen voor perfect hummus:</strong><br>
+                    1️⃣ <strong>Koud water in koude kikkererwten:</strong> 30 min weken = beter textuur<br>
+                    2️⃣ <strong>Huid eraf:</strong> 2 minuten extra werk = 100% smoother<br>
+                    3️⃣ <strong>Ijswater toevoegen:</strong> Geheim voor restaurant-textuur<br>
+                    4️⃣ <strong>Tahini eerst:</strong> Bind met citroen voordat kikkererwten erbij<br>
+                    5️⃣ <strong>10 minuten mixen:</strong> Patience is key!<br>
+                    6️⃣ <strong>Op smaak:</strong> Zout, knoflook, citroen - taste & adjust<br><br>
+
+                    <strong>Resultaat ABN groep:</strong><br>
+                    💬 "Ik ga nooit meer hummus kopen!"<br>
+                    💬 "Mijn kinderen aten het met lepels op!"<br>
+                    💬 "We hebben direct een tweede workshop geboekt!"<br><br>
+
+                    <strong>Next level tip:</strong> Garneer met pijnboompitten, sumac en goede olijfolie - Instagram ready! 📸✨<br><br>
+
+                    Wat is jullie hummus struggle? Tekstuur? Smaak? Laat het weten! 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Educational content + workshop success story |
+                    📸 <strong>Visual:</strong> 6-step process photos + team making hummus |
+                    🎯 <strong>CTA:</strong> Cooking struggles sharing
+                </div>
+            </div>
+
+            <!-- Post 24 -->
+            <div class="post-example impressie-boekingen">
+                <div class="post-header">
+                    <div class="post-date">26 maart 2026</div>
+                    <div class="post-type type-impressie">📸 Impressie boekingen</div>
+                </div>
+                <div class="post-content">
+                    <strong>Team PostNL ontdekt de kracht van samen koken! 📦➡️🍽️</strong><br><br>
+
+                    12 collega's, 4 gerechten, 1 onvergetelijke vrijdagmiddag bij GoedUitje. Van sorteercentrum naar shared keuken - wat een transformatie! 🚀<br><br>
+
+                    <strong>Hun menu keuze:</strong><br>
+                    🥗 <strong>Fattoush salade:</strong> "Zo veel kleuren!"<br>
+                    🥙 <strong>Chicken shawarma:</strong> "Beter dan de snackbar"<br>
+                    🍚 <strong>Middle Eastern rice:</strong> "Waarom ruikt dit zo goed?"<br>
+                    🍰 <strong>Baklava:</strong> "We zijn officieel verslavd"<br><br>
+
+                    <strong>Team feedback:</strong><br>
+                    💬 <strong>Frank (Team Lead):</strong> "Ik zie mijn collega's nu anders - Thomas kan echt koken!"<br>
+                    💬 <strong>Sandra (Operations):</strong> "We werkten samen zonder druk, gewoon lol"<br>
+                    💬 <strong>Ahmed (Logistics):</strong> "Eindelijk kon ik mijn cultuur delen met het team!"<br><br>
+
+                    <strong>Het mooiste moment:</strong><br>
+                    Toen Ahmed zijn oma's geheime shawarma kruiden mix deelde en iedereen opschreef in hun telefoon. Connection through food! ❤️<br><br>
+
+                    <strong>PostNL team:</strong> Bedankt voor jullie energie en openheid! 🙏<br><br>
+
+                    Welk bedrijf gaat PostNL uitdagen? Tag je team! 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Corporate success story + team transformation |
+                    📸 <strong>Visual:</strong> PostNL team cooking together + final group photo |
+                    🎯 <strong>CTA:</strong> Corporate team challenge
+                </div>
+            </div>
+
+            <!-- Post 25 -->
+            <div class="post-example proef-de-wereld">
+                <div class="post-header">
+                    <div class="post-date">2 april 2026</div>
+                    <div class="post-type type-proef">🥘 Proef de wereld</div>
+                </div>
+                <div class="post-content">
+                    <strong>Ramadan special: Suhoor vs Iftar - wat is het verschil? 🌙</strong><br><br>
+
+                    Deze maand is het Ramadan, perfect moment om te leren over deze bijzondere eettraditie! Respect voor alle moslim vrienden die vasten. 🤲<br><br>
+
+                    <strong>🌅 SUHOOR (voor zonsopgang):</strong><br>
+                    🥣 <strong>Ful medames:</strong> Protein-packed bonen voor energie<br>
+                    🥖 <strong>Baladi brood:</strong> Langzame koolhydraten<br>
+                    🧀 <strong>Labneh met za'atar:</strong> Calcium en probiotica<br>
+                    🫖 <strong>Mint tea:</strong> Hydratie zonder cafeïne<br><br>
+
+                    <strong>🌆 IFTAR (na zonsondergang):</strong><br>
+                    🥤 <strong>Jallab drink:</strong> Eerste slok om vasten te breken<br>
+                    🥣 <strong>Shorbet ads:</strong> Warming linzen soep<br>
+                    🍖 <strong>Lamb ouzi:</strong> Festive hoofdgerecht<br>
+                    🍯 <strong>Qatayef pancakes:</strong> Ramadan dessert traditie<br><br>
+
+                    <strong>Cultural respect tip:</strong><br>
+                    Als niet-moslim kun je deze gerechten het hele jaar maken en genieten! Food heeft geen religie, food verbindt mensen. 🌍❤️<br><br>
+
+                    <strong>Special Ramadan Respect Workshop - 12 april:</strong><br>
+                    Open voor iedereen - leren over tradities + authentieke gerechten maken! 🤝<br><br>
+
+                    Welk gerecht zou jij graag willen proberen? 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Cultural education + religious respect + seasonal relevance |
+                    📸 <strong>Visual:</strong> Beautiful Suhoor vs Iftar table setups |
+                    🎯 <strong>CTA:</strong> Cultural workshop interest + dish preference
+                </div>
+            </div>
+
+            <!-- Post 26 -->
+            <div class="post-example behind-scenes">
+                <div class="post-header">
+                    <div class="post-date">9 april 2026</div>
+                    <div class="post-type type-behind">🎬 Behind the Scenes</div>
+                </div>
+                <div class="post-content">
+                    <strong>Hoe wij onze expert chefs vinden (en waarom het zo belangrijk is!) 👩‍🍳</strong><br><br>
+
+                    Jullie vragen het vaak: "Hoe vinden jullie zulke geweldige instructeurs?" Time to pull back the curtain! 🎭<br><br>
+
+                    <strong>Ons selectieproces:</strong><br>
+                    1️⃣ <strong>Authenticity first:</strong> Opgegroeid in de cultuur, niet alleen recepten geleerd<br>
+                    2️⃣ <strong>Story power:</strong> Kunnen ze verhalen vertellen die food tot leven brengen?<br>
+                    3️⃣ <strong>Teaching skills:</strong> Geduld + humor + kunnen uitleggen<br>
+                    4️⃣ <strong>Cultural bridge:</strong> Begrijpen Nederlandse context<br>
+                    5️⃣ <strong>Food safety:</strong> Officiële certificering verplicht<br><br>
+
+                    <strong>Waarom dit zo moeilijk is:</strong><br>
+                    • Geweldige koks ≠ automatisch geweldige leraren<br>
+                    • Cultural sensitivity is rare skill<br>
+                    • Nederlandse taal + food terminologie combinatie<br>
+                    • Chemistry met verschillende groepen<br><br>
+
+                    <strong>Onze huidige dream team:</strong><br>
+                    👩‍🍳 <strong>Noura (Libanees):</strong> 15 jaar ervaring, family recipes<br>
+                    👩‍🍳 <strong>Amira (Marokkaans):</strong> Oma's student, humor queen<br>
+                    👨‍🍳 <strong>Hassan (Egyptisch):</strong> Restaurant background, perfectionist<br><br>
+
+                    <strong>We zijn altijd op zoek naar meer talent!</strong> Ken je iemand? 🔍<br><br>
+
+                    Wat maakt een goede leraar voor jou? Verhalen? Geduld? Humor? 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Business transparency + expert credibility building |
+                    📸 <strong>Visual:</strong> Our instructors in action + selection criteria infographic |
+                    🎯 <strong>CTA:</strong> Talent referrals + teaching quality discussion
+                </div>
+            </div>
+
+            <!-- Post 27 -->
+            <div class="post-example stadsspel-snapshot">
+                <div class="post-header">
+                    <div class="post-date">16 april 2026</div>
+                    <div class="post-type type-stadsspel">🏃‍♂️ Stadsspel Snapshot</div>
+                </div>
+                <div class="post-content">
+                    <strong>Nijmegen Food Quest: Ontdek je stad door je smaak! 🗺️🍴</strong><br><br>
+
+                    Nieuw concept alert! We combineren onze love voor food met Nijmegen ontdekking. Stadsspel meets culinary adventure! 🚀<br><br>
+
+                    <strong>Hoe het werkt:</strong><br>
+                    🎯 <strong>Team challenges:</strong> Vind lokale ingredients voor Midden-Oosters gerecht<br>
+                    📍 <strong>Food stops:</strong> 5 locations in Nijmegen centrum<br>
+                    🧩 <strong>Cultural puzzles:</strong> Food history + local history combined<br>
+                    👥 <strong>Team cooking:</strong> Eindigt bij ons voor workshop finale!<br><br>
+
+                    <strong>Voorbeeld challenges:</strong><br>
+                    🕵️ "Vind de beste tahini in de Lange Hezelstraat"<br>
+                    🏛️ "Zoek Romeinse connectie met Midden-Oosterse handelswegen"<br>
+                    📱 "Maak photo met local die jouw team een Arabisch woord leert"<br>
+                    🌿 "Vind verse munt voor onze final dish"<br><br>
+
+                    <strong>Perfect voor:</strong><br>
+                    • Bedrijfsteams die Nijmegen beter willen kennen<br>
+                    • Nieuwe inwoners orientation<br>
+                    • Friend groups op zoek naar unique experience<br>
+                    • Families met tieners (mix van adventure + education)<br><br>
+
+                    <strong>Beta test 30 april:</strong> Wie durft als eerste team? 🏆<br><br>
+
+                    Tag je adventure team! Wie zou dit met je willen proberen? 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> New service announcement + local connection + gamification |
+                    📸 <strong>Visual:</strong> Nijmegen map with food locations + team doing challenges |
+                    🎯 <strong>CTA:</strong> Beta test recruitment + team tagging
+                </div>
+            </div>
+
+            <!-- Post 28 -->
+            <div class="post-example proef-de-wereld">
+                <div class="post-header">
+                    <div class="post-date">23 april 2026</div>
+                    <div class="post-type type-proef">🧄 Proef de wereld</div>
+                </div>
+                <div class="post-content">
+                    <strong>Knoflook mythes ontkracht: Waarom Midden-Oosterse keuken zo healthy is! 🧄💚</strong><br><br>
+
+                    "Ugh, teveel knoflook!" horen we soms. Time for some food science education! Knoflook is niet de villain, maar de hero! 🦸‍♂️<br><br>
+
+                    <strong>Knoflook health benefits:</strong><br>
+                    💪 <strong>Immune system boost:</strong> Allicin = natural antibiotic<br>
+                    ❤️ <strong>Heart protection:</strong> Lowers cholesterol & blood pressure<br>
+                    🧠 <strong>Brain health:</strong> Antioxidants protect against aging<br>
+                    🦠 <strong>Anti-inflammatory:</strong> Reduces infection risk<br><br>
+
+                    <strong>Waarom "te veel" knoflook niet bestaat:</strong><br>
+                    🇱🇧 <strong>Lebanon:</strong> Gemiddeld 8 cloves per dag per persoon<br>
+                    🇪🇸 <strong>Spanje:</strong> 6 cloves daily average<br>
+                    🇳🇱 <strong>Nederland:</strong> 1-2 cloves... come on! 😄<br><br>
+
+                    <strong>Pro tips om knoflook te "temmen":</strong><br>
+                    ✅ Remove groene kern = less bitter<br>
+                    ✅ Slow cooking = mellow sweetness<br>
+                    ✅ Raw in yogurt = probiotic power combo<br>
+                    ✅ Parsley = natural breath freshener<br><br>
+
+                    <strong>Challenge:</strong> Deze week, probeer 3 cloves knoflook per dag. Notice the energy boost! ⚡<br><br>
+
+                    Ben je team knoflook of team "eww"? En waarom? 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Educational content + myth busting + health focus |
+                    📸 <strong>Visual:</strong> Beautiful garlic varieties + health benefits infographic |
+                    🎯 <strong>CTA:</strong> Garlic preference poll + health challenge
+                </div>
+            </div>
+
+            <!-- Post 29 -->
+            <div class="post-example door-onze-ogen">
+                <div class="post-header">
+                    <div class="post-date">30 april 2026</div>
+                    <div class="post-type type-door">🏠 Door Onze Ogen</div>
+                </div>
+                <div class="post-content">
+                    <strong>Koningsdag door Noura's ogen: Oranje meets Lebanese traditions! 🇳🇱🇱🇧</strong><br><br>
+
+                    "Mijn eerste Koningsdag was... confusing," lacht Noura terwijl ze oranje hummus maakt. "Waarom is iedereen verkleed? Waarom verkopen kinderen hun speelgoed? Waarom oranje worsten?" 😂<br><br>
+
+                    <strong>Noura's Koningsdag ontdekkingen:</strong><br>
+                    👑 "Jullie king obsessie begrijp ik - in Lebanon respecteren we ook family traditions"<br>
+                    🎪 "Vrijmarkt = zoals Beirut souks, maar georganiseerder"<br>
+                    🥳 "National pride food = we do that too, maar met mezze"<br>
+                    🍺 "Beer at 10am = cultural shock, maar hey, party is party!"<br><br>
+
+                    <strong>Lebanese Koningsdag fusion experiment:</strong><br>
+                    🧡 <strong>Orange hummus:</strong> Met wortel en sumac<br>
+                    🥕 <strong>Carrot kibbeh:</strong> Oranje bulgur balls<br>
+                    🧄 <strong>Pumpkin mutabal:</strong> Perfect oranje dip<br>
+                    🍯 <strong>Orange blossom baklava:</strong> Sweet Dutch-Lebanese combo<br><br>
+
+                    <strong>Noura's conclusie:</strong><br>
+                    "Koningsdag learned me: celebration food doesn't need perfect recipe, just needs love and sharing. Lebanese mezze + Dutch gezelligheid = perfect match!" ❤️<br><br>
+
+                    <strong>Next year plan:</strong> Oranje mezze platter workshop before Koningsdag! 🎊<br><br>
+
+                    Hoe vier jij Koningsdag? En zou je oranje Middle Eastern food proberen? 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Dutch holiday through immigrant eyes + cultural fusion |
+                    📸 <strong>Visual:</strong> Orange Middle Eastern dishes + Noura in oranje |
+                    🎯 <strong>CTA:</strong> Holiday traditions + fusion food interest
+                </div>
+            </div>
+
+            <!-- Post 30 -->
+            <div class="post-example aankondigingen">
+                <div class="post-header">
+                    <div class="post-date">7 mei 2026</div>
+                    <div class="post-type type-aankondiging">🎉 Aankondigingen</div>
+                </div>
+                <div class="post-content">
+                    <strong>MEGA aankondiging: GoedUitje expansion + nieuwe locaties! 🚀</strong><br><br>
+
+                    Na 6 maanden, 30 Facebook posts, en jullie ongelooflijke support zijn we klaar voor de volgende phase! 💥<br><br>
+
+                    <strong>🏢 NIEUWE LOCATIES:</strong><br>
+                    📍 <strong>Arnhem:</strong> Opening 15 juni - same concept, new city!<br>
+                    📍 <strong>Utrecht:</strong> September 2026 - bigger kitchen, more workshops<br>
+                    📍 <strong>Amsterdam:</strong> Early 2027 - the ultimate goal! 🎯<br><br>
+
+                    <strong>🍽️ NIEUWE SERVICES:</strong><br>
+                    🏠 <strong>At-home workshops:</strong> We komen naar jou (Nijmegen/Arnhem area)<br>
+                    📦 <strong>GoedUitje meal kits:</strong> Workshop experience in een box<br>
+                    👶 <strong>Kids workshops:</strong> Cultural cooking for little chefs<br>
+                    💻 <strong>Online courses:</strong> Leer basics via video tutorials<br><br>
+
+                    <strong>🌍 NIEUWE CUISINES:</strong><br>
+                    🇮🇳 Indian curry mastery met Priya<br>
+                    🇹🇭 Thai street food met Siriporn<br>
+                    🇰🇷 Korean BBQ & fermentation<br>
+                    🇪🇹 Ethiopian injera & community dining<br><br>
+
+                    <strong>Dit alles door JULLIE!</strong><br>
+                    600+ followers, 50+ workshops, countless memories, en zoveel liefde! We zijn letterlijk growing because of jouw support! 🙏❤️<br><br>
+
+                    <strong>Wat zou jij als eerste willen proberen?</strong><br>
+                    A) At-home workshop 🏠<br>
+                    B) Kids workshop 👶<br>
+                    C) Korean cuisine 🇰🇷<br>
+                    D) Amsterdam location 🏛️<br><br>
+
+                    Drop je letter in de comments! Let's build GoedUitje 2.0 together! 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Major expansion announcement + community appreciation + future vision |
+                    📸 <strong>Visual:</strong> Exciting expansion map + new services preview |
+                    🎯 <strong>CTA:</strong> Multiple choice engagement + co-creation
+                </div>
+            </div>
+        </section>
+
+        <!-- Posts 31-40 -->
+        <section class="posts-section">
+            <h2>📱 Posts 31-40: Community Deep Dive & Expert Focus</h2>
+
+            <!-- Post 31 -->
+            <div class="post-example impressie-boekingen">
+                <div class="post-header">
+                    <div class="post-date">14 mei 2026</div>
+                    <div class="post-type type-impressie">📊 Impressie boekingen</div>
+                </div>
+                <div class="post-content">
+                    <strong>Gemeente Nijmegen team cooking voor diversiteit en inclusie! 🏛️🤝</strong><br><br>
+
+                    20 gemeente medewerkers, 5 verschillende achtergronden, 1 mission: beter begrijpen van elkaars culturen door food. Wat een powerful middag! 💪<br><br>
+
+                    <strong>Hun aanpak:</strong><br>
+                    👥 <strong>Mixed teams:</strong> Nederlandse, Turkse, Marokkaanse, Syrische collega's samen<br>
+                    🍽️ <strong>Menu sharing:</strong> Iedereen bracht family recipe mee<br>
+                    📚 <strong>Story exchange:</strong> Verhalen achter elk gerecht<br>
+                    🤗 <strong>Respect circle:</strong> Appreciation voor diverse food traditions<br><br>
+
+                    <strong>Quotes die ons raakten:</strong><br>
+                    💬 <strong>Marieke (Nederlands):</strong> "Ik dacht dat ik open minded was, maar food opent nog meer deuren"<br>
+                    💬 <strong>Fatima (Marokkaans):</strong> "Eindelijk kon ik mijn collega's laten proeven waarom ik elke dag couscous lunch"<br>
+                    💬 <strong>Ahmet (Turks):</strong> "Nederlandse collega's kunnen echt goed samenwerken in kitchen!"<br><br>
+
+                    <strong>Impact moment:</strong><br>
+                    Toen iedereen samen "Bismillah" (in the name of God) zei voordat we gingen eten. Respect voor elkaars tradities = universal language. 🌍❤️<br><br>
+
+                    <strong>Gemeente Nijmegen:</strong> Jullie zijn example voor andere overheden! Keep leading with inclusion! 👏<br><br>
+
+                    Welke organisatie gaat deze diversiteits-challenge aangaan? Tag them! 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Diversity & inclusion case study + municipal endorsement |
+                    📸 <strong>Visual:</strong> Diverse team cooking + respect circle moment |
+                    🎯 <strong>CTA:</strong> Organizational diversity challenge
+                </div>
+            </div>
+
+            <!-- Post 32 -->
+            <div class="post-example proef-de-wereld">
+                <div class="post-header">
+                    <div class="post-date">21 mei 2026</div>
+                    <div class="post-type type-proef">🥖 Proef de wereld</div>
+                </div>
+                <div class="post-content">
+                    <strong>Brood around the world: Waarom elk land zijn eigen "daily bread" heeft! 🌍🥖</strong><br><br>
+
+                    Nederlandse boterham, Franse baguette, Middle Eastern pita - but why zo verschillend? Geography, climate en geschiedenis bepalen wat we daily eten! 🗺️<br><br>
+
+                    <strong>🇳🇱 NEDERLANDSE BROOD CULTURE:</strong><br>
+                    🌧️ <strong>Wet climate:</strong> Rogge groeit beter dan tarwe<br>
+                    🧈 <strong>Dairy tradition:</strong> Boter + kaas = perfect match<br>
+                    ⏰ <strong>Efficiency:</strong> Quick breakfast, doorsmeren lunch<br>
+                    📦 <strong>Preservation:</strong> Beschuit voor long storage<br><br>
+
+                    <strong>🌍 MIDDLE EASTERN BREAD WISDOM:</strong><br>
+                    ☀️ <strong>Hot climate:</strong> Thin breads cook faster, stay fresh shorter<br>
+                    🫓 <strong>Sharing culture:</strong> Pita = natural plate + spoon<br>
+                    🏠 <strong>Community ovens:</strong> Everyone bakes together<br>
+                    🕊️ <strong>Religious significance:</strong> Bread = blessing, never waste<br><br>
+
+                    <strong>Fun bread facts:</strong><br>
+                    📊 Nederlanders eten 55kg brood per jaar<br>
+                    🕒 Pita bread is ready in 2 minuten in oven<br>
+                    🌾 Lebanese bread has 40% more fiber dan wit brood<br>
+                    🏺 Some Middle Eastern breads zijn 4000+ jaar oud recipes!<br><br>
+
+                    <strong>Workshop idea:</strong> Bread Around the World - make Dutch roggebrood, Lebanese pita, EN Turkish pide in één middag! 🥨<br><br>
+
+                    Wat is jouw comfort brood? En waarom denk je dat het zo is? 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Cultural education + food anthropology + Dutch connection |
+                    📸 <strong>Visual:</strong> Different breads from around world + infographic |
+                    🎯 <strong>CTA:</strong> Personal bread preference + cultural reasoning
+                </div>
+            </div>
+
+            <!-- Post 33 -->
+            <div class="post-example teamuitje-tip">
+                <div class="post-header">
+                    <div class="post-date">28 mei 2026</div>
+                    <div class="post-type type-teamuitje">👥 Teamuitje Tip</div>
+                </div>
+                <div class="post-content">
+                    <strong>Team building tip #5: Waarom koken better is dan escape rooms! 🔓➡️🍳</strong><br><br>
+
+                    Escape rooms zijn fun, maar koken geeft je team skills die écht useful zijn! Na 50+ corporate workshops weten wij wat werkt. 📊<br><br>
+
+                    <strong>🚪 ESCAPE ROOM REALITY:</strong><br>
+                    ⏰ 60 minuten stress<br>
+                    🧩 Artificial puzzles<br>
+                    👑 Usually 1 person leads<br>
+                    📱 Phones away = disconnect<br>
+                    🍕 Pizza afterwards = separate again<br><br>
+
+                    <strong>🍳 COOKING WORKSHOP MAGIC:</strong><br>
+                    ⏰ 3 uur relaxed collaboration<br>
+                    🥘 Real life skill development<br>
+                    👥 Everyone contributes differently<br>
+                    📚 Cultural learning = conversation starters<br>
+                    🍽️ Enjoy results together = bonding<br><br>
+
+                    <strong>Wat teams ons vertellen:</strong><br>
+                    💬 "We still talk about recipes maanden later"<br>
+                    💬 "Zag collega's in completely different light"<br>
+                    💬 "We really MADE something together"<br>
+                    💬 "Cultural stories opened so many conversations"<br><br>
+
+                    <strong>Psychology behind it:</strong><br>
+                    🧠 Cooking = creative problem solving<br>
+                    🤝 Sharing food = primal bonding<br>
+                    📖 Stories = empathy building<br>
+                    🎯 Common goal = natural teamwork<br><br>
+
+                    <strong>Plus:</strong> Je hebt dinner voor thuis! Try dat met escape room outcome! 😄<br><br>
+
+                    Team leads: wat is jullie beste/slechtste team building ervaring geweest? 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> B2B positioning + competitor comparison + psychology backing |
+                    📸 <strong>Visual:</strong> Split screen escape room vs cooking workshop comparison |
+                    🎯 <strong>CTA:</strong> Team building experience sharing
+                </div>
+            </div>
+
+            <!-- Post 34 -->
+            <div class="post-example kijkje-keuken">
+                <div class="post-header">
+                    <div class="post-date">4 juni 2026</div>
+                    <div class="post-type type-kijkje">🔥 Kijkje in de keuken</div>
+                </div>
+                <div class="post-content">
+                    <strong>Master class alert: Perfect rice elke keer - Hassan's foolproof method! 🍚</strong><br><br>
+
+                    "In Egypt, if you can't make good rice, you can't call yourself cook," zegt Hassan terwijl hij zijn famous technique demonstreert. This week leerde hij het aan 15 participants! 👨‍🍳<br><br>
+
+                    <strong>🇪🇬 HASSAN'S EGYPTIAN RICE METHOD:</strong><br>
+                    1️⃣ <strong>Wash:</strong> Rinse until water runs clear (removes starch)<br>
+                    2️⃣ <strong>Toast:</strong> Dry rice in pan 2 minutes (prevents mushiness)<br>
+                    3️⃣ <strong>Ratio:</strong> 1:1.5 rice to water (not 1:2!)<br>
+                    4️⃣ <strong>Boil:</strong> Rolling boil 2 minutes<br>
+                    5️⃣ <strong>Steam:</strong> Lowest heat 18 minutes exactly<br>
+                    6️⃣ <strong>Rest:</strong> Off heat, lid on, 10 minutes patience<br><br>
+
+                    <strong>Workshop participant reactions:</strong><br>
+                    💬 <strong>Anna:</strong> "40 years old, finally perfect rice!"<br>
+                    💬 <strong>Mark:</strong> "My rice cooker is going to Marktplaats"<br>
+                    💬 <strong>Fatima:</strong> "Even better than my Turkish mom's method!"<br><br>
+
+                    <strong>Hassan's extra secrets:</strong><br>
+                    ⭐ Add bay leaf during cooking = subtle aroma<br>
+                    ⭐ Butter dot on top before steaming = restaurant finish<br>
+                    ⭐ Fork, never spoon voor serving = keeps grains separate<br>
+                    ⭐ Lemon juice drop = prevents sticking<br><br>
+
+                    <strong>Challenge time:</strong> Try Hassan's method this week en report back! Foto's welcome! 📸<br><br>
+
+                    Wat is jouw biggest rice disaster verhaal? We've all been there! 😅👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Expert technique + step-by-step education + community challenge |
+                    📸 <strong>Visual:</strong> Hassan demonstrating each step + perfect rice result |
+                    🎯 <strong>CTA:</strong> Method trial + disaster story sharing
+                </div>
+            </div>
+
+            <!-- Post 35 -->
+            <div class="post-example door-onze-ogen">
+                <div class="post-header">
+                    <div class="post-date">11 juni 2026</div>
+                    <div class="post-type type-door">🌧️ Door Onze Ogen</div>
+                </div>
+                <div class="post-content">
+                    <strong>Zinab's Nederlandse weather survival guide (Middle Eastern edition)! ☔🌤️</strong><br><br>
+
+                    "Syrian summer = 45°C. Dutch summer = maybe 25°C met 3 days sun," zegt Zinab terwijl ze soup maakt in juni. "I had to learn new relationship with weather." 😄<br><br>
+
+                    <strong>🌦️ ZINAB'S WEATHER FOOD ADAPTATIONS:</strong><br>
+                    ☀️ <strong>Sunny day (rare):</strong> Cold mezze platter, watermelon salad<br>
+                    🌧️ <strong>Rainy day (often):</strong> Warming lentil soup, spiced tea<br>
+                    🌫️ <strong>Foggy morning:</strong> Hearty ful medames breakfast<br>
+                    🌪️ <strong>Windy day:</strong> Indoor baking, comfort bread<br><br>
+
+                    <strong>Nederlandse weather lessons:</strong><br>
+                    💭 "In Syria: sun every day, food planning easy"<br>
+                    💭 "In Netherlands: weather app check before menu planning"<br>
+                    💭 "Learned: comfort food not just winter thing here"<br>
+                    💭 "Rain = opportunity for slow cooking experiments"<br><br>
+
+                    <strong>Zinab's weather-food philosophy:</strong><br>
+                    "Middle Eastern cuisine = sun cuisine, but I make it work for Dutch sky. Add warming spices voor grey days, lighter dishes voor rare sun. Food adapts, people adapt, life adapts!" 🌈<br><br>
+
+                    <strong>Today's weather = today's workshop menu:</strong><br>
+                    We literally check weer.nl before deciding what to cook! 📱☔<br><br>
+
+                    <strong>Fun challenge:</strong> Check tomorrow's weather en choose: soup (rain) or salad (sun)? 🥣🥗<br><br>
+
+                    Hoe bepaalt het weer jullie food choices? Of eten jullie altijd hetzelfde? 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Cultural adaptation + Dutch weather reality + food-mood connection |
+                    📸 <strong>Visual:</strong> Weather-appropriate Middle Eastern dishes + Zinab with weather app |
+                    🎯 <strong>CTA:</strong> Weather-food preference discussion
+                </div>
+            </div>
+
+            <!-- Post 36 -->
+            <div class="post-example proef-de-wereld">
+                <div class="post-header">
+                    <div class="post-date">18 juni 2026</div>
+                    <div class="post-type type-proef">🌿 Proef de wereld</div>
+                </div>
+                <div class="post-content">
+                    <strong>Herbs vs Spices: Waarom Middle Eastern keuken zo complex smaakt! 🌿🌶️</strong><br><br>
+
+                    "Nederlandse food is lekker, maar where are the layers?" vraagt Amira often. Time voor herb & spice masterclass! Layer by layer smaak opbouwen! 📚<br><br>
+
+                    <strong>🌿 FRESH HERBS (laatste moment toevoegen):</strong><br>
+                    🌿 <strong>Peterselie:</strong> Fresh, clean finish<br>
+                    🌿 <strong>Munt:</strong> Cooling, digestive<br>
+                    🌿 <strong>Cilantro:</strong> Citrusy, controversial 😄<br>
+                    🌿 <strong>Dill:</strong> Feathery, fish-perfect<br><br>
+
+                    <strong>🌶️ GROUND SPICES (early in cooking):</strong><br>
+                    🧄 <strong>Cumin:</strong> Earthy base note<br>
+                    🌶️ <strong>Paprika:</strong> Smoky sweetness<br>
+                    ⚡ <strong>Coriander:</strong> Lemony warmth<br>
+                    🔥 <strong>Cinnamon:</strong> Sweet heat surprise<br><br>
+
+                    <strong>🥄 SPICE BLENDS (the magic combos):</strong><br>
+                    🇱🇧 <strong>Baharat:</strong> 7 spices = complexity in een lepel<br>
+                    🇲🇦 <strong>Ras el hanout:</strong> "Top of the shop" - 20+ spices<br>
+                    🇪🇬 <strong>Dukkah:</strong> Nuts + seeds + spices = textuur + smaak<br><br>
+
+                    <strong>Nederlandse spice cabinet reality check:</strong><br>
+                    😅 Salt, pepper, maybe nutmeg = 3 spices<br>
+                    🤯 Middle Eastern kitchen = 30+ spices minimum<br>
+                    📈 Complexity level: kindergarten vs university!<br><br>
+
+                    <strong>Start small challenge:</strong><br>
+                    Deze week: add ONE new spice to familiar dish. Cumin in scrambled eggs? Game changer! 🥚✨<br><br>
+
+                    Hoeveel different spices heb je thuis? Eerlijk tellen en delen! 🔢👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Educational content + complexity appreciation + Dutch kitchen comparison |
+                    📸 <strong>Visual:</strong> Spice collection comparison + herb/spice identification guide |
+                    🎯 <strong>CTA:</strong> Spice cabinet inventory sharing
+                </div>
+            </div>
+
+            <!-- Post 37 -->
+            <div class="post-example behind-scenes">
+                <div class="post-header">
+                    <div class="post-date">25 juni 2026</div>
+                    <div class="post-type type-behind">💰 Behind the Scenes</div>
+                </div>
+                <div class="post-content">
+                    <strong>Money talk: Wat kost het echt om authentieke workshops te maken? 💰</strong><br><br>
+
+                    Jullie vragen het soms: "Waarom kosten workshops €X?" Time voor financial transparency! Running authentic cultural workshops isn't cheap... 📊<br><br>
+
+                    <strong>💸 WAAR GAAT JULLIE GELD NAARTOE:</strong><br>
+                    👩‍🍳 <strong>Expert instructeurs (40%):</strong> Fair payment voor cultural expertise<br>
+                    🥘 <strong>Premium ingrediënten (25%):</strong> Authentic, fresh, halal/kosher when needed<br>
+                    🏢 <strong>Locatie & utilities (20%):</strong> Professional keuken, insurance, cleaning<br>
+                    📚 <strong>Cultural research (10%):</strong> Recipe authentication, story verification<br>
+                    📈 <strong>Business growth (5%):</strong> New equipment, expansion, marketing<br><br>
+
+                    <strong>Wat we NIET bezuinigen op:</strong><br>
+                    ❌ Cheap ingredients → We buy from Middle Eastern importers<br>
+                    ❌ Generic recipes → Every dish has authentic story<br>
+                    ❌ Rushed sessions → 3 hours minimum voor proper learning<br>
+                    ❌ Large groups → Max 12 people voor personal attention<br><br>
+
+                    <strong>Why authenticity costs more:</strong><br>
+                    🌍 Import spices from origin countries<br>
+                    👥 Pay instructors fair wage voor cultural knowledge<br>
+                    📖 Research time voor historical accuracy<br>
+                    🏆 Small batches = higher quality, higher cost<br><br>
+
+                    <strong>Our promise:</strong><br>
+                    Every euro you pay goes into making your experience unforgettable. We compete on quality, not price! 💎<br><br>
+
+                    Appreciate deze transparency? Is authenticity worth the investment voor jou? 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Financial transparency + value justification + authenticity positioning |
+                    📸 <strong>Visual:</strong> Cost breakdown infographic + premium ingredients showcase |
+                    🎯 <strong>CTA:</strong> Value appreciation discussion
+                </div>
+            </div>
+
+            <!-- Post 38 -->
+            <div class="post-example impressie-boekingen">
+                <div class="post-header">
+                    <div class="post-date">2 juli 2026</div>
+                    <div class="post-type type-impressie">🎓 Impressie boekingen</div>
+                </div>
+                <div class="post-content">
+                    <strong>Radboud University internationale studenten: Food diplomacy in actie! 🎓🌍</strong><br><br>
+
+                    25 studenten uit 12 landen, 1 mission: understand Dutch culture through Middle Eastern lens. What an academical experiment! 📚🧪<br><br>
+
+                    <strong>🌍 REPRESENTED COUNTRIES:</strong><br>
+                    🇳🇱 Netherlands (3) • 🇩🇪 Germany (4) • 🇮🇹 Italy (2)<br>
+                    🇵🇱 Poland (3) • 🇪🇸 Spain (2) • 🇫🇷 France (2)<br>
+                    🇧🇷 Brazil (2) • 🇮🇳 India (2) • 🇨🇳 China (2)<br>
+                    🇰🇷 South Korea (1) • 🇳🇬 Nigeria (1) • 🇲🇽 Mexico (1)<br><br>
+
+                    <strong>Their cultural food experiment:</strong><br>
+                    📝 <strong>Research question:</strong> "Can food bridge cultural gaps faster than traditional integration methods?"<br>
+                    🧪 <strong>Method:</strong> Cook together, share stories, measure connection levels<br>
+                    📊 <strong>Results:</strong> Off the charts bonding in 3 hours!<br><br>
+
+                    <strong>Student quotes (academic edition):</strong><br>
+                    💬 <strong>Maria (Spain):</strong> "Food sociology is real - we bypassed small talk straight to meaningful conversation"<br>
+                    💬 <strong>Ahmed (Nigeria):</strong> "My grandmother's spices + Middle Eastern techniques = new fusion possibilities"<br>
+                    💬 <strong>Li Wei (China):</strong> "Sharing recipes = sharing family history. Very efficient cultural exchange!"<br><br>
+
+                    <strong>Professor feedback:</strong><br>
+                    "This workshop achieved more cross-cultural understanding in 3 hours than semester of theoretical multicultural studies. Experiential learning at its best!" 🎯<br><br>
+
+                    <strong>Radboud University:</strong> Jullie students zijn de future leaders - keep fostering this openness! 🚀<br><br>
+
+                    Students: hoe leer jij beste about andere culturen? Books of experiences? 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Academic endorsement + international diversity + experiential learning |
+                    📸 <strong>Visual:</strong> World map with student countries + diverse cooking group |
+                    🎯 <strong>CTA:</strong> Learning method preference discussion
+                </div>
+            </div>
+
+            <!-- Post 39 -->
+            <div class="post-example proef-de-wereld">
+                <div class="post-header">
+                    <div class="post-date">9 juli 2026</div>
+                    <div class="post-type type-proef">🧊 Proef de wereld</div>
+                </div>
+                <div class="post-content">
+                    <strong>Summer cooling Middle Eastern style: Forget ice cream, try these! 🧊❄️</strong><br><br>
+
+                    30°C in Nijmegen = time voor desert survival techniques! Middle Eastern people have been beating heat for millennia - hier are their secrets! 🏜️➡️🇳🇱<br><br>
+
+                    <strong>🥤 COOLING DRINKS (Middle Eastern air-conditioning):</strong><br>
+                    🌹 <strong>Jallab:</strong> Carob + rose water + pine nuts = instant cooling<br>
+                    🥛 <strong>Ayran:</strong> Salted yogurt drink = electrolyte replacement<br>
+                    🌿 <strong>Mint lemonade:</strong> Fresh mint + lemon = natural cooler<br>
+                    🍉 <strong>Watermelon agua fresca:</strong> Blended watermelon + lime<br><br>
+
+                    <strong>🥗 COOLING FOODS (eat your air-conditioning):</strong><br>
+                    🥒 <strong>Cucumber yogurt:</strong> 95% water content + probiotics<br>
+                    🍅 <strong>Cold gazpacho Middle Eastern style:</strong> Tomato + herbs<br>
+                    🌿 <strong>Tabouleh:</strong> Raw parsley = natural body cooler<br>
+                    🍉 <strong>Watermelon feta salad:</strong> Sweet + salty + cooling<br><br>
+
+                    <strong>🧠 COOLING PSYCHOLOGY:</strong><br>
+                    🌶️ Hot spices make you sweat = natural cooling<br>
+                    💧 High water content foods = internal hydration<br>
+                    🧂 Salt replacement = prevents dehydration<br>
+                    🌿 Fresh herbs = natural cooling compounds<br><br>
+
+                    <strong>Nederlandse summer survival challenge:</strong><br>
+                    This week: skip ice cream één dag, try Middle Eastern cooling method instead! Your body will thank you! 🙏<br><br>
+
+                    <strong>Climate change reality:</strong><br>
+                    Nederlandse summers getting hotter = time to learn from hot climate experts! 🌡️📈<br><br>
+
+                    Wat is jouw go-to hot weather survival food? En gaat je het ME style proberen? 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Seasonal relevance + practical solutions + climate adaptation |
+                    📸 <strong>Visual:</strong> Cooling Middle Eastern drinks + temperature comparison infographic |
+                    🎯 <strong>CTA:</strong> Hot weather food preferences + method trial
+                </div>
+            </div>
+
+            <!-- Post 40 -->
+            <div class="post-example kijkje-keuken">
+                <div class="post-header">
+                    <div class="post-date">16 juli 2026</div>
+                    <div class="post-type type-kijkje">🎥 Kijkje in de keuken</div>
+                </div>
+                <div class="post-content">
+                    <strong>Workshop blooper reel: Wanneer cultural cooking gaat wrong! 😅🎬</strong><br><br>
+
+                    Na 60+ workshops hebben we seen it all! Time voor honest blooper reel - because perfect cooking is myth, laughter is real! 🤣<br><br>
+
+                    <strong>🔥 CLASSIC WORKSHOP FAILS:</strong><br>
+                    💥 <strong>"Is dit normaal?"</strong> - pointing at perfectly normal fermented yogurt smell<br>
+                    🧂 <strong>"Beetje meer zout"</strong> - adds 3 tablespoons instead of pinch<br>
+                    ⏰ <strong>"How long is 'until golden'?"</strong> - presents charcoal black onions<br>
+                    🌶️ <strong>"I can handle spicy"</strong> - tears streaming after one bite<br><br>
+
+                    <strong>🏆 MEMORABLE MOMENTS:</strong><br>
+                    😂 Participant tried to flip flatbread with bare hands<br>
+                    🤯 Someone added sugar to hummus "to make it more Dutch"<br>
+                    💭 "Can I make this gluten-free?" - about bulgur wheat dish<br>
+                    🙋‍♀️ "Where do you buy lamb in Nijmegen?" - during vegetarian workshop<br><br>
+
+                    <strong>Cultural confusion gold:</strong><br>
+                    💬 "Is this the correct way to hold pita?" (There is no wrong way)<br>
+                    💬 "Should I use Dutch or English measuring?" (Food is universal)<br>
+                    💬 "Can I Instagram this?" (Always yes!)<br><br>
+
+                    <strong>Best instructor reactions:</strong><br>
+                    🧡 <strong>Noura:</strong> "In Lebanon, we say cooking mistakes = more character!"<br>
+                    💜 <strong>Amira:</strong> "If you don't burn something, you're not trying hard enough!"<br><br>
+
+                    <strong>Truth:</strong> Workshop "fails" often create the best memories en strongest bonding! Perfection is overrated! 💫<br><br>
+
+                    Deel jouw kitchen disaster story! We love authenticity over perfection! 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Humanizing content + failure celebration + authenticity over perfection |
+                    📸 <strong>Visual:</strong> Funny cooking fails compilation + laughing workshop participants |
+                    🎯 <strong>CTA:</strong> Kitchen disaster story sharing
+                </div>
+            </div>
+        </section>
+
+        <!-- Posts 41-50 -->
+        <section class="posts-section">
+            <h2>📱 Posts 41-50: Future Vision & Community Celebration</h2>
+
+            <!-- Post 41 -->
+            <div class="post-example aankondigingen">
+                <div class="post-header">
+                    <div class="post-date">23 juli 2026</div>
+                    <div class="post-type type-aankondiging">🏠 Aankondigingen</div>
+                </div>
+                <div class="post-content">
+                    <strong>At-home workshops nu beschikbaar: GoedUitje komt naar jou! 🏠🚗</strong><br><br>
+
+                    Jullie vroegen het, wij leverden! Starting augustus kunnen we jullie eigen keuken transformeren in cultural cooking paradise! 🎯✨<br><br>
+
+                    <strong>🏠 HOE HET WERKT:</strong><br>
+                    📞 <strong>Planning call:</strong> Menu keuze + dietary requirements<br>
+                    📦 <strong>Ingredient delivery:</strong> Wij brengen alles mee<br>
+                    👨‍🍳 <strong>Expert instructor:</strong> 3 uur personal workshop<br>
+                    📚 <strong>Recipe cards:</strong> Take-home memories<br>
+                    🧽 <strong>Clean-up:</strong> Wij ruimen op, jij geniet na!<br><br>
+
+                    <strong>🎯 PERFECT VOOR:</strong><br>
+                    👨‍👩‍👧‍👦 <strong>Families:</strong> Kids-safe environment, personal pace<br>
+                    🎂 <strong>Celebrations:</strong> Birthday parties, anniversaries<br>
+                    🏢 <strong>Small teams:</strong> 4-8 collega's, intimate setting<br>
+                    ♿ <strong>Accessibility:</strong> Physical limitations, no problem!<br><br>
+
+                    <strong>📍 SERVICE AREA:</strong><br>
+                    Nijmegen + 20km radius = Arnhem, Wijchen, Oss, Cuijk covered!<br><br>
+
+                    <strong>💰 PRICING:</strong><br>
+                    🏠 <strong>At-home fee:</strong> €50 extra voor travel + setup<br>
+                    👥 <strong>Group size:</strong> 4-8 people optimal<br>
+                    ⏰ <strong>Duration:</strong> 3 uur minimum<br>
+                    📅 <strong>Booking:</strong> 1 week advance notice<br><br>
+
+                    <strong>Launch special:</strong> First 10 at-home bookings = free dessert workshop included! 🍯<br><br>
+
+                    Ready to transform jouw keuken? DM ons voor availability! 📱<br><br>
+
+                    Tag friends die this at-home experience zouden love! 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> New service launch + convenience positioning + launch special |
+                    📸 <strong>Visual:</strong> Home kitchen transformation + instructor in cozy setting |
+                    🎯 <strong>CTA:</strong> Service inquiry + friend tagging
+                </div>
+            </div>
+
+            <!-- Post 42 -->
+            <div class="post-example door-onze-ogen">
+                <div class="post-header">
+                    <div class="post-date">30 juli 2026</div>
+                    <div class="post-type type-door">🎨 Door Onze Ogen</div>
+                </div>
+                <div class="post-content">
+                    <strong>Hassan's Dutch integration test: Passed via Nederlandse oma's recipe! 👵🇳🇱</strong><br><br>
+
+                    "Voor mijn naturalisatie exam moest ik Nederlandse cultuur begrijpen. Maar books not enough - ik learned through Mrs. Jansen's keuken!" 📖➡️🍳<br><br>
+
+                    <strong>Hassan's Nederlandse cultural discovery:</strong><br>
+                    👵 <strong>Meet Mrs. Jansen:</strong> 78-year-old neighbor who adopted Hassan<br>
+                    🥔 <strong>Stamppot lessons:</strong> "Egyptian rice technique works voor aardappelen!"<br>
+                    🍪 <strong>Stroopwafel secrets:</strong> "Like Egyptian raqaq, maar met siroop!"<br>
+                    ☕ <strong>Koffie ritual:</strong> "Nederlandse version of Arabic coffee hospitality"<br><br>
+
+                    <strong>Cultural exchange magic:</strong><br>
+                    🇪🇬 Hassan taught Mrs. Jansen: koshari, ful medames<br>
+                    🇳🇱 Mrs. Jansen taught Hassan: erwtensoep, oliebollen<br>
+                    ❤️ <strong>Result:</strong> Cross-cultural cooking friendship!<br><br>
+
+                    <strong>Hassan's exam story:</strong><br>
+                    📝 <strong>Question:</strong> "What is typical Nederlandse social behavior?"<br>
+                    ✍️ <strong>Hassan's answer:</strong> "Invite neighbors voor coffee and homemade treats when they help you"<br>
+                    ✅ <strong>Examiner:</strong> "Perfect! You understand gezelligheid!"<br><br>
+
+                    <strong>Mrs. Jansen @ workshop visit:</strong><br>
+                    💬 "Hassan cooks better Egyptian food dan most restaurants! And his Dutch stamppot is getting very good too!"<br><br>
+
+                    <strong>Hassan's advice:</strong><br>
+                    "Integration is not forgetting your culture - it's adding new flavors to your existing recipe. I am Egyptian-Dutch now!" 🇪🇬🇳🇱<br><br>
+
+                    Hebben jullie een Mrs. Jansen in je leven? Cultural cooking mentors welcome! 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Integration story + cross-cultural friendship + community building |
+                    📸 <strong>Visual:</strong> Hassan and Mrs. Jansen cooking together + cultural flag fusion |
+                    🎯 <strong>CTA:</strong> Cultural mentor appreciation
+                </div>
+            </div>
+
+            <!-- Post 43 -->
+            <div class="post-example proef-de-wereld">
+                <div class="post-header">
+                    <div class="post-date">6 augustus 2026</div>
+                    <div class="post-type type-proef">🥙 Proef de wereld</div>
+                </div>
+                <div class="post-content">
+                    <strong>Shawarma science: Waarom het verticale vlees zo geniaal is! 🥙🔬</strong><br><br>
+
+                    Elke Nederlandse stad heeft shawarma tent, maar weet je WHY deze cooking method zo brilliant is? Time voor meat science masterclass! 🧪🥩<br><br>
+
+                    <strong>🔬 SHAWARMA COOKING SCIENCE:</strong><br>
+                    🌀 <strong>Vertical rotation:</strong> Even heat distribution, gravity drainage<br>
+                    🔥 <strong>Radiant heat:</strong> Outside crisps terwijl inside stays juicy<br>
+                    🥩 <strong>Meat layering:</strong> Fat renders down, bastes lower layers<br>
+                    ⏰ <strong>Continuous cooking:</strong> Fresh layers added, perfect temperature maintained<br><br>
+
+                    <strong>🏺 HISTORICAL GENIUS:</strong><br>
+                    🇹🇷 <strong>Ottoman invention:</strong> 19th century Turkish innovation<br>
+                    🐑 <strong>Lamb tradition:</strong> Using whole animal efficiently<br>
+                    🏛️ <strong>Street food perfect:</strong> Fast serving, consistent quality<br>
+                    🌍 <strong>Global takeover:</strong> Now in every world city!<br><br>
+
+                    <strong>Nederlandse shawarma evolution:</strong><br>
+                    📈 <strong>1970s:</strong> First Turkish immigrants bring technique<br>
+                    🍟 <strong>1980s:</strong> Dutch addition = patat erbij<br>
+                    🧄 <strong>1990s:</strong> Garlic sauce becomes standard<br>
+                    🥗 <strong>2000s:</strong> Salad options expand<br>
+                    🌯 <strong>2010s:</strong> Tortilla wraps introduced<br><br>
+
+                    <strong>Workshop shawarma challenge:</strong><br>
+                    We can't do vertical spit at home, BUT we can recreate flavors + technique with oven method! Same marinades, layered cooking! 🏠<br><br>
+
+                    <strong>Cultural respect note:</strong><br>
+                    Turkish/Arab communities perfected this - we learn from masters, not "improve" perfection! 🙏<br><br>
+
+                    Wat is jouw favoriete shawarma tent in Nijmegen? En waarom die specifiek? 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Food science + cultural appreciation + local connection |
+                    📸 <strong>Visual:</strong> Shawarma science diagram + local shawarma shop appreciation |
+                    🎯 <strong>CTA:</strong> Local shawarma recommendation sharing
+                </div>
+            </div>
+
+            <!-- Post 44 -->
+            <div class="post-example behind-scenes">
+                <div class="post-header">
+                    <div class="post-date">13 augustus 2026</div>
+                    <div class="post-type type-behind">📊 Behind the Scenes</div>
+                </div>
+                <div class="post-content">
+                    <strong>One year later: GoedUitje door de numbers! 📊🎂</strong><br><br>
+
+                    12 maanden geleden was GoedUitje just an idea. Today = thriving cultural bridge in Nijmegen! Let's look at the incredible journey... 🚀<br><br>
+
+                    <strong>📈 THE NUMBERS THAT MATTER:</strong><br>
+                    👥 <strong>Workshop participants:</strong> 450+ people<br>
+                    🏢 <strong>Corporate clients:</strong> 25 companies<br>
+                    🌍 <strong>Countries represented:</strong> 18 different cultures<br>
+                    ⭐ <strong>Average rating:</strong> 4.8/5 stars<br>
+                    📱 <strong>Social media:</strong> 750+ engaged followers<br>
+                    🍽️ <strong>Dishes taught:</strong> 40+ authentic recipes<br><br>
+
+                    <strong>💰 FINANCIAL TRANSPARENCY:</strong><br>
+                    💼 Revenue: €45,000 (reinvested in growth)<br>
+                    👩‍🍳 Instructor payments: €18,000 (40%)<br>
+                    🥘 Ingredient costs: €11,250 (25%)<br>
+                    🏢 Operations: €9,000 (20%)<br>
+                    📚 Development: €4,500 (10%)<br>
+                    💾 Saved for expansion: €2,250 (5%)<br><br>
+
+                    <strong>❤️ EMOTIONAL IMPACT:</strong><br>
+                    💬 "Changed how my family eats dinner"<br>
+                    💬 "Our team communication improved dramatically"<br>
+                    💬 "My kids now ask about different cultures"<br>
+                    💬 "Cooking became my stress relief"<br><br>
+
+                    <strong>🎯 WHAT'S NEXT:</strong><br>
+                    🏙️ Arnhem location opening September<br>
+                    👶 Kids workshops launching October<br>
+                    📦 Meal kit delivery November<br>
+                    🇮🇳 New cuisines: Indian, Thai, Korean<br><br>
+
+                    <strong>Thank you note:</strong><br>
+                    Every workshop participant, every social media interaction, every recommendation = you built this with us! 🙏✨<br><br>
+
+                    What has been jouw biggest GoedUitje impact? Personal growth? Team building? New friendships? 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Annual milestone + transparency + impact measurement + gratitude |
+                    📸 <strong>Visual:</strong> Year in review infographic + participant testimonials collage |
+                    🎯 <strong>CTA:</strong> Personal impact reflection sharing
+                </div>
+            </div>
+
+            <!-- Post 45 -->
+            <div class="post-example impressie-boekingen">
+                <div class="post-header">
+                    <div class="post-date">20 augustus 2026</div>
+                    <div class="post-type type-impressie">💒 Impressie boekingen</div>
+                </div>
+                <div class="post-content">
+                    <strong>Love story special: Engagement party Middle Eastern style! 💍❤️</strong><br><br>
+
+                    Tom (Nederlandse) en Layla (Libanese) booked private workshop voor engagement announcement. 30 friends, 2 cultures, 1 love story - en the most emotional workshop ever! 😭💕<br><br>
+
+                    <strong>💕 THE LOVE STORY SETUP:</strong><br>
+                    🤵 <strong>Tom's plan:</strong> Surprise Layla with Lebanese family recipes<br>
+                    👰 <strong>Layla's surprise:</strong> Tom had been secretly learning from her teta<br>
+                    💍 <strong>The moment:</strong> Tom proposed terwijl making kibbeh samen<br>
+                    😭 <strong>Everyone:</strong> Crying into their hummus!<br><br>
+
+                    <strong>Cultural fusion celebration:</strong><br>
+                    🇳🇱 <strong>Dutch guests:</strong> Learning traditional Lebanese engagement foods<br>
+                    🇱🇧 <strong>Lebanese family:</strong> Teaching Tom's family their secrets<br>
+                    🎉 <strong>Party planning:</strong> Lebanese dabke dancing + Dutch gezelligheid<br>
+                    📸 <strong>Memory making:</strong> Recipe cards as engagement favors<br><br>
+
+                    <strong>Emotional highlights:</strong><br>
+                    💬 <strong>Layla's teta:</strong> "Tom cooks better kibbeh dan some Lebanese boys!"<br>
+                    💬 <strong>Tom's moeder:</strong> "I never understood why Layla's food was so special - now I do!"<br>
+                    💬 <strong>Best man:</strong> "This is the most romantic proposal ever - through food!"<br><br>
+
+                    <strong>Wedding planning update:</strong><br>
+                    They're planning Lebanese-Dutch fusion wedding menu - wij are already booked voor rehearsal dinner workshop! 🥂<br><br>
+
+                    <strong>Tom & Layla:</strong> Thank you for letting us be part of your love story! ❤️<br><br>
+
+                    Would you propose/be proposed to during cooking? Romantic of messy? 😍👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Love story marketing + cultural fusion + emotional connection |
+                    📸 <strong>Visual:</strong> Proposal moment + two families cooking together |
+                    🎯 <strong>CTA:</strong> Romantic cooking preference discussion
+                </div>
+            </div>
+
+            <!-- Post 46 -->
+            <div class="post-example proef-de-wereld">
+                <div class="post-header">
+                    <div class="post-date">27 augustus 2026</div>
+                    <div class="post-type type-proef">🍯 Proef de wereld</div>
+                </div>
+                <div class="post-content">
+                    <strong>Honey deep dive: Waarom Middle Eastern desserts zo uniek zijn! 🍯✨</strong><br><br>
+
+                    Nederlandse desserts = suiker + boter. Middle Eastern desserts = honey + nuts + rose water + centuries of sophistication! Time to explore why! 🌹🥜<br><br>
+
+                    <strong>🍯 HONEY: THE ORIGINAL SWEETENER</strong><br>
+                    🏺 <strong>Historical context:</strong> Sugar was expensive, honey was local<br>
+                    🌿 <strong>Floral complexity:</strong> Orange blossom, wildflower, thyme honey<br>
+                    💊 <strong>Health benefits:</strong> Antioxidants, antibacterial properties<br>
+                    🎨 <strong>Texture mastery:</strong> From liquid drizzles to chewy nougats<br><br>
+
+                    <strong>🌰 NUTS: TEXTURE + NUTRITION HEROES</strong><br>
+                    🥜 <strong>Pistachios:</strong> Persian green gold, royal dessert garnish<br>
+                    🌰 <strong>Almonds:</strong> Protein power, marzipan traditions<br>
+                    🌻 <strong>Pine nuts:</strong> Buttery finish, Mediterranean luxury<br>
+                    🥥 <strong>Sesame:</strong> Tahini base, historical trading commodity<br><br>
+
+                    <strong>🌹 FLORAL WATERS: PERFUME YOU CAN EAT</strong><br>
+                    🌹 <strong>Rose water:</strong> Persian romance in desserts<br>
+                    🌼 <strong>Orange blossom:</strong> Lebanese spring captured<br>
+                    🌿 <strong>Mint essence:</strong> Cooling finish contrast<br><br>
+
+                    <strong>Nederlandse vs Middle Eastern approach:</strong><br>
+                    🇳🇱 <strong>Dutch:</strong> Chocolate, caramel, simple sweetness<br>
+                    🌍 <strong>Middle Eastern:</strong> Layer complexity, historical significance, cultural stories in every bite<br><br>
+
+                    <strong>Workshop dessert masterclass idea:</strong><br>
+                    Make 4 desserts using same honey base: baklava, muhallabia, ma'amoul, knafeh - show how technique creates different experiences! 🎓<br><br>
+
+                    Honest question: Are you ready voor desserts dat more complex dan stroopwafel? 😄👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Educational content + complexity appreciation + cultural sophistication |
+                    📸 <strong>Visual:</strong> Honey varieties + Middle Eastern dessert comparison |
+                    🎯 <strong>CTA:</strong> Dessert complexity preference discussion
+                </div>
+            </div>
+
+            <!-- Post 47 -->
+            <div class="post-example stadsspel-snapshot">
+                <div class="post-header">
+                    <div class="post-date">3 september 2026</div>
+                    <div class="post-type type-stadsspel">🏆 Stadsspel Snapshot</div>
+                </div>
+                <div class="post-content">
+                    <strong>Nijmegen Food Quest winner: Team "Hungry Historians" crushes it! 🏆📚</strong><br><br>
+
+                    8 teams, 5 challenges, 3 uur van pure competitive culinary adventure door Nijmegen! Team Hungry Historians dominated with strategy + cultural knowledge! 🧠🍴<br><br>
+
+                    <strong>🏆 WINNING TEAM PERFORMANCE:</strong><br>
+                    ⚡ <strong>Challenge 1:</strong> Found best tahini in 12 minutes (record!)<br>
+                    🏛️ <strong>Challenge 2:</strong> Connected Roman trade routes to spice markets<br>
+                    📱 <strong>Challenge 3:</strong> Taught local kid Arabic spice names<br>
+                    🌿 <strong>Challenge 4:</strong> Identified 8/10 Middle Eastern herbs blind<br>
+                    👨‍🍳 <strong>Final cook:</strong> Perfect mezze platter in 45 minutes<br><br>
+
+                    <strong>Other team highlights:</strong><br>
+                    🤣 <strong>"Lost Foodies":</strong> Got distracted by every food truck<br>
+                    🔍 <strong>"Spice Detectives":</strong> Interviewed 15 locals about Turkish shops<br>
+                    📚 <strong>"Cultural Explorers":</strong> Took notes like university research<br><br>
+
+                    <strong>💬 WINNER QUOTES:</strong><br>
+                    💭 <strong>Sarah (Team Captain):</strong> "We studied Middle Eastern history last year - perfect training!"<br>
+                    💭 <strong>Mark:</strong> "Nijmegen has so much cultural diversity we never noticed!"<br>
+                    💭 <strong>Lisa:</strong> "Competitive cooking is our new favorite sport!"<br><br>
+
+                    <strong>🎁 WINNING PRIZES:</strong><br>
+                    🍯 Private baklava masterclass<br>
+                    📚 Signed Middle Eastern cookbook<br>
+                    🏆 GoedUitje Food Quest Champions trophy<br>
+                    📱 Feature op onze social media (obviously! 😄)<br><br>
+
+                    <strong>Next Food Quest:</strong> Oktober - Halloween theme met autumn Middle Eastern ingredients! 🎃<br><br>
+
+                    Which team name zou jij kiezen? En think you could beat Hungry Historians? 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Event recap + winner celebration + competitive element + next event teaser |
+                    📸 <strong>Visual:</strong> Winning team with trophy + challenge action shots |
+                    🎯 <strong>CTA:</strong> Team name ideas + competitive challenge
+                </div>
+            </div>
+
+            <!-- Post 48 -->
+            <div class="post-example kijkje-keuken">
+                <div class="post-header">
+                    <div class="post-date">10 september 2026</div>
+                    <div class="post-type type-kijkje">👶 Kijkje in de keuken</div>
+                </div>
+                <div class="post-content">
+                    <strong>Kids workshop sneak peek: 6-year-old Amelia makes perfect hummus! 👶👨‍🍳</strong><br><br>
+
+                    "I want to cook like the grown-ups!" zei Amelia tijdens onze test kids workshop. Challenge accepted! 3 uur later = mini Middle Eastern chef born! 🌟<br><br>
+
+                    <strong>👶 KIDS WORKSHOP ADAPTATIONS:</strong><br>
+                    🔪 <strong>Safety first:</strong> Plastic knives, adult supervision every step<br>
+                    🎨 <strong>Visual learning:</strong> Color-coded ingredients, picture recipes<br>
+                    ⏰ <strong>Shorter attention:</strong> 15-minute tasks, celebration breaks<br>
+                    🏆 <strong>Achievement focus:</strong> Everyone is chef expert at something<br><br>
+
+                    <strong>What 8 kids (age 6-12) accomplished:</strong><br>
+                    🥣 <strong>Perfect hummus:</strong> "It's like play-dough maar yummy!"<br>
+                    🥙 <strong>Mini pita breads:</strong> "I made this with my hands!"<br>
+                    🌿 <strong>Herb identification:</strong> "Mint smells like toothpaste!"<br>
+                    🎨 <strong>Colorful tabouleh:</strong> "Look, it's green like grass!"<br><br>
+
+                    <strong>Kid quotes die ons deden smelten:</strong><br>
+                    💬 <strong>Lucas (7):</strong> "Can we eat with our hands like in the stories?"<br>
+                    💬 <strong>Zara (9):</strong> "My oma in Morocco makes this too!"<br>
+                    💬 <strong>Emma (6):</strong> "I'm gonna teach mama at home!"<br>
+                    💬 <strong>Daan (11):</strong> "This is better than McDonald's!"<br><br>
+
+                    <strong>Parent feedback:</strong><br>
+                    👨‍👩‍👧‍👦 "They came home talking about Syria and Lebanon like travel experts"<br>
+                    👨‍👩‍👧‍👦 "First time my kid voluntarily ate vegetables"<br>
+                    👨‍👩‍👧‍👦 "Cultural education through food = genius approach"<br><br>
+
+                    <strong>Kids workshops officially launching October!</strong><br>
+                    Age 6-12, cultural cooking adventures! 🚀<br><br>
+
+                    Tag ouders die dit perfect zouden vinden voor hun little chefs! 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Kids workshop preview + safety emphasis + educational value |
+                    📸 <strong>Visual:</strong> Kids cooking safely + proud moments with finished dishes |
+                    🎯 <strong>CTA:</strong> Parent tagging + kids workshop interest
+                </div>
+            </div>
+
+            <!-- Post 49 -->
+            <div class="post-example door-onze-ogen">
+                <div class="post-header">
+                    <div class="post-date">17 september 2026</div>
+                    <div class="post-type type-door">🎓 Door Onze Ogen</div>
+                </div>
+                <div class="post-content">
+                    <strong>Noura's PhD defense: "Cultural Integration Through Culinary Education" 🎓📚</strong><br><br>
+
+                    Plot twist: Onze beloved Lebanese instructor Noura has been writing PhD dissertation about... ons! GoedUitje = her research subject! Mind blown! 🤯💥<br><br>
+
+                    <strong>📊 NOURA'S RESEARCH FINDINGS:</strong><br>
+                    🧠 <strong>Hypothesis:</strong> "Food education reduces cultural prejudice better dan traditional integration methods"<br>
+                    📈 <strong>Results:</strong> 89% of workshop participants showed increased cultural openness<br>
+                    ⏰ <strong>Timeline:</strong> Cultural attitude changes detectable after just 1 workshop<br>
+                    🎯 <strong>Control group:</strong> Traditional lectures vs hands-on cooking<br><br>
+
+                    <strong>Academic quotes from her defense:</strong><br>
+                    💬 <strong>Professor Hansen:</strong> "This research revolutionizes our understanding of experiential learning"<br>
+                    💬 <strong>Integration Expert:</strong> "Concrete proof dat food breaks barriers faster dan policy"<br>
+                    💬 <strong>Cultural Anthropologist:</strong> "Noura documents wat we suspected maar never measured"<br><br>
+
+                    <strong>🏆 PHD THESIS CONCLUSIONS:</strong><br>
+                    ✅ Cooking together = faster trust building dan traditional methods<br>
+                    ✅ Cultural stories during food prep = higher retention dan classroom lectures<br>
+                    ✅ Participants 67% more likely to visit Middle Eastern restaurants na workshop<br>
+                    ✅ Corporate teams show 34% better cross-cultural collaboration scores<br><br>
+
+                    <strong>Noura's secret confession:</strong><br>
+                    "I came to Nederland voor PhD. GoedUitje became both my passion project EN research laboratory. Jullie were all unknowing research participants - en jullie made my thesis possible!" 😄<br><br>
+
+                    <strong>Now:</strong> Dr. Noura officially! But still onze favorite hummus expert! 🥣👩‍🎓<br><br>
+
+                    Did you know je cultural attitudes waren being scientifically measured? Feel honored! 👇
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Behind-scenes revelation + scientific validation + community pride |
+                    📸 <strong>Visual:</strong> Noura in graduation cap + research findings infographic |
+                    🎯 <strong>CTA:</strong> Research participant appreciation + academic validation pride
+                </div>
+            </div>
+
+            <!-- Post 50 -->
+            <div class="post-example impressie-boekingen">
+                <div class="post-header">
+                    <div class="post-date">24 september 2026</div>
+                    <div class="post-type type-impressie">🎉 Impressie boekingen</div>
+                </div>
+                <div class="post-content">
+                    <strong>50 posts milestone: GoedUitje community, you are incredible! 🎉💫</strong><br><br>
+
+                    Van post #1 "Welkom bij GoedUitje" tot nu = 8 maanden van growth, laughter, cultural exchange en SO MUCH FOOD! Let's celebrate what we built together! 🚀❤️<br><br>
+
+                    <strong>🏆 COMMUNITY ACHIEVEMENTS:</strong><br>
+                    👥 <strong>850+ followers:</strong> From zero to engaged food family<br>
+                    🏢 <strong>75 workshops:</strong> Corporate teams to families to friends<br>
+                    🌍 <strong>500+ participants:</strong> Cultural bridges built één person at a time<br>
+                    💬 <strong>2,000+ comments:</strong> Stories, questions, recipe exchanges<br>
+                    ⭐ <strong>4.9/5 rating:</strong> Maintained across all platforms<br><br>
+
+                    <strong>Most popular posts (your favorites!):</strong><br>
+                    🥣 <strong>Post #23:</strong> Perfect hummus 6-step method (200+ likes)<br>
+                    💕 <strong>Post #45:</strong> Tom & Layla engagement story (150+ hearts)<br>
+                    🎓 <strong>Post #49:</strong> Noura's PhD revelation (120+ surprised reactions)<br>
+                    😂 <strong>Post #40:</strong> Workshop blooper reel (100+ laugh reactions)<br><br>
+
+                    <strong>🌟 COMMUNITY MEMBER SPOTLIGHTS:</strong><br>
+                    🏆 <strong>Sarah:</strong> From "ik verbrand water" tot regular Lebanese dinner host<br>
+                    💼 <strong>PostNL team:</strong> Monthly cultural cooking heeft team transformed<br>
+                    👶 <strong>Kids workshop families:</strong> Children asking voor Middle Eastern lunches<br>
+                    💒 <strong>Tom & Layla:</strong> Wedding planning with fusion menu (we're catering!)<br><br>
+
+                    <strong>What started as cooking workshops became:</strong><br>
+                    🤝 Cultural integration laboratory<br>
+                    📚 Academic research validation<br>
+                    💼 Corporate team building revolution<br>
+                    👨‍👩‍👧‍👦 Family bonding through food exploration<br>
+                    🌍 Nijmegen's cultural food community hub<br><br>
+
+                    <strong>Thank you for:</strong><br>
+                    ❤️ Every like, comment, share, story<br>
+                    📸 Beautiful food photos en workshop memories<br>
+                    🤗 Welcoming our instructors as family<br>
+                    🚀 Supporting our growth from idea tot movement<br><br>
+
+                    <strong>Next 50 posts = even more magic!</strong> Ready voor this journey to continue? ✨<br><br>
+
+                    Share your favorite GoedUitje memory in comments! Let's celebrate each other! 👇🎉
+                </div>
+                <div class="post-meta">
+                    💡 <strong>Strategie:</strong> Milestone celebration + community appreciation + achievements showcase + future excitement |
+                    📸 <strong>Visual:</strong> Journey collage from post 1 to 50 + community highlights |
+                    🎯 <strong>CTA:</strong> Memory sharing + community celebration
+                </div>
+            </div>
+        </section>
+
+        <footer style="text-align: center; margin-top: 2rem; padding: 1rem; color: #666; background: white; border-radius: 8px;">
+            <h3 style="color: #1877f2; margin-bottom: 0.5rem;">🎯 30 New Facebook Posts Complete</h3>
+            <small>Posts 21-50 following 8 content pillars with color coding<br>
+            Ready for multi-platform deployment: Facebook, Instagram, LinkedIn versions</small>
+        </footer>
+    </div>
+</body>
+</html>

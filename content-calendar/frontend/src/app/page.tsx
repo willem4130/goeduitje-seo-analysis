@@ -3,7 +3,7 @@
 import { useState, useEffect, useMemo } from 'react';
 import { Calendar, dateFnsLocalizer, Views, Event as CalendarEvent } from 'react-big-calendar';
 import withDragAndDrop, { withDragAndDropProps } from 'react-big-calendar/lib/addons/dragAndDrop';
-import { format, parse, startOfWeek, getDay } from 'date-fns';
+import { format, parse, startOfWeek, getDay, addMonths, subMonths } from 'date-fns';
 import { enUS } from 'date-fns/locale';
 import axios from 'axios';
 
@@ -49,6 +49,11 @@ interface CalendarEventWithData extends CalendarEvent {
   hashtags?: string;
 }
 
+// Extend the Event type to include id
+interface EventWithId extends CalendarEvent {
+  id: number;
+}
+
 interface RawDataPost {
   id?: string;
   caption?: string;
@@ -73,6 +78,10 @@ export default function ContentCalendar() {
   const [showRawData, setShowRawData] = useState(false);
   const [rawInstagramData, setRawInstagramData] = useState<RawDataPost[]>([]);
   const [rawLinkedinData, setRawLinkedinData] = useState<RawDataPost[]>([]);
+
+  // Calendar navigation state - Start in September 2024 where posts exist
+  const [currentDate, setCurrentDate] = useState(new Date(2024, 8, 1)); // September 2024
+  const [currentView, setCurrentView] = useState<any>(Views.MONTH);
 
   // Edit modal state
   const [editingPost, setEditingPost] = useState<Post | null>(null);
@@ -186,17 +195,18 @@ export default function ContentCalendar() {
   // Handle drag and drop
   const onEventDrop: withDragAndDropProps['onEventDrop'] = async ({ event, start, end }) => {
     try {
+      const eventWithId = event as EventWithId;
       const updatedPost = {
-        id: event.id,
+        id: eventWithId.id,
         title: event.title,
         content: (event as CalendarEventWithData).content,
         platform: (event as CalendarEventWithData).platform,
         post_type: (event as CalendarEventWithData).post_type,
-        scheduled_date: start.toISOString(),
+        scheduled_date: new Date(start).toISOString(),
         hashtags: (event as CalendarEventWithData).hashtags,
       };
 
-      await axios.put(`http://localhost:8888/posts/${event.id}`, updatedPost);
+      await axios.put(`http://localhost:8888/posts/${eventWithId.id}`, updatedPost);
 
       // Reload posts to get updated predictions
       const response = await axios.get('http://localhost:8888/posts');
@@ -274,6 +284,27 @@ export default function ContentCalendar() {
       console.error('Failed to delete post:', error);
       alert('Failed to delete post. Please try again.');
     }
+  };
+
+  // Calendar navigation handlers
+  const handleNavigate = (newDate: Date) => {
+    setCurrentDate(newDate);
+  };
+
+  const handleViewChange = (view: string) => {
+    setCurrentView(view as any);
+  };
+
+  const goToPreviousMonth = () => {
+    setCurrentDate(subMonths(currentDate, 1));
+  };
+
+  const goToNextMonth = () => {
+    setCurrentDate(addMonths(currentDate, 1));
+  };
+
+  const goToToday = () => {
+    setCurrentDate(new Date());
   };
 
   // Custom event component
@@ -442,13 +473,76 @@ export default function ContentCalendar() {
         </button>
       </div>
 
+      {/* Calendar Navigation Controls */}
+      <div className="mb-4 bg-white rounded-lg shadow-sm p-4">
+        <div className="flex items-center justify-between">
+          <div className="flex items-center space-x-3">
+            <button
+              onClick={goToPreviousMonth}
+              className="flex items-center px-3 py-2 bg-blue-100 text-blue-700 rounded-md hover:bg-blue-200 transition-colors"
+            >
+              ← Previous
+            </button>
+            <button
+              onClick={goToToday}
+              className="px-3 py-2 bg-gray-100 text-gray-700 rounded-md hover:bg-gray-200 transition-colors"
+            >
+              Today
+            </button>
+            <button
+              onClick={goToNextMonth}
+              className="flex items-center px-3 py-2 bg-blue-100 text-blue-700 rounded-md hover:bg-blue-200 transition-colors"
+            >
+              Next →
+            </button>
+          </div>
+
+          <div className="text-lg font-semibold text-gray-800">
+            {format(currentDate, 'MMMM yyyy')}
+          </div>
+
+          <div className="flex items-center space-x-2">
+            <button
+              onClick={() => setCurrentView(Views.MONTH)}
+              className={`px-3 py-2 rounded-md transition-colors ${
+                currentView === Views.MONTH
+                  ? 'bg-blue-500 text-white'
+                  : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+              }`}
+            >
+              Month
+            </button>
+            <button
+              onClick={() => setCurrentView(Views.WEEK)}
+              className={`px-3 py-2 rounded-md transition-colors ${
+                currentView === Views.WEEK
+                  ? 'bg-blue-500 text-white'
+                  : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+              }`}
+            >
+              Week
+            </button>
+            <button
+              onClick={() => setCurrentView(Views.DAY)}
+              className={`px-3 py-2 rounded-md transition-colors ${
+                currentView === Views.DAY
+                  ? 'bg-blue-500 text-white'
+                  : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+              }`}
+            >
+              Day
+            </button>
+          </div>
+        </div>
+      </div>
+
       {/* Calendar */}
       <div className="bg-white rounded-xl shadow-sm overflow-hidden">
         <DnDCalendar
           localizer={localizer}
           events={events}
-          startAccessor="start"
-          endAccessor="end"
+          startAccessor={(event: any) => new Date(event.start)}
+          endAccessor={(event: any) => new Date(event.end)}
           style={{ height: 600 }}
           eventPropGetter={eventStyleGetter}
           onEventDrop={onEventDrop}
@@ -456,8 +550,13 @@ export default function ContentCalendar() {
           resizable
           popup
           views={[Views.MONTH, Views.WEEK, Views.DAY]}
+          view={currentView}
+          date={currentDate}
+          onNavigate={handleNavigate}
+          onView={handleViewChange}
           components={{
-            event: EventComponent,
+            event: EventComponent as any,
+            toolbar: () => null, // Hide default toolbar since we have custom navigation
           }}
           tooltipAccessor={(event: CalendarEventWithData) =>
             `${event.platform.toUpperCase()} • Score: ${Math.round(event.predicted_score)} • ${event.content.substring(0, 100)}...`

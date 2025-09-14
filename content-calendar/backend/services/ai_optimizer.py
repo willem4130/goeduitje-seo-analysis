@@ -120,7 +120,8 @@ class AIOptimizer:
         scheduled_time: datetime,
         content_length: Optional[int] = None,
         pillar_id: Optional[int] = None,
-        historical_data: Optional[List[Dict]] = None
+        historical_data: Optional[List[Dict]] = None,
+        content_text: Optional[str] = None
     ) -> Dict[str, Any]:
         """
         Enhanced performance prediction with multiple factors
@@ -148,7 +149,7 @@ class AIOptimizer:
 
             # Content quality multiplier
             content_multiplier = self._calculate_content_multiplier(
-                content_length, post_type, platform
+                content_length, post_type, platform, content_text
             )
 
             # Historical learning multiplier
@@ -369,7 +370,8 @@ class AIOptimizer:
                     post["post_type"],
                     scheduled_date,
                     content_length=len(post.get("content", "")),
-                    pillar_id=post.get("pillar_id")
+                    pillar_id=post.get("pillar_id"),
+                    content_text=post.get("content", "")
                 )
 
                 # Aggregate by day
@@ -415,10 +417,11 @@ class AIOptimizer:
 
     def _calculate_base_score(self, platform: str, post_type: str, profile: Dict) -> float:
         """Calculate base performance score"""
+        # Updated base scores reflecting GoedUitje's actual content performance
         base_scores = {
-            "instagram": {"video": 800, "image": 400, "carousel": 350, "text": 200},
-            "linkedin": {"text": 300, "image": 200, "video": 250, "carousel": 180},
-            "facebook": {"video": 250, "image": 150, "text": 100, "carousel": 120}
+            "instagram": {"video": 300, "image": 200, "carousel": 180, "text": 100},
+            "linkedin": {"text": 120, "image": 80, "video": 100, "carousel": 90},
+            "facebook": {"video": 150, "image": 80, "text": 60, "carousel": 100}
         }
 
         return base_scores.get(platform, {}).get(post_type, 100)
@@ -440,31 +443,62 @@ class AIOptimizer:
         return day_multiplier * hour_multiplier
 
     def _calculate_content_multiplier(
-        self, content_length: Optional[int], post_type: str, platform: str
+        self, content_length: Optional[int], post_type: str, platform: str, content_text: Optional[str] = None
     ) -> float:
-        """Calculate content quality multiplier"""
-        if not content_length:
-            return 1.0
+        """Calculate content quality multiplier based on real content characteristics"""
+        base_multiplier = 1.0
 
-        # Optimal lengths by platform and type
-        optimal_lengths = {
-            "instagram": {"text": 150, "image": 125, "video": 100, "carousel": 200},
-            "linkedin": {"text": 300, "image": 150, "video": 120, "carousel": 250},
-            "facebook": {"text": 200, "image": 100, "video": 80, "carousel": 180}
-        }
+        # Content length analysis
+        if content_length:
+            optimal_lengths = {
+                "instagram": {"text": 150, "image": 125, "video": 100, "carousel": 200},
+                "linkedin": {"text": 300, "image": 150, "video": 120, "carousel": 250},
+                "facebook": {"text": 200, "image": 100, "video": 80, "carousel": 180}
+            }
 
-        optimal_length = optimal_lengths.get(platform, {}).get(post_type, 150)
-        length_ratio = content_length / optimal_length
+            optimal_length = optimal_lengths.get(platform, {}).get(post_type, 150)
+            length_ratio = content_length / optimal_length
 
-        # Penalty for too short or too long content
-        if length_ratio < 0.5:
-            return 0.8  # Too short
-        elif length_ratio > 2.0:
-            return 0.7  # Too long
-        elif 0.8 <= length_ratio <= 1.2:
-            return 1.1  # Optimal range
-        else:
-            return 1.0  # Acceptable
+            if length_ratio < 0.5:
+                base_multiplier *= 0.8  # Too short
+            elif length_ratio > 2.0:
+                base_multiplier *= 0.7  # Too long
+            elif 0.8 <= length_ratio <= 1.2:
+                base_multiplier *= 1.1  # Optimal range
+
+        # Content quality analysis based on text
+        if content_text:
+            import re
+
+            # Emoji boost (good for engagement)
+            emoji_pattern = r'[\U0001F600-\U0001F64F\U0001F300-\U0001F5FF\U0001F680-\U0001F6FF\U0001F1E0-\U0001F1FF]'
+            if re.search(emoji_pattern, content_text):
+                base_multiplier *= 1.1
+
+            # Engagement indicators
+            engagement_words = ['?', '!', 'tag', 'comment', 'share', 'like', 'follow', 'what', 'how', 'who']
+            engagement_count = sum(1 for word in engagement_words if word in content_text.lower())
+            if engagement_count > 0:
+                base_multiplier *= min(1.2, 1.0 + (engagement_count * 0.05))
+
+            # Hashtag analysis
+            hashtag_count = len(re.findall(r'#\w+', content_text))
+            if hashtag_count > 0:
+                if platform == "instagram" and 5 <= hashtag_count <= 11:
+                    base_multiplier *= 1.15  # Instagram sweet spot
+                elif platform == "linkedin" and 1 <= hashtag_count <= 5:
+                    base_multiplier *= 1.1   # LinkedIn prefers fewer hashtags
+                elif hashtag_count > 15:
+                    base_multiplier *= 0.9   # Too many hashtags can hurt
+
+            # Cultural content boost (relevant for GoedUitje)
+            cultural_keywords = ['culture', 'cultural', 'traditional', 'authentic', 'middle eastern',
+                               'workshop', 'cooking', 'recipe', 'food', 'community', 'together']
+            cultural_matches = sum(1 for keyword in cultural_keywords if keyword in content_text.lower())
+            if cultural_matches > 0:
+                base_multiplier *= min(1.15, 1.0 + (cultural_matches * 0.03))
+
+        return base_multiplier
 
     def _calculate_historical_multiplier(
         self,
@@ -625,7 +659,8 @@ class AIOptimizer:
                         post["post_type"],
                         test_time,
                         content_length=len(post.get("content", "")),
-                        pillar_id=post.get("pillar_id")
+                        pillar_id=post.get("pillar_id"),
+                        content_text=post.get("content", "")
                     )
 
                     score = prediction["predicted_score"]

@@ -1,0 +1,89 @@
+{
+  "summary": {
+    "total_tests": 11,
+    "passed": 10,
+    "failed": 1,
+    "success_rate": 90.9090909090909,
+    "avg_response_time": 0.004545454545454546,
+    "test_date": "2025-09-14T09:12:48.497964"
+  },
+  "detailed_results": [
+    {
+      "test": "Root endpoint",
+      "success": true,
+      "response_time": 0.008,
+      "timestamp": "2025-09-14T09:12:48.438804",
+      "details": null
+    },
+    {
+      "test": "OpenAPI docs",
+      "success": true,
+      "response_time": 0.001,
+      "timestamp": "2025-09-14T09:12:48.439864",
+      "details": null
+    },
+    {
+      "test": "Database connectivity",
+      "success": true,
+      "response_time": 0.005,
+      "timestamp": "2025-09-14T09:12:48.444594",
+      "details": null
+    },
+    {
+      "test": "Create post",
+      "success": false,
+      "response_time": 0.009,
+      "timestamp": "2025-09-14T09:12:48.453164",
+      "details": "Expected 201, got 200: {\"id\":36,\"content\":\"Comprehensive API test post\",\"platform\":\"instagram\",\"category\":null,\"pillar_id\":1,\"scheduled_date\":\"2025-09-15T09:12:48.444609\",\"status\":\"draft\",\"post_type\":\"text\",\"predicted_score"
+    },
+    {
+      "test": "AI performance prediction",
+      "success": true,
+      "response_time": 0.004,
+      "timestamp": "2025-09-14T09:12:48.456807",
+      "details": null
+    },
+    {
+      "test": "AI content analysis",
+      "success": true,
+      "response_time": 0.002,
+      "timestamp": "2025-09-14T09:12:48.458913",
+      "details": null
+    },
+    {
+      "test": "AI optimizer health",
+      "success": true,
+      "response_time": 0.004,
+      "timestamp": "2025-09-14T09:12:48.463214",
+      "details": null
+    },
+    {
+      "test": "404 handling",
+      "success": true,
+      "response_time": 0.002,
+      "timestamp": "2025-09-14T09:12:48.465178",
+      "details": null
+    },
+    {
+      "test": "Validation error handling",
+      "success": true,
+      "response_time": 0.001,
+      "timestamp": "2025-09-14T09:12:48.466490",
+      "details": null
+    },
+    {
+      "test": "Malformed JSON handling",
+      "success": true,
+      "response_time": 0.002,
+      "timestamp": "2025-09-14T09:12:48.468673",
+      "details": null
+    },
+    {
+      "test": "Concurrent requests",
+      "success": true,
+      "response_time": 0.012,
+      "timestamp": "2025-09-14T09:12:48.497917",
+      "details": "Success rate: 100.00%, Avg time: 0.012s"
+    }
+  ]
+}

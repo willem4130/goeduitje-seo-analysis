@@ -1,0 +1,193 @@
+{
+  "name": "GoedUitje Social Analysis Platform",
+  "version": "1.0.0",
+  "description": "Comprehensive Vercel deployment configuration for hybrid static/dynamic social media analysis platform",
+
+  "architecture": {
+    "static": {
+      "description": "Static HTML reports and analysis files served from root",
+      "files": [
+        "index.html",
+        "facebook-content-strategy.html",
+        "linkedin-content-tips.html",
+        "instagram-content-tips.html",
+        "social-posts-overview.html",
+        "static-reports/**/*.html"
+      ],
+      "routing": {
+        "root": "/*",
+        "reports": "/reports/*",
+        "static": "/static/*"
+      }
+    },
+    "dynamic": {
+      "description": "Next.js application for interactive calendar and dashboard",
+      "path": "content-calendar/frontend",
+      "routes": [
+        "/calendar/*",
+        "/dashboard/*"
+      ],
+      "api_routes": [
+        "/api/calendar/*",
+        "/api/social/*",
+        "/api/optimization/*"
+      ]
+    }
+  },
+
+  "deployment": {
+    "build_process": {
+      "steps": [
+        {
+          "name": "Generate Static Reports",
+          "command": "python3 generate_static_social_overview.py",
+          "description": "Creates static HTML analysis reports"
+        },
+        {
+          "name": "Install Frontend Dependencies",
+          "command": "cd content-calendar/frontend && npm install",
+          "description": "Installs Next.js dependencies"
+        },
+        {
+          "name": "Build Next.js Application",
+          "command": "cd content-calendar/frontend && npm run build",
+          "description": "Builds optimized Next.js application"
+        }
+      ]
+    },
+
+    "environment_variables": {
+      "required": [
+        "NEXT_PUBLIC_API_BASE_URL",
+        "NEXT_PUBLIC_FRONTEND_URL"
+      ],
+      "optional": [
+        "DATABASE_URL",
+        "NEXT_PUBLIC_ENABLE_ANALYTICS",
+        "NEXT_PUBLIC_LOG_LEVEL"
+      ],
+      "defaults": {
+        "NODE_ENV": "production",
+        "NEXT_PUBLIC_APP_ENV": "production",
+        "NEXT_PUBLIC_CORS_ENABLED": "true"
+      }
+    },
+
+    "routing_rules": [
+      {
+        "pattern": "/calendar/*",
+        "destination": "Next.js application",
+        "description": "Interactive calendar interface"
+      },
+      {
+        "pattern": "/dashboard/*",
+        "destination": "Next.js application",
+        "description": "Dashboard interface"
+      },
+      {
+        "pattern": "/api/*",
+        "destination": "Next.js API routes or serverless functions",
+        "description": "API endpoints"
+      },
+      {
+        "pattern": "/*.html",
+        "destination": "Static files",
+        "description": "Analysis reports and static content"
+      },
+      {
+        "pattern": "/static/*",
+        "destination": "static-reports directory",
+        "description": "Static report files"
+      },
+      {
+        "pattern": "/*",
+        "destination": "Root static files",
+        "description": "Fallback to static content"
+      }
+    ],
+
+    "caching_strategy": {
+      "static_assets": {
+        "pattern": "*.{css,js,png,jpg,jpeg,gif,ico,svg}",
+        "cache_control": "s-maxage=31536000, immutable",
+        "description": "Long-term caching for static assets"
+      },
+      "html_reports": {
+        "pattern": "*.html",
+        "cache_control": "s-maxage=86400",
+        "description": "Daily cache refresh for reports"
+      },
+      "api_responses": {
+        "pattern": "/api/*",
+        "cache_control": "no-cache",
+        "description": "No caching for dynamic API responses"
+      }
+    },
+
+    "security_headers": {
+      "cors": {
+        "enabled": true,
+        "origins": "*",
+        "methods": "GET, POST, PUT, DELETE, OPTIONS",
+        "headers": "X-Requested-With, Content-Type, Authorization"
+      },
+      "content_security": {
+        "x_frame_options": "SAMEORIGIN",
+        "x_content_type_options": "nosniff"
+      }
+    }
+  },
+
+  "testing": {
+    "deployment_verification": [
+      {
+        "test": "Static HTML accessibility",
+        "urls": [
+          "/",
+          "/index.html",
+          "/facebook-content-strategy.html",
+          "/linkedin-content-tips.html"
+        ]
+      },
+      {
+        "test": "Next.js application routes",
+        "urls": [
+          "/calendar",
+          "/dashboard"
+        ]
+      },
+      {
+        "test": "API endpoint connectivity",
+        "urls": [
+          "/api/social/posts",
+          "/api/optimization/analyze"
+        ]
+      }
+    ]
+  },
+
+  "troubleshooting": {
+    "common_issues": [
+      {
+        "issue": "404 errors for calendar routes",
+        "solution": "Check basePath configuration in next.config.js",
+        "files": ["content-calendar/frontend/next.config.js"]
+      },
+      {
+        "issue": "CORS errors in production",
+        "solution": "Verify NEXT_PUBLIC_FRONTEND_URL environment variable",
+        "files": [".env.production"]
+      },
+      {
+        "issue": "Static files not found",
+        "solution": "Check outputDirectory and routes configuration",
+        "files": ["vercel.json"]
+      },
+      {
+        "issue": "Build failures",
+        "solution": "Verify buildCommand execution and dependencies",
+        "files": ["vercel.json", "content-calendar/frontend/package.json"]
+      }
+    ]
+  }
+}

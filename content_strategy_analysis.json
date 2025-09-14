@@ -1,0 +1,854 @@
+{
+  "excel_analysis": {
+    "sheets": [
+      "Categorieen",
+      "Post onderwerpen per categorie",
+      "Formats"
+    ],
+    "content": {
+      "Categorieen": {
+        "shape": [
+          8,
+          8
+        ],
+        "columns": [
+          "Categorie",
+          "Inhoud",
+          "Opzet",
+          "Voorwaarden (moet voldoen aan)",
+          "Primair doel/KPI",
+          "Vormgeving",
+          "CTA-stijl",
+          "Toelichting"
+        ],
+        "data": [
+          {
+            "Categorie": "Proef de wereld",
+            "Inhoud": "Recepten, kookvaardigheden, kitchen hacks",
+            "Opzet": "IG Reels 30–45s; IG/FB Carousels 5–7 slides; FB receptpost; LI mini-doc (3 tips)\n\nBelangrijkste stappen",
+            "Voorwaarden (moet voldoen aan)": "Hook in 2 sec/1e slide; 3–5 stappen; tekstoverlays + ondertitels; CTA volgen; heldere beelden; alt-teksten; culturele bron/host benoemen",
+            "Primair doel/KPI": "Saves & shares (IG/FB); profielbezoeken",
+            "Vormgeving": "Startscherm: ui met groene achtergrond + tekst \"Proef de wereld\"",
+            "CTA-stijl": "‘Volg voor meer world cooking + teamtips’",
+            "Toelichting": NaN
+          },
+          {
+            "Categorie": "Kijkje in de keuken",
+            "Inhoud": "Belichten van type workshop of onderdeel van workshop (bijvoorbeeld 'dessert workshop als tussendoortje' of 'eten op zitkussens')",
+            "Opzet": "IG Reel 60s (sfeer + outcomes); FB album 6–10 foto’s of Reel; LI 3–5 beelden + bullets (duur, groepsgrootte, leerdoelen)",
+            "Voorwaarden (moet voldoen aan)": "Altijd praktische info (duur, groepsgrootte, variant); 1–2 learning outcomes; consent geregeld; zachte CTA",
+            "Primair doel/KPI": "Kliks naar profiel/DM; saves; shares",
+            "Vormgeving": "Startscherm: ui met lichtblauwe achtergrond met tekst \"Kijkje in de keuken\"",
+            "CTA-stijl": "‘Volg voor cases & formats’",
+            "Toelichting": "Vaste slide: ‘Hoe werkt het’ + ‘Wat leert je team’"
+          },
+          {
+            "Categorie": "Stadsspel Snapshot",
+            "Inhoud": "Belichten van type stadsspel, varianten (bv strijden in teams vs samenwerken), spelelement (hints zoeken, teamindeling door puzzels, spellen spelen om geld te verdienen), omgeving om in te spelen",
+            "Opzet": "IG Reel 60s; FB album; LI 3–5 beelden + bullets",
+            "Voorwaarden (moet voldoen aan)": "Duur, groepsgrootte, gebied; 2–3 leerdoelen (communicatie, vertrouwen, besluitvorming); consent geregeld",
+            "Primair doel/KPI": "Shares (FB); profielbezoeken; DM-vragen",
+            "Vormgeving": "Startscherm: ui met blauwe achtergrond met tekst \"Stadsspel snapshot\"",
+            "CTA-stijl": "‘Volg voor formats & prijsinfo’",
+            "Toelichting": "Overlay met pijl/kaart; callouts per opdracht (‘timed challenge’/‘trust task’)"
+          },
+          {
+            "Categorie": "Behind the sceens",
+            "Inhoud": "Organizatorische zaken, lessons learnt en uitdagingen over bv werken met werknemers, werken met verschillende culturen, een netwerk opbouwen, geen eigen locatie, prijsbepaling, samenstelling workshop, efficiënt en ontspannen werken, afhankelijk zijn, opzetten van een bedrijf",
+            "Opzet": "IG/FB Carousel 3–6 bullets; LI founder-post of korte doc",
+            "Voorwaarden (moet voldoen aan)": "Situatie → les → next step; 1 concreet voorbeeld; transparant; geen vertrouwelijke info",
+            "Primair doel/KPI": "Volgersgroei (LI); reacties",
+            "Vormgeving": "Startscherm: ui met bruine achtergrond met tekst \"Binnen bij Goeduitje\"",
+            "CTA-stijl": "‘Volg voor meer “building in public”’",
+            "Toelichting": NaN
+          },
+          {
+            "Categorie": "Teamuitje Tip",
+            "Inhoud": "Tip om jouw team te versterken",
+            "Opzet": "LI document carousel 7–10 slides; IG carousel (samenvatting); FB post met template/visual",
+            "Voorwaarden (moet voldoen aan)": "Toepasbaar (checklist, matrix, mailtemplate); ‘kopieer & plak’; saves stimuleren",
+            "Primair doel/KPI": "Saves (IG/LI); shares; profielbezoeken van beslissers",
+            "Vormgeving": "Startscherm: ui met rode achtergrond + tekst Teamuitje Tip",
+            "CTA-stijl": "‘Volg voor meer organiser-tools’",
+            "Toelichting": "Consistente covertemplate ‘Teamhack van de Week’"
+          },
+          {
+            "Categorie": "Door Onze Ogen",
+            "Inhoud": "Ervaring van een medewerker in NL van dingen die anders zijn, opvallen, etc. Hobbies, favoriete dingen om te doen, beste ervaring bij Goeduitje, grappige NL tradities, wat ze geleerd hebben in Nederland",
+            "Opzet": "IG carousel ≤6 slides of Reels ≤20s; FB post met 1 tip; LI short-form",
+            "Voorwaarden (moet voldoen aan)": "1 feit + 1 toepassing; nieuwe subcategorie ‘Medewerker-ervaring (leuk/grappig)’: korte anekdote met context en toestemming; waardig, geen stereotypering",
+            "Primair doel/KPI": "Shares (IG/FB); saves",
+            "Vormgeving": "Startscherm: ui met roze achtergrond + tekst \"Door Onze Ogen\"",
+            "CTA-stijl": "‘Volg voor meer world-bites’",
+            "Toelichting": "Template anekdote: Slide1 ‘Het moment’ • Slide2 ‘Context’ • Slide3 ‘Wat je ervan leert’"
+          },
+          {
+            "Categorie": "Aankondigingen",
+            "Inhoud": "Nieuwe open kookworkshops, nieuwe locaties, (deelname aan) evenementen",
+            "Opzet": NaN,
+            "Voorwaarden (moet voldoen aan)": NaN,
+            "Primair doel/KPI": NaN,
+            "Vormgeving": "Startscherm: ui met roodpaarse achtergrond",
+            "CTA-stijl": NaN,
+            "Toelichting": NaN
+          },
+          {
+            "Categorie": "Impressie boekingen",
+            "Inhoud": "Impressie van afgeronde boekingen",
+            "Opzet": NaN,
+            "Voorwaarden (moet voldoen aan)": NaN,
+            "Primair doel/KPI": NaN,
+            "Vormgeving": "Startscherm: ui met zwarte achtergrond",
+            "CTA-stijl": NaN,
+            "Toelichting": NaN
+          }
+        ]
+      },
+      "Post onderwerpen per categorie": {
+        "shape": [
+          126,
+          2
+        ],
+        "columns": [
+          "Behind the sceens",
+          "Unnamed: 1"
+        ],
+        "data": [
+          {
+            "Behind the sceens": "De locatie",
+            "Unnamed: 1": "Kunnen overal koken (in jouw kantine, onder onze tent, in gehuurde keuken, in een gehuurde ruimte)\nSoms lastig een geschikte locatie te vinden: waar je mag koken met open vuur, indeling van de gehuurde keuken, toegang tot water / toilet, locatie met horeca-vaatwasser\nLessons learnt: \n-juiste gerechten in juiste keuken --> bv geen kunafe maar awama als geen open vuur\n-zorgen voor toiletmogelijkheden\n-zorg voor toegang tot (warm) water ivm afwassen\n-een keuken met horeca-vaatwasser maakt het opruimen makkelijker\n-onze kookworkshops zijn het leukst als voor elk groepje genoeg ruimte is om om het vuur te staan\n\nToch was met name in het begin het vinden van een geschikte locatie een uitdaging.\n\nInmiddels hebben we in diverse steden en gemeenten mooie locaties waar we al meerdere keren gekookt hebben. Natuurlijk in Nijmegen, maar ook in Arnhem, Amersfoort, Oss en Wijchen. Ook onze tenten zijn regelmatig gebruikt.... Weet je nog een leuke locatie; een goede tip en je mag gratis deelnemen aan onze open kookworkshop."
+          },
+          {
+            "Behind the sceens": "Waarom gestart",
+            "Unnamed: 1": "Als vrijwilliger voor LKTBF projecten met vluchtelingen in binnen- en buitenland bezocht --> YSR & Habibi. Goeduitje gestart door contact met getalenteerde, vaak jonge, vluchtelingen in Griekenland en Nederland die hun talenten moeilijk kunnen laten zien. Altijd leuk gevonden om evenementen te organiseren bij de sportvereniging. Vind het leuk om met een team iets neer te zetten en te zien hoe mensen zich ontwikkelen."
+          },
+          {
+            "Behind the sceens": "HR: balans tussen efficient en relaxt",
+            "Unnamed: 1": "Zakelijke kant: hoeveel uren per workshop --> hoeveel kosten --> hoeveel marge --> prijsbepaling\n                           verhogen efficientie (bij inkopen, opruimen)\nSociale kant: relaxt en dus leuk werken --> goede werksfeer --> goede werkgever"
+          },
+          {
+            "Behind the sceens": "HR: Werken met asielzoekers",
+            "Unnamed: 1": "In NL mag je als werkgever een werkvergunning aanvragen voor een asielzoeker als de asielaanvraag minimaal 26 weken oud is. Je voegt dan het (concept)arbeidscontract met daarin o.a. de functie, het salaris en de duur van het contract. Bij toekenning van de werkvergunning mag de asielzoeker voor jouw bedrijf gaan werken volgens het ingediende contract.\nErvaringen: kans op verhuizen naar andere locatie door medewerker als locatie sluit; contract heeft invloed op keuze nieuwe locatie. UWV in Nijmegen is zeer behulpzaam bij uitdagingen. Als asielzoekers salaris ontvangen moeten zij een eigen bijdrage betalen voor het leefgeld en de kosten voor huisvesting; hoogte afhankelijk van gezinssamenstelling. Om teleurstellingen te voorkomen vooraf uitzoeken. Er zijn asielzoekers die heel gemotiveerd zijn om te werken. Asielzoekers vaak afhankelijk van fiets/OV."
+          },
+          {
+            "Behind the sceens": "HR: Werken met statushouders",
+            "Unnamed: 1": "Als je als asielzoeker een (tijdelijke) verblijfsvergunning krijgt, ga je inburgeren; Nederlands leren en de Nederlandse cultuur leren. Dit kan met lessen op bv universiteit of hoge school, maar ook via de praktische route. Dan volg je taallessen en maak je participatie-uren. Je leert dan Nederlands en de Nederlandse cultuur in de praktijk door bijvoorbeeld stages. Goeduitje werkt samen met Nederlands de Baas; zij verzorgen de inburgering volgens de praktijkroute in oa de gemeente Nijmegen. Cursisten van NLdB helpen mee bij workshops van Goeduitje en maken hiermee participatie-uren.\nLessons learnt: stem goed af met je (potentiële) medewerker in welk stadium van de inburgering hij/zij zit. Als je medewerker nog moet beginnen en de theoretische route heeft, moet hij/zij 16 uur per week naar school en daarnaast nog studeren. Hoeveel tijd heeft hij/zij dan nog om bij jou te werken? Voorbeeld Mohammed"
+          },
+          {
+            "Behind the sceens": "HR: Werken met statushouders 2",
+            "Unnamed: 1": "Statushouders die aan het inburgeren zijn ontvangen een uitkering. Als zij ga werken, worden zij gekort op hun uitkering. Voor hen, maar ook voor autochtone Nederlanders, is de regelgeving vaak ingewikkeld. Zeker bij werk waarbij het aantal uren per week of per maand variërt is het direct duidelijk hoeveel er gekort wordt en wanneer. Als het aantal uren nog beperkt is (waardoor het nettosalaris lager is dan de uitkering), dan loont het niet altijd om te werken. Uit angst om hun uitkering te verliezen werken statushouders soms liever 'gratis', maar dat is natuurlijk niet de bedoeling."
+          },
+          {
+            "Behind the sceens": "Waarom kookworkshops?",
+            "Unnamed: 1": "Bij checken met kennissen die nieuw in NL zijn kwam ik telkens uit op dingen met eten. Best wel een beetje huiverig voor werken met eten en de risico's, maar we koken alles vers, hebben de HCCAP cursus gedaan. Tips van cateraar gekregen. Steeds betere materialen."
+          },
+          {
+            "Behind the sceens": "Waarom stadsspellen?",
+            "Unnamed: 1": "Zelf veel hobbymatig gedaan met teams, tijdens kampen etc. Leuk om te zien hoe mensen samenwerken. Voor ieder wat wils (denken versus doen, binnen versus buiten).\nLessons learnt: begin te moeilijk, omdat je bang bent dat men anders te snel de oplossing vindt. Mensen lezen snel ergens overheen door de tijdsdruk, moeilijk om het overzicht te houden (te veel verschillende elementen), dingen die voor jou vanzelfsprekend/makkelijk zijn, zijn dat voor anderen niet. Leuke manier om teams te maken met puzzels, ideeën op doen via internet, telkens nieuwe dingen verzinnen."
+          },
+          {
+            "Behind the sceens": "Wat willen we nog meer?",
+            "Unnamed: 1": "Creatieve workshops of iets met muziek"
+          },
+          {
+            "Behind the sceens": "Naamsbekendheid opbouwen",
+            "Unnamed: 1": "Elk bedrijf wil graag zo snel mogelijk bij iedereen bekend worden. Wat doet Goeduitje om bekend te worden? Mijn netwerk lastig vallen, vindbaarheid op internet, met name via Google (landingspagina's laten schrijven voor keywords in combinatie met namen van regio's/steden, zorgen dat andere pagina's naar ons verwijzen, vragen om reviews), open kookworkshops organiseren. \nErvaringen: begonnen met boekingen via het netwerk, de meeste aanvragen komen momenteel binnen doordat mensen ons vinden via Google. We krijgen ook te horen dat we goed gevonden worden. Inmiddels hebben we ook de eerste boekingen via mond-tot-mondreclame van mensen die eerder een workshop gedaan hebben. Ook inschrijvingen voor kookworkshops doordat we catering verzorgd hebben."
+          },
+          {
+            "Behind the sceens": "De social media",
+            "Unnamed: 1": "Regels. Leren posts maken. Momenten van posten. Wat is het doel? Wat is interesssant? Vernieuwend blijven. Meer volgers? Verschil tussen LinkedIn en Instagram. Waarde van Facebook?"
+          },
+          {
+            "Behind the sceens": "Bedrijfsuitje of uitje met vrienden of familie",
+            "Unnamed: 1": "In het begin veel gericht op bedrijven, omdat zij budgetten hebben voor jaarlijkse personeelsuitjes en teambuildingsactiviteiten. Valt op dat we regelmatig geboekt worden door vriendengroepen, families of mensen die hun verjaardag vieren. Meer dan verwacht. "
+          },
+          {
+            "Behind the sceens": "De ontwikkeling van onze kookworkshops",
+            "Unnamed: 1": "Begin veel te veel eten --> te grote pannen, te grote hoeveelheden rijst. Nu nog een uitdaging; bakjes voor leftovers. Twee gerechten met lange bereidingstijd (Dolma en Beryani). \nTrucjes om te komen tot een mooi resultaat: wat meer ghee (en ook de randjes) bij Kunafe, het gas zo laag mogelijk.\nBetere materialen.\nVarianten op gerechten voor bepaalde (combinaties van) dieetwensen en allergieën.\nDuidelijkere uitleg wat we gaan maken. Wat het is.\nHoe hoog moet het vuur."
+          },
+          {
+            "Behind the sceens": "Afstemmen gerechten",
+            "Unnamed: 1": "Na elke kookworkshop krijgen alle deelnemers een kaartje met een QR code naar al onze recepten. Als je deze recepten hebt gebruikt, is het je wellicht opgevallen dat er soms andere ingrediënten en andere stappen in staan dan tijdens de workshop. Zoals iedereen zijn eigen versie van spaghetti bolognese of lasagne maakt, zo maak ook elke Arabische kok zijn of haar eigen versie van een gerecht. Vaak verschillen tussen landen. Begin soms veel van een ingrediënt over omdat een andere chef het anders maakt en andere ingrediënten gebruikt."
+          },
+          {
+            "Behind the sceens": "De inkoop",
+            "Unnamed: 1": "Eerste keer 3 uur in de winkel. Lastig om benodigde hoeveelheden voor het aantal deelnemers te bepalen. Onze chefs kopen vaak op zicht en gevoel in en niet op kg of ml. Begin vaak veel over of onjuiste verhoudingen. Vanaf de tweede keer hebben we een boodschappenlijst in Excel waarin we invullen hoeveel personen, welke gerechten en evt de verdeling vegetarisch/niet vegetarisch. Bij elke kookworkshop slijpen we bij; wat hebben we over en moeten we aanpassen op de boodschappenlijst.\n\nLessons learnt: de aantallen benodigd voor catering zijn anders dan voor kookworkshops. Bij die laatste is het namelijk ook afhankelijk van het aantal groepjes. "
+          },
+          {
+            "Behind the sceens": "Hoeveel kruiden?",
+            "Unnamed: 1": "Je hebt mensen die precies het recept volgen en mensen die graag zelf experimenteren. Mensen met meer ervaring zijn in staat te proeven van welke kruiden er nog een beetje meer in moeten. Zo ook de meeste van onze koks. \nSoms lastig tijdens kookworkshops; hoeveel moet er nu precies in."
+          },
+          {
+            "Behind the sceens": "Werken met andere culturen",
+            "Unnamed: 1": "In Nederland is op tijd komen een ding. In Duitsland ook. In de landen ten zuiden van ons al veel minder. Dat moeten we uitleggen.\n\nMooi om dingen te leren over de Arabische cultuur: man/vrouw --> in de auto naar boekingen"
+          },
+          {
+            "Behind the sceens": "Nederlandse directheid",
+            "Unnamed: 1": "In andere culturen is het vaak onbeleefd om dingen te vragen en krijg je zaken indirect te horen; bijvoorbeeld pauze houden."
+          },
+          {
+            "Behind the sceens": "Het sociale ondernemersnetwerk",
+            "Unnamed: 1": "Winst  niet als eerste doelstelling. Achtertuin --> Trashure taarten --> NLdB --> TOSSS --> Theezaakje & Koekkoek. Intrinsiek gemotiveerde ondernemers. Nemen de tijd."
+          },
+          {
+            "Behind the sceens": "Mijn uitdagingen",
+            "Unnamed: 1": "Afhankelijk zijn van anderen / voldoen aan de verwachtingen (van de klant en jezelf)"
+          }
+        ]
+      },
+      "Formats": {
+        "shape": [
+          56,
+          2
+        ],
+        "columns": [
+          "Unnamed: 0",
+          "Unnamed: 1"
+        ],
+        "data": [
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": "LinkedIn:"
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": "Instagram:"
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": NaN
+          },
+          {
+            "Unnamed: 0": NaN,
+            "Unnamed: 1": "Anderen moet ik nog maken evt"
+          }
+        ]
+      }
+    }
+  },
+  "word_analysis": {
+    "paragraphs": [
+      {
+        "index": 0,
+        "text": "Facebook Posts planning:"
+      },
+      {
+        "index": 1,
+        "text": "Opmerkingen:\n(Soms misschien muggenziften)"
+      },
+      {
+        "index": 2,
+        "text": "Dit kunnen we dan ook laten maken specifiek voor Instagram en LinkedIn toch?"
+      },
+      {
+        "index": 3,
+        "text": "Algemeen: de meeste posts spreken mij heel erg aan. Ik word er heel enthousiast van."
+      },
+      {
+        "index": 4,
+        "text": "Ik wil graag ook de formats uitwerken (het design/vormgeving van de posts) en ik wil graag een herkenbaar format voor elke categorie (educational, event, community, expert, ….). Beetje zoals ik op het laatste tabblad van de excel heb staan. Ik ben benieuwd wat AI daar van vindt en of dat uitgewerkt kan worden."
+      },
+      {
+        "index": 5,
+        "text": "Zoals in whatsapp gezegd: ik heb een aantal categorieën gemaakt en per categorie een aantal postonderwerpen bedacht. Ik zou deze graag laten raten door AI en deze in de content calenders van zowel Facebook, Instagram als LinkedIn laten toevoegen daar waar het volgens AI past in het betreffende medium en eventueel aangepast."
+      },
+      {
+        "index": 6,
+        "text": "De seasonals vind ik heel leuk. Moet ik alleen checken met onze koks wat we zelf ook daadwerkelijk kunnen maken (ik weet niet of we bv iets met pompoen kunnen maken)."
+      },
+      {
+        "index": 7,
+        "text": "Post 23 oktober “🌟 Community: Kijk eens wat het team van Rabobank afgelopen weekend heeft gemaakt! 👏\n bij community zou ik dan posts maken die terugblikken op workshops of stadsspellen van vriendengroepen, ter ere van een verjaardag, als vrijgezellenactiviteit etc."
+      },
+      {
+        "index": 8,
+        "text": "Post 13 november “🏢 B2B Bedrijfsuitje met verschil: Van boardroom naar keuken! 👔➡️👨‍🍳”"
+      },
+      {
+        "index": 9,
+        "text": "B2B zou ik dan niet verwachten voor Facebook. Wel een goede post voor LinkedIn mijns inziens."
+      },
+      {
+        "index": 10,
+        "text": "Post 27 november “🎄 Holiday Kerstdinner met een twist: Middle Eastern Holiday Feast! 🎄✨\n heel goed idee. Ik zou dan wel de open kookworkshop gericht op kerst eerder plaats laten vinden zodat mensen eerder kunnen uitproberen of ze het iets vinden, dat thuis kunnen oefenen en dan tijdens kerst zelf kunnen maken."
+      },
+      {
+        "index": 11,
+        "text": "Post 4 december “2 maanden GoedUitje Facebook - wat een reis! 🚀”"
+      },
+      {
+        "index": 12,
+        "text": "deze zou ik dan naar “X maanden Goeduitje” ombouwen, niet specifiek naar aantal maanden op een bepaald medium."
+      },
+      {
+        "index": 13,
+        "text": "Post 11 december Het perfecte kerstcadeau voor food lovers: Workshop Giftcard! 🎁\n deze zou ik eerder verwachten, want ik denk dat mensen eerder hun cadeaus voor kerst kopen."
+      },
+      {
+        "index": 14,
+        "text": "Post 8 januari 2026: Het jaar van nieuwe smaken en culturen! ✨\n nieuwe culturen/keukens kunnen we denk ik nog niet waarmaken/aanbieden, maar de nieuwjaarspost staat me wel aan."
+      },
+      {
+        "index": 17,
+        "text": "Posts 1-10: Community Building Phase"
+      },
+      {
+        "index": 18,
+        "text": "2 oktober 2025"
+      },
+      {
+        "index": 19,
+        "text": "🎯 Introductie"
+      },
+      {
+        "index": 20,
+        "text": "Welkom bij GoedUitje - waar koken en cultuur samenkomen! 🍽️\n\nWij zijn het team achter de unieke kookworkshops in Nijmegen waar je niet alleen leert koken, maar ook andere culturen ontdekt.\n\nVan Midden-Oosterse specialiteiten tot Aziatische geheimen - onze expert instructeurs (zoals Noura en Zinab) delen hun authentieke recepten én verhalen.\n\n🎯 Perfect voor: teambuilding, vriendengroepen, families\n📍 Locatie: Nijmegen\n👥 Groepen: 6-12 personen\n\nReageer met 🍴 als je nieuwsgierig bent naar onze workshops!"
+      },
+      {
+        "index": 21,
+        "text": "💡 Strategie: Community introductie + expert credibility (gebaseerd op LinkedIn success) | 📸 Visual: Team foto in keuken setting | 🎯 CTA: Soft engagement vraag"
+      },
+      {
+        "index": 22,
+        "text": "9 oktober 2025"
+      },
+      {
+        "index": 23,
+        "text": "🎓 Educational"
+      },
+      {
+        "index": 24,
+        "text": "Wist je dat falafel oorspronkelijk uit Egypte komt? 🇪🇬\n\nDeze crispy ballen van liefde hebben een reis gemaakt door het hele Midden-Oosten, en elke regio heeft zijn eigen twist toegevoegd.\n\n🔍 Egyptische versie: Gemaakt van tuinbonen (ful)\n🔍 Libanese versie: Mix van kikkererwten en peterselie\n🔍 Israëlische versie: Puur kikkererwten, extra knapperig\n\nVolgende week in onze Midden-Oosterse workshop leer je alle drie de varianten maken! 🧑‍🍳\n\nWelke versie klinkt het lekkerst voor jou? Reageer met 🇪🇬, 🇱🇧 of 🇮🇱!"
+      },
+      {
+        "index": 25,
+        "text": "💡 Strategie: Cultural education (Instagram success pattern) | 📸 Visual: 3 verschillende falafel foto's | 🎯 CTA: Interactive engagement"
+      },
+      {
+        "index": 26,
+        "text": "16 oktober 2025"
+      },
+      {
+        "index": 27,
+        "text": "📅 Event"
+      },
+      {
+        "index": 28,
+        "text": "🎉 Aankondiging: Kibbeh Workshop - Zondag 20 Oktober\n\nNoura neemt je mee in de kunst van het maken van perfecte kibbeh - die heerlijke Libanese gevulde bulgur balletjes die in onze Instagram video viral gingen! 📺\n\nWat leer je:\n✅ De perfecte bulgur-to-vlees ratio\n✅ Traditionele kruidentechnieken\n✅ Vorm geven zoals een echte pro\n✅ 3 verschillende vullingen\n\n📅 Wanneer: Zondag 20 oktober, 14:00-17:00\n👥 Nog 4 plekken beschikbaar\n💶 Inclusief: Alle ingrediënten + je eigen creaties mee naar huis\n\nReageer met \"KIBBEH\" voor meer info! 👇"
+      },
+      {
+        "index": 29,
+        "text": "💡 Strategie: Event promotion + expert mention (LinkedIn pattern) | 📸 Visual: Kibbeh making proces in 3 stappen | 🎯 CTA: Clear action voor interesse"
+      },
+      {
+        "index": 30,
+        "text": "23 oktober 2025"
+      },
+      {
+        "index": 31,
+        "text": "🌟 Community"
+      },
+      {
+        "index": 32,
+        "text": "Kijk eens wat het team van Rabobank afgelopen weekend heeft gemaakt! 👏\n\n8 collega's, 4 gerechten, 1 onvergetelijke middag. Van \"ik kan niet koken\" tot \"wanneer is de volgende workshop?\" in 3 uur tijd! 😄\n\nHun ervaring:\n💬 \"Ik wist niet dat teambuilding zo lekker kon zijn!\"\n💬 \"Zinab's verhalen maakten het extra speciaal\"\n💬 \"Mijn kinderen waren onder de indruk van papa's hummus\"\n\nOok interested in een workshop voor jouw team?\nPerfecte mix van samenwerken, leren en genieten! 👥\n\nTag jouw collega's die dit leuk zouden vinden! 👇"
+      },
+      {
+        "index": 33,
+        "text": "💡 Strategie: Social proof + testimonials (success pattern) | 📸 Visual: Groepsfoto + hun gemaakte gerechten | 🎯 CTA: Team workshop interesse"
+      },
+      {
+        "index": 34,
+        "text": "30 oktober 2025"
+      },
+      {
+        "index": 35,
+        "text": "🎃 Seasonal"
+      },
+      {
+        "index": 36,
+        "text": "Halloween met een twist: Oranje pompoen wordt Midden-Oosterse magie! 🎃\n\nWist je dat pompoen in de Libanese keuken al eeuwenlang wordt gebruikt? Perfect voor deze tijd van het jaar! 🍂\n\n3 Midden-Oosterse pompoen recepten die je moet proberen:\n🥣 Yakhnet Laqteen: Stoofpot met pompoen en vlees\n🫓 Fatayer Laqteen: Pompoenvulling in deegzakjes\n🍰 Muhallabia Laqteen: Pompoenpudding met rozenblaadjes\n\nIn onze November workshop gaan we deze herfst klassieker maken! 🧡\n\nWat is jouw favoriete manier om pompoen te gebruiken? 👇"
+      },
+      {
+        "index": 37,
+        "text": "💡 Strategie: Seasonal content + educational (Instagram pattern) | 📸 Visual: Oranje pompoenen + Middle Eastern spices | 🎯 CTA: Personal experience sharing"
+      },
+      {
+        "index": 38,
+        "text": "6 november 2025"
+      },
+      {
+        "index": 39,
+        "text": "👨‍🍳 Expert"
+      },
+      {
+        "index": 40,
+        "text": "Meet Amira: Onze expert in Marokkaanse keuken 👩‍🍳\n\nAmira groeide op in Casablanca waar haar oma haar de geheimen van de traditionele tagine leerde. Nu, 15 jaar later, deelt zij deze familietraditie met ons in Nijmegen! ❤️\n\nAmira's specialiteiten:\n🍯 Authentieke Marokkaanse tagines\n🫓 Zelfgemaakte broden (khubz)\n🧄 Ras el hanout kruiden mixen\n🍃 Mint tea ceremonie\n\n\"Koken is liefde delen,\" zegt Amira. \"Als je mijn food proeft, proef je mijn oma's liefde.\"\n\nBinnenkort kondigen we Amira's Marokkaanse workshop aan! 🇲🇦✨\n\nWat zou je graag willen leren maken in een Marokkaanse kookworkshop?"
+      },
+      {
+        "index": 41,
+        "text": "💡 Strategie: Expert spotlight + personal story (LinkedIn success) | 📸 Visual: Portret van Amira + haar signature gerechten | 🎯 CTA: Workshop interesse peilen"
+      },
+      {
+        "index": 42,
+        "text": "13 november 2025"
+      },
+      {
+        "index": 43,
+        "text": "🏢 B2B"
+      },
+      {
+        "index": 44,
+        "text": "Bedrijfsuitje met verschil: Van boardroom naar keuken! 👔➡️👨‍🍳\n\nAfgelopen maand hebben we 4 verschillende teams verwelkomd voor hun teambuilding workshops. Het resultaat? Teams die beter samenwerken EN heerlijk kunnen koken! 🤝\n\nWaarom onze workshops perfect zijn voor teams:\n✅ Samenwerking zonder druk - iedereen kan meedoen\n✅ Cultureel bewustzijn - perfect voor diverse teams\n✅ Praktische skills - iets nieuws leren samen\n✅ Ontspanning - even weg van de werkstress\n\nGeschikt voor: 8-15 collega's, alle kooklevels welkom!\n\nPlanning een teamuitje voor 2026? We hebben nog enkele data beschikbaar! 📅\n\nStuur een DM voor meer informatie! 💬"
+      },
+      {
+        "index": 45,
+        "text": "💡 Strategie: B2B focus + concrete benefits (LinkedIn approach) | 📸 Visual: Business team cooking together, professional maar relaxed | 🎯 CTA: Direct business inquiry"
+      },
+      {
+        "index": 46,
+        "text": "20 november 2025"
+      },
+      {
+        "index": 47,
+        "text": "🎓 Educational"
+      },
+      {
+        "index": 48,
+        "text": "De wetenschap achter perfect baklava: Waarom laagjes zo belangrijk zijn! 🥐\n\nBaklava lijkt simpel - phyllo deeg, noten, siroop - maar de perfecte baklava is een kunstwerk van precisie! 🎨\n\nHet geheim zit in de laagjes:\n🧈 Elke laag boter: Zorgt voor knapperigheid\n📏 Dunne, gelijke lagen: Gelijkmatige textuur\n🔪 Snijden VOOR bakken: Voorkomt breken\n🍯 Koude siroop op warm gebak: Perfecte absorptie\n\nFun fact: Traditionele baklava heeft minstens 40 laagjes phyllo! Dat is vakmanschap! 👨‍🍳\n\nIn december organiseren we een Turkse dessert workshop - baklava natuurlijk included! 🍰\n\nWat is jouw favoriete Middle Eastern dessert? 👇"
+      },
+      {
+        "index": 49,
+        "text": "💡 Strategie: Educational + science approach (Instagram success) | 📸 Visual: Baklava layers proces - step by step foto's | 🎯 CTA: Dessert preferences + workshop hint"
+      },
+      {
+        "index": 50,
+        "text": "27 november 2025"
+      },
+      {
+        "index": 51,
+        "text": "🎄 Holiday"
+      },
+      {
+        "index": 52,
+        "text": "Kerstdinner met een twist: Middle Eastern Holiday Feast! 🎄✨\n\nWie zegt dat kerst alleen maar gehakt en aardappelen moet zijn? Dit jaar brengen we oosterse warmte naar de Nederlandse kerst! 🕯️\n\nOns Kerst Fusion Menu:\n🥗 Fattoush: Kleurrijke salade als starter\n🍗 Freekeh gevulde kip: Traditioneel maar anders\n🍚 Saffron rijst: Golden als kerstversiering\n🍰 Kanafeh: Zoete afsluiting met rozenblaadjes\n\nSpecial Kerst Workshop - 21 December:\nPerfect voor families die iets nieuws willen proberen! 👨‍👩‍👧‍👦\n\nNog 6 plekken beschikbaar voor deze unieke kerst ervaring! 🎁\n\nZou jij dit aan je kersttafel serveren? Reageer met 🎄!"
+      },
+      {
+        "index": 53,
+        "text": "💡 Strategie: Holiday relevance + fusion concept | 📸 Visual: Elegant Middle Eastern dishes met kerstdecor | 🎯 CTA: Christmas workshop interest"
+      },
+      {
+        "index": 54,
+        "text": "4 december 2025"
+      },
+      {
+        "index": 55,
+        "text": "🌟 Community"
+      },
+      {
+        "index": 56,
+        "text": "2 maanden GoedUitje Facebook - wat een reis! 🚀\n\nVan onze eerste post tot nu hebben we een geweldige community opgebouwd van food lovers in Nijmegen! 💜\n\nOnze highlights:\n👥 6 workshops: 48 deelnemers, ontelbare glimlachen\n🏢 3 bedrijfsteams: Succesvolle teambuilding ervaringen\n🌍 4 culturen: Libanees, Marokkaans, Turks, Egyptisch\n❤️ Jullie feedback: Gemiddeld 4.9/5 sterren!\n\nMaar het mooiste zijn jullie verhalen:\n💬 \"Mijn kinderen vragen nu elke week om hummus!\"\n💬 \"We maken nu elke vrijdag samen falafel thuis\"\n💬 \"Ons team is echt hechter geworden\"\n\nDANK JE WEL voor het vertrouwen en de liefde! 🙏\n\n2026 wordt nog mooier - blijf ons volgen! ✨"
+      },
+      {
+        "index": 57,
+        "text": "💡 Strategie: Community celebration + social proof | 📸 Visual: Collage van workshop momenten en happy faces | 🎯 CTA: Community appreciation + future excitement"
+      },
+      {
+        "index": 58,
+        "text": "📱 Posts 11-20: Growth & Engagement Phase"
+      },
+      {
+        "index": 59,
+        "text": "11 december 2025"
+      },
+      {
+        "index": 60,
+        "text": "🎁 Gift"
+      },
+      {
+        "index": 61,
+        "text": "Het perfecte kerstcadeau voor food lovers: Workshop Giftcard! 🎁\n\nNog geen idee wat je moet geven aan die persoon die alles al heeft? Geef een ervaring die smaakt naar meer! 😋\n\nOnze Gift Cards zijn perfect voor:\n👩‍🍳 De beginnende kok: Leren van echte experts\n🌍 De cultuurliefhebber: Authentieke ervaringen\n👥 Koppels & vrienden: Quality time samen\n🏢 Collega's: Unieke teambuilding\n\nGeldig: 12 maanden\nFlexibel: Alle workshops beschikbaar\nPersoonlijk: Mooie presentatie inclusief\n\nStuur een DM voor gift card info! Perfect last-minute cadeau! 💝\n\nTag iemand die dit cadeau zou waarderen! 👇"
+      },
+      {
+        "index": 62,
+        "text": "💡 Strategie: Holiday sales + gift positioning | 📸 Visual: Elegant gift card design + happy recipients | 🎯 CTA: Gift card sales + tagging"
+      },
+      {
+        "index": 63,
+        "text": "18 december 2025"
+      },
+      {
+        "index": 64,
+        "text": "🎄 Recipe"
+      },
+      {
+        "index": 65,
+        "text": "Kerst DIY: Maak thuis onze signature Pomegranate Mint Lemonade! 🍃\n\nDeze refreshing drink is altijd een hit tijdens onze workshops - en super makkelijk thuis te maken! 🏠\n\nIngrediënten (4 personen):\n🍋 4 citroenen (vers geperst)\n🍃 Handvol verse munt\n🔴 1/2 cup granaatappelpitjes\n🍯 2 el honing\n💧 1 liter bruiswater\n🧊 Veel ijs!\n\nDoe dit:\n1. Munt + honing fijnstampen\n2. Citroen + granaatappel erbij\n3. Bruiswater + ijs toevoegen\n4. Genieten! 🥤\n\nPro tip van Noura: Vries wat granaatappelpitjes in ijsblokjes - looks amazing! ✨\n\nGa je dit proberen? Laat een foto zien! 📸👇"
+      },
+      {
+        "index": 66,
+        "text": "💡 Strategie: Value-added content + DIY engagement | 📸 Visual: Beautiful drink photos + step by step | 🎯 CTA: User-generated content"
+      },
+      {
+        "index": 67,
+        "text": "8 januari 2026"
+      },
+      {
+        "index": 68,
+        "text": "✨ New Year"
+      },
+      {
+        "index": 69,
+        "text": "2026: Het jaar van nieuwe smaken en culturen! ✨\n\nIedereen heeft goede voornemens - wij hebben heerlijke plannen! Dit jaar brengen we nog meer authentieke keukens naar Nijmegen! 🌍\n\nNieuwe cuisines in 2026:\n🇮🇳 Indiase curry's - Met Priya als expert\n🇹🇭 Thai street food - Authentic met Siriporn\n🇰🇷 Korean BBQ & Kimchi - Modern twist\n🇪🇹 Ethiopische injera - Community dining style\n\nPlus deze maand:\n📅 19 Jan: Healthy start workshop (detox Middle Eastern style)\n📅 26 Jan: Comfort food fusion workshop\n\nGood food = good year! Welke cuisine wil jij als eerste proberen? 🤔\n\nReageer met de vlag van jouw keuze! 🇮🇳🇹🇭🇰🇷🇪🇹"
+      },
+      {
+        "index": 70,
+        "text": "💡 Strategie: New Year momentum + expansion preview | 📸 Visual: Colorful dishes from different cultures + flags | 🎯 CTA: Interactive flag responses"
+      },
+      {
+        "index": 71,
+        "text": "15 januari 2026"
+      },
+      {
+        "index": 72,
+        "text": "💪 Health"
+      },
+      {
+        "index": 73,
+        "text": "Januari detox? Wij doen het op een lekkere manier! 🥗\n\nGeen saaie sla en sad smoothies - Middle Eastern keuken heeft de lekkerste healthy opties! 💚\n\nOnze gezonde favorites:\n🌿 Tabouleh: Peterselie power salad\n🫘 Ful medames: Protein-packed bonen\n🥒 Fattoush: Crunchy regenboog salade\n🐟 Grilled fish Persian style: Omega-3 boost\n🥤 Mint tea: Natural detox drink\n\nWhy it works:\n✅ Vol groenten en verse kruiden\n✅ Gezonde vetten (olijfolie, noten)\n✅ Plant-based proteïnes\n✅ Natuurlijke detox ingrediënten\n\nHealthy Start Workshop - 19 januari:\nLeer 5 gezonde Middle Eastern gerechten! 🌱\n\nWat is jouw favoriete healthy gerecht? 👇"
+      },
+      {
+        "index": 74,
+        "text": "💡 Strategie: January health trends + Middle Eastern healthy options | 📸 Visual: Colorful, fresh, healthy Middle Eastern dishes | 🎯 CTA: Workshop promotion + healthy food discussion"
+      },
+      {
+        "index": 75,
+        "text": "22 januari 2026"
+      },
+      {
+        "index": 76,
+        "text": "🏆 Success"
+      },
+      {
+        "index": 77,
+        "text": "Success story: Van \"ik verbrand water\" tot homemade hummus queen! 👑\n\nMeet Sarah - ze kwam in oktober naar haar eerste workshop met de woorden: \"Ik kan letterlijk alleen pasta koken...\" 😅\n\n4 maanden later:\n✅ Heeft alle 6 workshops gevolgd\n✅ Maakt wekelijks Middle Eastern gerechten\n✅ Haar hummus is nu familie-beroemd\n✅ Nodigt vrienden uit voor haar \"Lebanese nights\"\n\nSarah's woorden:\n💬 \"GoedUitje heeft mijn leven veranderd. Koken was altijd stress, nu is het mijn happy place. En de verhalen van de instructeurs maken elk gerecht speciaal. Ik voel me verbonden met culturen die ik nooit kende!\"\n\nDit is waarom wij doen wat we doen! ❤️\n\nBen jij klaar voor jouw eigen food transformation? 🌟\n\nTag iemand die dit ook zou kunnen zijn! 👇"
+      },
+      {
+        "index": 78,
+        "text": "💡 Strategie: Customer success story + transformation narrative | 📸 Visual: Before/after style - simple pasta vs elaborate Middle Eastern spread | 🎯 CTA: Inspiration + tagging potential customers"
+      },
+      {
+        "index": 79,
+        "text": "29 januari 2026"
+      },
+      {
+        "index": 80,
+        "text": "👨‍🍳 Behind Scenes"
+      },
+      {
+        "index": 81,
+        "text": "Behind the scenes: Hoe we onze workshops voorbereiden! 🎬\n\nJullie zien de magische 3 uur workshop, maar er gaat veel meer vooraf! Kijk eens mee achter de schermen... 👀\n\n1 dag voor workshop:\n🛒 07:00: Verse ingrediënten halen bij onze trusted suppliers\n🧄 09:00: Kruiden malen en spice blends maken\n🥖 11:00: Verse broden bakken voor de workshop\n\nWorkshop dag:\n🔥 11:00: Keuken setup + tools controleren\n📝 12:00: Instructeurs briefing + recipe final check\n🧽 13:00: Laatste cleaning + welkom setup\n\nHet resultaat: Jullie kunnen direct beginnen met leren en genieten! ✨\n\nQuality is ons ding - geen shortcuts! 💯\n\nWaardeer je dit niveau van voorbereiding? Laat het ons weten! 👇"
+      },
+      {
+        "index": 82,
+        "text": "💡 Strategie: Behind-scenes transparency + quality emphasis | 📸 Visual: Time-lapse style photos van preparation process | 🎯 CTA: Appreciation for quality effort"
+      },
+      {
+        "index": 83,
+        "text": "5 februari 2026"
+      },
+      {
+        "index": 84,
+        "text": "💕 Valentine"
+      },
+      {
+        "index": 85,
+        "text": "Valentine's Day Middle Eastern style: Liefde gaat door de maag! 💕\n\nVergeet standaard restaurant dinners - dit jaar maak je samen iets onvergetelijks! 👨‍❤️‍👩\n\nValentine's Couples Workshop - 14 februari:\n🌹 Menu voor twee:\n• Romantic mezze platter (samen opbouwen)\n• Honey-glazed lamb (perfect sharing dish)\n• Rose & pistachio baklava (sweet ending)\n• Pomegranate champagne mocktail\n\nRomantic touches:\n🕯️ Kaarslicht koken\n🌹 Rose petals in gerechten\n💝 Take-home dessert surprise\n📸 Couple foto met jullie creatie\n\nLimited: Slechts 6 koppels - intimate setting! 💫\n\nPerfect voor: nieuwe koppels, jaren samen, verlovingsverrassing... 💍\n\nTag je Valentine! Durven jullie samen te koken? 👇"
+      },
+      {
+        "index": 86,
+        "text": "💡 Strategie: Valentine's positioning + couples experience | 📸 Visual: Romantic food styling + couple cooking together | 🎯 CTA: Couple tagging + romance appeal"
+      },
+      {
+        "index": 87,
+        "text": "12 februari 2026"
+      },
+      {
+        "index": 88,
+        "text": "🌍 Cultural"
+      },
+      {
+        "index": 89,
+        "text": "Ramadan preparation: De kunst van Iftar maaltijden! 🌙\n\nOver een maand begint Ramadan - tijd om te leren over deze bijzondere maaltijd tradities! 🕌\n\nWat is Iftar?\n🌅 Het breken van de vasten bij zonsondergang\n👥 Samen eten met familie en vrienden\n🤲 Dankbaarheid en community vieren\n🍽️ Specifieke gerechten met betekenis\n\nTraditionele Iftar gerechten:\n🥤 Jallab: Carob siroop drink\n🥣 Shorbet ads: Linzen soep\n🥟 Sambousek: Gevulde hapjes\n🍯 Qatayef: Ramadan pancakes\n\nCultural Respect Workshop - 5 maart:\nLeer over tradities + maak authentieke Iftar gerechten! 🤝\n\nOpen voor iedereen - leren over andere culturen verbindt ons! ✨\n\nWelke culturele tradities zou je graag beter begrijpen? 👇"
+      },
+      {
+        "index": 90,
+        "text": "💡 Strategie: Cultural education + inclusivity | 📸 Visual: Beautiful Iftar spread + cultural respect imagery | 🎯 CTA: Cultural learning interest"
+      },
+      {
+        "index": 91,
+        "text": "19 februari 2026"
+      },
+      {
+        "index": 92,
+        "text": "📊 Community"
+      },
+      {
+        "index": 93,
+        "text": "500 followers milestone! Onze GoedUitje familie groeit! 🎉\n\nVan 0 naar 500 food lovers in 5 maanden - dit hadden we niet durven dromen! 🚀\n\nSamen hebben we bereikt:\n👥 500+ community members\n🏆 20 workshops gegeven\n🌍 6 culturen ontdekt\n😊 160 happy participants\n⭐ 4.9/5 average rating\n\nMaar het mooiste:\n💬 \"Mijn kinderen vragen nu naar Syrische gerechten\"\n💬 \"Onze teamcommunicatie is veel beter geworden\"\n💬 \"Ik durf nu nieuwe dingen te proberen\"\n💬 \"Koken is van corvee naar hobby geworden\"\n\nCELEBRATION WORKSHOP - 26 februari:\n🎊 Extra groot, extra lekker, extra fun!\nSpecial pricing voor onze loyal followers! 💖\n\nDeel jouw GoedUitje moment in de comments! 👇"
+      },
+      {
+        "index": 94,
+        "text": "💡 Strategie: Milestone celebration + community appreciation | 📸 Visual: Collage van all workshops + happy faces from 5 months | 🎯 CTA: Community story sharing"
+      },
+      {
+        "index": 95,
+        "text": "26 februari 2026"
+      },
+      {
+        "index": 96,
+        "text": "🔮 Future"
+      },
+      {
+        "index": 97,
+        "text": "Coming soon: GoedUitje 2.0 - Nog meer culturen, nog meer mogelijkheden! 🔮\n\nNa 20 successful Facebook posts en jullie geweldige feedback hebben we grote plannen! ✨\n\nIn ontwikkeling voor 2026:\n🏠 At-home workshops: Wij komen bij jou langs!\n📦 GoedUitje meal kits: Onze workshops in een box\n🎓 Kids workshops: Cultural cooking voor children\n🏢 Corporate programs: Maandelijkse team experiences\n📱 Digital recipes: Video tutorials van onze experts\n\nJullie input gewenst!\nWat zou jullie het meest interesseren? We bouwen GoedUitje samen! 🤝\n\nEn tot die tijd:\nBlijf ons volgen voor meer workshops, tips, en culturele food adventures! 🌍\n\nDank je wel voor deze geweldige reis - en we zijn net begonnen! 🚀\n\nWelke nieuwe feature zou jij als eerste willen proberen? 👇"
+      },
+      {
+        "index": 98,
+        "text": "💡 Strategie: Future vision + community input request | 📸 Visual: Exciting future concepts mockup + growth trajectory | 🎯 CTA: Feature preference + continued engagement"
+      }
+    ],
+    "tables": [],
+    "total_paragraphs": 100
+  },
+  "insights": {
+    "content_pillars": [],
+    "target_audience": [],
+    "messaging_themes": [],
+    "seasonal_content": [],
+    "feedback_patterns": [
+      "Wel een goede post voor LinkedIn mijns inziens",
+      "Post 27 november “🎄 Holiday Kerstdinner met een twist: Middle Eastern Holiday Feast! 🎄✨\n heel goed idee",
+      "Post 4 december “2 maanden GoedUitje Facebook - wat een reis! 🚀” deze zou ik dan naar “X maanden Goeduitje” ombouwen, niet specifiek naar aantal maanden op een bepaald medium",
+      "👀\n\n1 dag voor workshop:\n🛒 07:00: Verse ingrediënten halen bij onze trusted suppliers\n🧄 09:00: Kruiden malen en spice blends maken\n🥖 11:00: Verse broden bakken voor de workshop\n\nWorkshop dag:\n🔥 11:00: Keuken setup + tools controleren\n📝 12:00: Instructeurs briefing + recipe final check\n🧽 13:00: Laatste cleaning + welkom setup\n\nHet resultaat: Jullie kunnen direct beginnen met leren en genieten! ✨\n\nQuality is ons ding - geen shortcuts! 💯\n\nWaardeer je dit niveau van voorbereiding? Laat het ons weten! 👇 💡 Strategie: Behind-scenes transparency + quality emphasis | 📸 Visual: Time-lapse style photos van preparation process | 🎯 CTA: Appreciation for quality effort 5 februari 2026 💕 Valentine Valentine's Day Middle Eastern style: Liefde gaat door de maag! 💕\n\nVergeet standaard restaurant dinners - dit jaar maak je samen iets onvergetelijks! 👨‍❤️‍👩\n\nValentine's Couples Workshop - 14 februari:\n🌹 Menu voor twee:\n• Romantic mezze platter (samen opbouwen)\n• Honey-glazed lamb (perfect sharing dish)\n• Rose & pistachio baklava (sweet ending)\n• Pomegranate champagne mocktail\n\nRomantic touches:\n🕯️ Kaarslicht koken\n🌹 Rose petals in gerechten\n💝 Take-home dessert surprise\n📸 Couple foto met jullie creatie\n\nLimited: Slechts 6 koppels - intimate setting! 💫\n\nPerfect voor: nieuwe koppels, jaren samen, verlovingsverrassing",
+      "Het resultaat? Teams die beter samenwerken EN heerlijk kunnen koken! 🤝\n\nWaarom onze workshops perfect zijn voor teams:\n✅ Samenwerking zonder druk - iedereen kan meedoen\n✅ Cultureel bewustzijn - perfect voor diverse teams\n✅ Praktische skills - iets nieuws leren samen\n✅ Ontspanning - even weg van de werkstress\n\nGeschikt voor: 8-15 collega's, alle kooklevels welkom!\n\nPlanning een teamuitje voor 2026? We hebben nog enkele data beschikbaar! 📅\n\nStuur een DM voor meer informatie! 💬 💡 Strategie: B2B focus + concrete benefits (LinkedIn approach) | 📸 Visual: Business team cooking together, professional maar relaxed | 🎯 CTA: Direct business inquiry 20 november 2025 🎓 Educational De wetenschap achter perfect baklava: Waarom laagjes zo belangrijk zijn! 🥐\n\nBaklava lijkt simpel - phyllo deeg, noten, siroop - maar de perfecte baklava is een kunstwerk van precisie! 🎨\n\nHet geheim zit in de laagjes:\n🧈 Elke laag boter: Zorgt voor knapperigheid\n📏 Dunne, gelijke lagen: Gelijkmatige textuur\n🔪 Snijden VOOR bakken: Voorkomt breken\n🍯 Koude siroop op warm gebak: Perfecte absorptie\n\nFun fact: Traditionele baklava heeft minstens 40 laagjes phyllo! Dat is vakmanschap! 👨‍🍳\n\nIn december organiseren we een Turkse dessert workshop - baklava natuurlijk included! 🍰\n\nWat is jouw favoriete Middle Eastern dessert? 👇 💡 Strategie: Educational + science approach (Instagram success) | 📸 Visual: Baklava layers proces - step by step foto's | 🎯 CTA: Dessert preferences + workshop hint 27 november 2025 🎄 Holiday Kerstdinner met een twist: Middle Eastern Holiday Feast! 🎄✨\n\nWie zegt dat kerst alleen maar gehakt en aardappelen moet zijn? Dit jaar brengen we oosterse warmte naar de Nederlandse kerst! 🕯️\n\nOns Kerst Fusion Menu:\n🥗 Fattoush: Kleurrijke salade als starter\n🍗 Freekeh gevulde kip: Traditioneel maar anders\n🍚 Saffron rijst: Golden als kerstversiering\n🍰 Kanafeh: Zoete afsluiting met rozenblaadjes\n\nSpecial Kerst Workshop - 21 December:\nPerfect voor families die iets nieuws willen proberen! 👨‍👩‍👧‍👦\n\nNog 6 plekken beschikbaar voor deze unieke kerst ervaring! 🎁\n\nZou jij dit aan je kersttafel serveren? Reageer met 🎄! 💡 Strategie: Holiday relevance + fusion concept | 📸 Visual: Elegant Middle Eastern dishes met kerstdecor | 🎯 CTA: Christmas workshop interest 4 december 2025 🌟 Community 2 maanden GoedUitje Facebook - wat een reis! 🚀\n\nVan onze eerste post tot nu hebben we een geweldige community opgebouwd van food lovers in Nijmegen! 💜\n\nOnze highlights:\n👥 6 workshops: 48 deelnemers, ontelbare glimlachen\n🏢 3 bedrijfsteams: Succesvolle teambuilding ervaringen\n🌍 4 culturen: Libanees, Marokkaans, Turks, Egyptisch\n❤️ Jullie feedback: Gemiddeld 4",
+      "💍\n\nTag je Valentine! Durven jullie samen te koken? 👇 💡 Strategie: Valentine's positioning + couples experience | 📸 Visual: Romantic food styling + couple cooking together | 🎯 CTA: Couple tagging + romance appeal 12 februari 2026 🌍 Cultural Ramadan preparation: De kunst van Iftar maaltijden! 🌙\n\nOver een maand begint Ramadan - tijd om te leren over deze bijzondere maaltijd tradities! 🕌\n\nWat is Iftar?\n🌅 Het breken van de vasten bij zonsondergang\n👥 Samen eten met familie en vrienden\n🤲 Dankbaarheid en community vieren\n🍽️ Specifieke gerechten met betekenis\n\nTraditionele Iftar gerechten:\n🥤 Jallab: Carob siroop drink\n🥣 Shorbet ads: Linzen soep\n🥟 Sambousek: Gevulde hapjes\n🍯 Qatayef: Ramadan pancakes\n\nCultural Respect Workshop - 5 maart:\nLeer over tradities + maak authentieke Iftar gerechten! 🤝\n\nOpen voor iedereen - leren over andere culturen verbindt ons! ✨\n\nWelke culturele tradities zou je graag beter begrijpen? 👇 💡 Strategie: Cultural education + inclusivity | 📸 Visual: Beautiful Iftar spread + cultural respect imagery | 🎯 CTA: Cultural learning interest 19 februari 2026 📊 Community 500 followers milestone! Onze GoedUitje familie groeit! 🎉\n\nVan 0 naar 500 food lovers in 5 maanden - dit hadden we niet durven dromen! 🚀\n\nSamen hebben we bereikt:\n👥 500+ community members\n🏆 20 workshops gegeven\n🌍 6 culturen ontdekt\n😊 160 happy participants\n⭐ 4",
+      "9/5 average rating\n\nMaar het mooiste:\n💬 \"Mijn kinderen vragen nu naar Syrische gerechten\"\n💬 \"Onze teamcommunicatie is veel beter geworden\"\n💬 \"Ik durf nu nieuwe dingen te proberen\"\n💬 \"Koken is van corvee naar hobby geworden\"\n\nCELEBRATION WORKSHOP - 26 februari:\n🎊 Extra groot, extra lekker, extra fun!\nSpecial pricing voor onze loyal followers! 💖\n\nDeel jouw GoedUitje moment in de comments! 👇 💡 Strategie: Milestone celebration + community appreciation | 📸 Visual: Collage van all workshops + happy faces from 5 months | 🎯 CTA: Community story sharing 26 februari 2026 🔮 Future Coming soon: GoedUitje 2",
+      "🔍 Egyptische versie: Gemaakt van tuinbonen (ful)\n🔍 Libanese versie: Mix van kikkererwten en peterselie\n🔍 Israëlische versie: Puur kikkererwten, extra knapperig\n\nVolgende week in onze Midden-Oosterse workshop leer je alle drie de varianten maken! 🧑‍🍳\n\nWelke versie klinkt het lekkerst voor jou? Reageer met 🇪🇬, 🇱🇧 of 🇮🇱! 💡 Strategie: Cultural education (Instagram success pattern) | 📸 Visual: 3 verschillende falafel foto's | 🎯 CTA: Interactive engagement 16 oktober 2025 📅 Event 🎉 Aankondiging: Kibbeh Workshop - Zondag 20 Oktober\n\nNoura neemt je mee in de kunst van het maken van perfecte kibbeh - die heerlijke Libanese gevulde bulgur balletjes die in onze Instagram video viral gingen! 📺\n\nWat leer je:\n✅ De perfecte bulgur-to-vlees ratio\n✅ Traditionele kruidentechnieken\n✅ Vorm geven zoals een echte pro\n✅ 3 verschillende vullingen\n\n📅 Wanneer: Zondag 20 oktober, 14:00-17:00\n👥 Nog 4 plekken beschikbaar\n💶 Inclusief: Alle ingrediënten + je eigen creaties mee naar huis\n\nReageer met \"KIBBEH\" voor meer info! 👇 💡 Strategie: Event promotion + expert mention (LinkedIn pattern) | 📸 Visual: Kibbeh making proces in 3 stappen | 🎯 CTA: Clear action voor interesse 23 oktober 2025 🌟 Community Kijk eens wat het team van Rabobank afgelopen weekend heeft gemaakt! 👏\n\n8 collega's, 4 gerechten, 1 onvergetelijke middag",
+      "Het resultaat? Teams die beter samenwerken EN heerlijk kunnen koken! 🤝\n\nWaarom onze workshops perfect zijn voor teams:\n✅ Samenwerking zonder druk - iedereen kan meedoen\n✅ Cultureel bewustzijn - perfect voor diverse teams\n✅ Praktische skills - iets nieuws leren samen\n✅ Ontspanning - even weg van de werkstress\n\nGeschikt voor: 8-15 collega's, alle kooklevels welkom!\n\nPlanning een teamuitje voor 2026? We hebben nog enkele data beschikbaar! 📅\n\nStuur een DM voor meer informatie! 💬 💡 Strategie: B2B focus + concrete benefits (LinkedIn approach) | 📸 Visual: Business team cooking together, professional maar relaxed | 🎯 CTA: Direct business inquiry 20 november 2025 🎓 Educational De wetenschap achter perfect baklava: Waarom laagjes zo belangrijk zijn! 🥐\n\nBaklava lijkt simpel - phyllo deeg, noten, siroop - maar de perfecte baklava is een kunstwerk van precisie! 🎨\n\nHet geheim zit in de laagjes:\n🧈 Elke laag boter: Zorgt voor knapperigheid\n📏 Dunne, gelijke lagen: Gelijkmatige textuur\n🔪 Snijden VOOR bakken: Voorkomt breken\n🍯 Koude siroop op warm gebak: Perfecte absorptie\n\nFun fact: Traditionele baklava heeft minstens 40 laagjes phyllo! Dat is vakmanschap! 👨‍🍳\n\nIn december organiseren we een Turkse dessert workshop - baklava natuurlijk included! 🍰\n\nWat is jouw favoriete Middle Eastern dessert? 👇 💡 Strategie: Educational + science approach (Instagram success) | 📸 Visual: Baklava layers proces - step by step foto's | 🎯 CTA: Dessert preferences + workshop hint 27 november 2025 🎄 Holiday Kerstdinner met een twist: Middle Eastern Holiday Feast! 🎄✨\n\nWie zegt dat kerst alleen maar gehakt en aardappelen moet zijn? Dit jaar brengen we oosterse warmte naar de Nederlandse kerst! 🕯️\n\nOns Kerst Fusion Menu:\n🥗 Fattoush: Kleurrijke salade als starter\n🍗 Freekeh gevulde kip: Traditioneel maar anders\n🍚 Saffron rijst: Golden als kerstversiering\n🍰 Kanafeh: Zoete afsluiting met rozenblaadjes\n\nSpecial Kerst Workshop - 21 December:\nPerfect voor families die iets nieuws willen proberen! 👨‍👩‍👧‍👦\n\nNog 6 plekken beschikbaar voor deze unieke kerst ervaring! 🎁\n\nZou jij dit aan je kersttafel serveren? Reageer met 🎄! 💡 Strategie: Holiday relevance + fusion concept | 📸 Visual: Elegant Middle Eastern dishes met kerstdecor | 🎯 CTA: Christmas workshop interest 4 december 2025 🌟 Community 2 maanden GoedUitje Facebook - wat een reis! 🚀\n\nVan onze eerste post tot nu hebben we een geweldige community opgebouwd van food lovers in Nijmegen! 💜\n\nOnze highlights:\n👥 6 workshops: 48 deelnemers, ontelbare glimlachen\n🏢 3 bedrijfsteams: Succesvolle teambuilding ervaringen\n🌍 4 culturen: Libanees, Marokkaans, Turks, Egyptisch\n❤️ Jullie feedback: Gemiddeld 4",
+      "9/5 sterren!\n\nMaar het mooiste zijn jullie verhalen:\n💬 \"Mijn kinderen vragen nu elke week om hummus!\"\n💬 \"We maken nu elke vrijdag samen falafel thuis\"\n💬 \"Ons team is echt hechter geworden\"\n\nDANK JE WEL voor het vertrouwen en de liefde! 🙏\n\n2026 wordt nog mooier - blijf ons volgen! ✨ 💡 Strategie: Community celebration + social proof | 📸 Visual: Collage van workshop momenten en happy faces | 🎯 CTA: Community appreciation + future excitement 📱 Posts 11-20: Growth & Engagement Phase 11 december 2025 🎁 Gift Het perfecte kerstcadeau voor food lovers: Workshop Giftcard! 🎁\n\nNog geen idee wat je moet geven aan die persoon die alles al heeft? Geef een ervaring die smaakt naar meer! 😋\n\nOnze Gift Cards zijn perfect voor:\n👩‍🍳 De beginnende kok: Leren van echte experts\n🌍 De cultuurliefhebber: Authentieke ervaringen\n👥 Koppels & vrienden: Quality time samen\n🏢 Collega's: Unieke teambuilding\n\nGeldig: 12 maanden\nFlexibel: Alle workshops beschikbaar\nPersoonlijk: Mooie presentatie inclusief\n\nStuur een DM voor gift card info! Perfect last-minute cadeau! 💝\n\nTag iemand die dit cadeau zou waarderen! 👇 💡 Strategie: Holiday sales + gift positioning | 📸 Visual: Elegant gift card design + happy recipients | 🎯 CTA: Gift card sales + tagging 18 december 2025 🎄 Recipe Kerst DIY: Maak thuis onze signature Pomegranate Mint Lemonade! 🍃\n\nDeze refreshing drink is altijd een hit tijdens onze workshops - en super makkelijk thuis te maken! 🏠\n\nIngrediënten (4 personen):\n🍋 4 citroenen (vers geperst)\n🍃 Handvol verse munt\n🔴 1/2 cup granaatappelpitjes\n🍯 2 el honing\n💧 1 liter bruiswater\n🧊 Veel ijs!\n\nDoe dit:\n1",
+      "🎯 Perfect voor: teambuilding, vriendengroepen, families\n📍 Locatie: Nijmegen\n👥 Groepen: 6-12 personen\n\nReageer met 🍴 als je nieuwsgierig bent naar onze workshops! 💡 Strategie: Community introductie + expert credibility (gebaseerd op LinkedIn success) | 📸 Visual: Team foto in keuken setting | 🎯 CTA: Soft engagement vraag 9 oktober 2025 🎓 Educational Wist je dat falafel oorspronkelijk uit Egypte komt? 🇪🇬\n\nDeze crispy ballen van liefde hebben een reis gemaakt door het hele Midden-Oosten, en elke regio heeft zijn eigen twist toegevoegd",
+      "🔍 Egyptische versie: Gemaakt van tuinbonen (ful)\n🔍 Libanese versie: Mix van kikkererwten en peterselie\n🔍 Israëlische versie: Puur kikkererwten, extra knapperig\n\nVolgende week in onze Midden-Oosterse workshop leer je alle drie de varianten maken! 🧑‍🍳\n\nWelke versie klinkt het lekkerst voor jou? Reageer met 🇪🇬, 🇱🇧 of 🇮🇱! 💡 Strategie: Cultural education (Instagram success pattern) | 📸 Visual: 3 verschillende falafel foto's | 🎯 CTA: Interactive engagement 16 oktober 2025 📅 Event 🎉 Aankondiging: Kibbeh Workshop - Zondag 20 Oktober\n\nNoura neemt je mee in de kunst van het maken van perfecte kibbeh - die heerlijke Libanese gevulde bulgur balletjes die in onze Instagram video viral gingen! 📺\n\nWat leer je:\n✅ De perfecte bulgur-to-vlees ratio\n✅ Traditionele kruidentechnieken\n✅ Vorm geven zoals een echte pro\n✅ 3 verschillende vullingen\n\n📅 Wanneer: Zondag 20 oktober, 14:00-17:00\n👥 Nog 4 plekken beschikbaar\n💶 Inclusief: Alle ingrediënten + je eigen creaties mee naar huis\n\nReageer met \"KIBBEH\" voor meer info! 👇 💡 Strategie: Event promotion + expert mention (LinkedIn pattern) | 📸 Visual: Kibbeh making proces in 3 stappen | 🎯 CTA: Clear action voor interesse 23 oktober 2025 🌟 Community Kijk eens wat het team van Rabobank afgelopen weekend heeft gemaakt! 👏\n\n8 collega's, 4 gerechten, 1 onvergetelijke middag",
+      "9/5 sterren!\n\nMaar het mooiste zijn jullie verhalen:\n💬 \"Mijn kinderen vragen nu elke week om hummus!\"\n💬 \"We maken nu elke vrijdag samen falafel thuis\"\n💬 \"Ons team is echt hechter geworden\"\n\nDANK JE WEL voor het vertrouwen en de liefde! 🙏\n\n2026 wordt nog mooier - blijf ons volgen! ✨ 💡 Strategie: Community celebration + social proof | 📸 Visual: Collage van workshop momenten en happy faces | 🎯 CTA: Community appreciation + future excitement 📱 Posts 11-20: Growth & Engagement Phase 11 december 2025 🎁 Gift Het perfecte kerstcadeau voor food lovers: Workshop Giftcard! 🎁\n\nNog geen idee wat je moet geven aan die persoon die alles al heeft? Geef een ervaring die smaakt naar meer! 😋\n\nOnze Gift Cards zijn perfect voor:\n👩‍🍳 De beginnende kok: Leren van echte experts\n🌍 De cultuurliefhebber: Authentieke ervaringen\n👥 Koppels & vrienden: Quality time samen\n🏢 Collega's: Unieke teambuilding\n\nGeldig: 12 maanden\nFlexibel: Alle workshops beschikbaar\nPersoonlijk: Mooie presentatie inclusief\n\nStuur een DM voor gift card info! Perfect last-minute cadeau! 💝\n\nTag iemand die dit cadeau zou waarderen! 👇 💡 Strategie: Holiday sales + gift positioning | 📸 Visual: Elegant gift card design + happy recipients | 🎯 CTA: Gift card sales + tagging 18 december 2025 🎄 Recipe Kerst DIY: Maak thuis onze signature Pomegranate Mint Lemonade! 🍃\n\nDeze refreshing drink is altijd een hit tijdens onze workshops - en super makkelijk thuis te maken! 🏠\n\nIngrediënten (4 personen):\n🍋 4 citroenen (vers geperst)\n🍃 Handvol verse munt\n🔴 1/2 cup granaatappelpitjes\n🍯 2 el honing\n💧 1 liter bruiswater\n🧊 Veel ijs!\n\nDoe dit:\n1",
+      "9/5 average rating\n\nMaar het mooiste:\n💬 \"Mijn kinderen vragen nu naar Syrische gerechten\"\n💬 \"Onze teamcommunicatie is veel beter geworden\"\n💬 \"Ik durf nu nieuwe dingen te proberen\"\n💬 \"Koken is van corvee naar hobby geworden\"\n\nCELEBRATION WORKSHOP - 26 februari:\n🎊 Extra groot, extra lekker, extra fun!\nSpecial pricing voor onze loyal followers! 💖\n\nDeel jouw GoedUitje moment in de comments! 👇 💡 Strategie: Milestone celebration + community appreciation | 📸 Visual: Collage van all workshops + happy faces from 5 months | 🎯 CTA: Community story sharing 26 februari 2026 🔮 Future Coming soon: GoedUitje 2"
+    ],
+    "post_recommendations": []
+  }
+}
