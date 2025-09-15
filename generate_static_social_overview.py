@@ -3,40 +3,16 @@
 import json
 import datetime
 from pathlib import Path
+from shared_utils import calculate_instagram_score_from_dict, calculate_linkedin_score_from_dict
 
+# Use aliased names for backward compatibility in this file
 def calculate_instagram_score(post):
     """Calculate Instagram success score based on engagement metrics"""
-    likes = post.get('likesCount', 0) or 0
-    comments = post.get('commentsCount', 0) or 0
-    
-    # FIX: The data appears to have videoViewCount and videoPlayCount swapped
-    # Based on analysis, videoPlayCount values are much higher and should be videoViewCount
-    raw_video_views = post.get('videoViewCount', 0) or 0
-    raw_video_plays = post.get('videoPlayCount', 0) or 0
-    
-    # Correct the swapped values based on logical assumption that views > plays
-    if raw_video_plays > raw_video_views and raw_video_plays > 0:
-        video_views = raw_video_plays  # Use the larger number as views
-        video_plays = raw_video_views  # Use the smaller number as plays
-    else:
-        video_views = raw_video_views
-        video_plays = raw_video_plays
-    
-    # Instagram Success Score Formula
-    score = (likes * 1) + (comments * 5) + (video_views * 0.1) + (video_plays * 0.5)
-    return round(score, 1)
+    return calculate_instagram_score_from_dict(post)
 
 def calculate_linkedin_score(post):
     """Calculate LinkedIn success score based on professional engagement"""
-    stats = post.get('stats', {})
-    likes = stats.get('like', 0) or 0
-    total_reactions = stats.get('total_reactions', 0) or 0
-    comments = stats.get('comments', 0) or 0
-    shares = stats.get('shares', 0) or 0
-    
-    # LinkedIn Success Score Formula (professional platform weights)
-    score = (likes * 2) + (total_reactions * 2) + (comments * 10) + (shares * 15)
-    return round(score, 1)
+    return calculate_linkedin_score_from_dict(post)
 
 def format_date(timestamp_str):
     """Format timestamp to Dutch date"""

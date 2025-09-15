@@ -13,14 +13,20 @@ from models import (
 )
 from facebook_import_service import import_facebook_posts_from_html
 
+# Import shared scoring utilities
+import sys
+import os
+sys.path.append(os.path.dirname(os.path.dirname(os.path.dirname(__file__))))
+from shared_utils import calculate_instagram_score_legacy, calculate_linkedin_score_legacy
+
 # Import modular API routes
 from api import api_router
 from api.content import predict_post_performance
 
 app = FastAPI(
-    title="Content Calendar API",
-    version="1.0.0",
-    description="Comprehensive social media content management and scheduling platform",
+    title="Content Calendar & Database Management API",
+    version="2.0.0",
+    description="Comprehensive social media content management, scheduling platform, and secure SQLite database viewer with export capabilities",
     docs_url="/docs",
     redoc_url="/redoc"
 )
@@ -46,6 +52,8 @@ else:
         "http://127.0.0.1:3002",
         "http://127.0.0.1:3003",
         "http://127.0.0.1:8888",
+        # Security: No null origins or wildcards allowed
+        # Use specific file:// URLs if local file access needed in development
     ]
 
 allowed_origins = ALLOWED_ORIGINS
@@ -112,14 +120,14 @@ class PerformancePrediction(BaseModel):
     confidence: float
     optimal_times: List[str]
 
-# Legacy scoring functions kept for backward compatibility
+# Legacy scoring functions now use shared utilities for consistency
 def calculate_instagram_score(likes: int, comments: int, video_views: int = 0, video_plays: int = 0) -> float:
     """Original Instagram scoring from existing system - Legacy function"""
-    return (likes * 1) + (comments * 5) + (video_views * 0.1) + (video_plays * 0.5)
+    return calculate_instagram_score_legacy(likes, comments, video_views, video_plays)
 
 def calculate_linkedin_score(likes: int, total_reactions: int, comments: int, shares: int) -> float:
     """Original LinkedIn scoring from existing system - Legacy function"""
-    return (likes * 2) + (total_reactions * 2) + (comments * 10) + (shares * 15)
+    return calculate_linkedin_score_legacy(likes, total_reactions, comments, shares)
 
 # Include modular API routes
 app.include_router(api_router)
@@ -129,8 +137,8 @@ app.include_router(api_router)
 async def root():
     """Health check and API information endpoint"""
     return {
-        "message": "Content Calendar API is running",
-        "version": "1.0.0",
+        "message": "Content Calendar & Database Management API is running",
+        "version": "2.0.0",
         "docs": "/docs",
         "api_endpoints": {
             "social_media": "/api/social",
@@ -138,6 +146,12 @@ async def root():
             "posts": "/api/social/posts",
             "calendar": "/api/social/calendar",
             "analytics": "/api/social/analytics",
+            "database_management": "/api/database",
+            "database_auth": "/api/database/auth/login",
+            "database_platforms": "/api/database/{database_name}/platforms",
+            "database_export_preview": "/api/database/{database_name}/export/preview",
+            "platform_export": "/api/database/{database_name}/export/platform/{platform}",
+            "database_export": "/api/database/{database_name}/tables/{table_name}/export",
             "legacy": "/api/social/legacy"
         }
     }

@@ -28,10 +28,21 @@ const nextConfig = {
   async rewrites() {
     if (process.env.NODE_ENV === 'development') {
       return [
+        // Exclude database API routes from proxy - these run locally in Next.js
         {
-          source: '/api/:path*',
+          source: '/api/content/:path*',
           destination: 'http://localhost:8888/api/:path*',
         },
+        {
+          source: '/api/calendar/:path*',
+          destination: 'http://localhost:8888/api/:path*',
+        },
+        {
+          source: '/api/analytics/:path*',
+          destination: 'http://localhost:8888/api/:path*',
+        },
+        // Keep database API routes local - handled by Next.js API routes
+        // /api/database/* routes will not be proxied
       ];
     }
     return [];

@@ -2,6 +2,66 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ACCESSIBILITY FIXES - High Contrast Dark Theme */
+:root {
+  /* WCAG AA Compliant Colors */
+  --text-primary: #ffffff;
+  --text-secondary: #e5e7eb;
+  --text-muted: #d1d5db;
+  --bg-primary: #1f2937;
+  --bg-secondary: #374151;
+  --bg-card: #4b5563;
+  --button-primary-bg: #3b82f6;
+  --button-primary-text: #ffffff;
+  --button-secondary-bg: #6b7280;
+  --button-secondary-text: #ffffff;
+  --border: #6b7280;
+  --border-light: #9ca3af;
+}
+
+/* Dark theme improvements for better contrast */
+.dark-theme {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* Button accessibility fixes */
+.btn-primary, button[type="submit"], .primary-button {
+  background: var(--button-primary-bg);
+  color: var(--button-primary-text);
+  font-weight: 500;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.btn-primary:hover {
+  background: #2563eb;
+}
+
+.btn-secondary, .secondary-button {
+  background: var(--button-secondary-bg);
+  color: var(--button-secondary-text);
+  border: 1px solid var(--border);
+  font-weight: 500;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Focus states for accessibility */
+button:focus, input:focus, select:focus, textarea:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.3);
+}
+
+/* High contrast text classes */
+.accessible-text { color: var(--text-primary) !important; }
+.accessible-bg { background: var(--bg-card) !important; }
+.accessible-button {
+  background: var(--button-primary-bg) !important;
+  color: var(--button-primary-text) !important;
+}
+
 /* React Big Calendar styles */
 @import 'react-big-calendar/lib/css/react-big-calendar.css';
 

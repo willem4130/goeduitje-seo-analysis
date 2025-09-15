@@ -8,6 +8,17 @@ requests>=2.31.0
 beautifulsoup4>=4.12.0
 lxml>=4.9.0
 
+# Database management and export dependencies
+pandas>=2.1.0
+openpyxl>=3.1.0
+reportlab>=4.0.0
+passlib[bcrypt]>=1.7.4
+PyJWT>=2.8.0
+
+# Security and authentication (consolidated)
+# passlib[bcrypt] already includes bcrypt functionality
+# PyJWT handles JWT tokens (python-jose not needed)
+
 # Testing framework dependencies
 pytest>=8.0.0
 pytest-asyncio>=0.23.0
@@ -24,3 +35,4 @@ mypy>=1.8.0
 # Additional testing utilities
 factory-boy>=3.3.0
 faker>=22.0.0
+

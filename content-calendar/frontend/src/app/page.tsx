@@ -54,21 +54,6 @@ interface EventWithId extends CalendarEvent {
   id: number;
 }
 
-interface RawDataPost {
-  id?: string;
-  caption?: string;
-  text?: string;
-  timestamp?: string;
-  posted_at?: any;
-  likesCount?: number;
-  commentsCount?: number;
-  videoViewCount?: number;
-  videoPlayCount?: number;
-  stats?: any;
-  type?: string;
-  url?: string;
-  post_url?: string;
-}
 
 export default function ContentCalendar() {
   const [posts, setPosts] = useState<Post[]>([]);
@@ -76,8 +61,6 @@ export default function ContentCalendar() {
   const [selectedPlatform, setSelectedPlatform] = useState<string>('all');
   const [showMethodology, setShowMethodology] = useState(false);
   const [showRawData, setShowRawData] = useState(false);
-  const [rawInstagramData, setRawInstagramData] = useState<RawDataPost[]>([]);
-  const [rawLinkedinData, setRawLinkedinData] = useState<RawDataPost[]>([]);
 
   // Calendar navigation state - Start in September 2024 where posts exist
   const [currentDate, setCurrentDate] = useState(new Date(2024, 8, 1)); // September 2024
@@ -105,44 +88,14 @@ export default function ContentCalendar() {
     loadPosts();
   }, []);
 
-  // Load raw data files
-  useEffect(() => {
-    const loadRawData = async () => {
-      try {
-        // Note: In production, these would be served via API
-        // For now, we'll simulate the data structure
-        const instagramSample: RawDataPost[] = [
-          {
-            id: "sample_ig_1",
-            caption: "Join chef Amira as she prepares traditional Kibbeh! 🥟 #SyrianCooking #Workshop",
-            timestamp: "2025-09-12T14:00:00Z",
-            likesCount: 156,
-            commentsCount: 23,
-            videoViewCount: 2340,
-            videoPlayCount: 890,
-            type: "Video",
-            url: "https://instagram.com/p/sample1"
-          }
-        ];
 
-        const linkedinSample: RawDataPost[] = [
-          {
-            text: "The art of traditional bread making connects communities across cultures...",
-            posted_at: { date: "2025-09-11 09:30:00" },
-            stats: { like: 45, total_reactions: 67, comments: 12, shares: 8 },
-            post_url: "https://linkedin.com/posts/sample1"
-          }
-        ];
-
-        setRawInstagramData(instagramSample);
-        setRawLinkedinData(linkedinSample);
-      } catch (error) {
-        console.error('Failed to load raw data:', error);
-      }
-    };
-
-    loadRawData();
-  }, []);
+  // Calculate platform-specific counts
+  const postCounts = useMemo(() => {
+    const instagram = posts.filter(post => post.platform === 'instagram').length;
+    const linkedin = posts.filter(post => post.platform === 'linkedin').length;
+    const facebook = posts.filter(post => post.platform === 'facebook').length;
+    return { instagram, linkedin, facebook, total: posts.length };
+  }, [posts]);
 
   // Convert posts to calendar events
   const events: CalendarEventWithData[] = useMemo(() => {
@@ -183,7 +136,7 @@ export default function ContentCalendar() {
   };
 
   // Event styling
-  const eventStyleGetter = (event: CalendarEventWithData) => {
+  const eventStyleGetter = (event: any) => {
     const scoreClass = getScoreClass(event.predicted_score, event.platform);
 
     return {
@@ -219,7 +172,7 @@ export default function ContentCalendar() {
   };
 
   // Handle event click (edit)
-  const onEventClick = (event: CalendarEventWithData) => {
+  const onEventClick = (event: any) => {
     const post = posts.find(p => p.id === event.id);
     if (post) {
       setEditingPost(post);
@@ -408,25 +361,25 @@ export default function ContentCalendar() {
 
             <div className="grid md:grid-cols-2 gap-6">
               <div>
-                <h4 className="font-medium text-gray-700 mb-2">📸 Instagram Data Sample:</h4>
+                <h4 className="font-medium text-gray-700 mb-2">📸 Instagram Data:</h4>
                 <div className="raw-data-section">
-                  <pre>{JSON.stringify(rawInstagramData[0] || {}, null, 2)}</pre>
+                  <div className="text-gray-500 italic">Data loaded dynamically via API</div>
                 </div>
                 <p className="text-sm text-gray-600 mt-2">
                   <strong>File:</strong> dataset_instagram-scraper_2025-09-04_13-39-02-289.json<br/>
-                  <strong>Total Posts:</strong> ~200+ historical posts<br/>
+                  <strong>Total Posts:</strong> 99 historical posts (Calendar shows: {postCounts.instagram})<br/>
                   <strong>Includes:</strong> Likes, comments, video metrics, timestamps, captions
                 </p>
               </div>
 
               <div>
-                <h4 className="font-medium text-gray-700 mb-2">💼 LinkedIn Data Sample:</h4>
+                <h4 className="font-medium text-gray-700 mb-2">💼 LinkedIn Data:</h4>
                 <div className="raw-data-section">
-                  <pre>{JSON.stringify(rawLinkedinData[0] || {}, null, 2)}</pre>
+                  <div className="text-gray-500 italic">Data loaded dynamically via API</div>
                 </div>
                 <p className="text-sm text-gray-600 mt-2">
                   <strong>File:</strong> dataset_linkedin-company-posts_2025-09-04_13-39-39-919.json<br/>
-                  <strong>Total Posts:</strong> ~150+ professional posts<br/>
+                  <strong>Total Posts:</strong> 93 professional posts (Calendar shows: {postCounts.linkedin})<br/>
                   <strong>Includes:</strong> Reactions, shares, comments, professional metrics
                 </p>
               </div>
@@ -558,7 +511,7 @@ export default function ContentCalendar() {
             event: EventComponent as any,
             toolbar: () => null, // Hide default toolbar since we have custom navigation
           }}
-          tooltipAccessor={(event: CalendarEventWithData) =>
+          tooltipAccessor={(event: any) =>
             `${event.platform.toUpperCase()} • Score: ${Math.round(event.predicted_score)} • ${event.content.substring(0, 100)}...`
           }
         />

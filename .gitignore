@@ -1,1 +1,127 @@
+# Deployment
 .vercel
+
+# Node.js dependencies
+node_modules/
+*/node_modules/
+**/node_modules/
+
+# Python virtual environments
+venv/
+*/venv/
+**/venv/
+env/
+*/env/
+**/env/
+.venv/
+*/.venv/
+**/.venv/
+
+# Python cache files
+__pycache__/
+*/__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Coverage reports
+htmlcov/
+*/htmlcov/
+**/htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Next.js build outputs
+.next/
+*/.next/
+**/.next/
+out/
+*/out/
+**/out/
+
+# TypeScript build info
+*.tsbuildinfo
+*/*.tsbuildinfo
+**/*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# IDE and editor files
+.vscode/
+*/.vscode/
+**/.vscode/
+.idea/
+*/.idea/
+**/.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+*/.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# Build outputs
+build/
+dist/
+*/build/
+*/dist/
+**/build/
+**/dist/
+
+# Temporary folders
+tmp/
+temp/
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini

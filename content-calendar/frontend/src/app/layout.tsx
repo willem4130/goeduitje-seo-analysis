@@ -1,12 +1,13 @@
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import './globals.css'
+import Navigation from '@/components/ui/Navigation'
 
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'GoedUitje Content Calendar',
-  description: 'AI-powered social media content planning with performance prediction',
+  title: 'Social Media Analytics Dashboard',
+  description: 'Comprehensive social media content calendar and analytics platform with database viewer',
 }
 
 export default function RootLayout({
@@ -17,8 +18,11 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
-        <div className="min-h-screen bg-gray-50">
-          {children}
+        <div className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900">
+          <Navigation />
+          <main className="flex-1">
+            {children}
+          </main>
         </div>
       </body>
     </html>
