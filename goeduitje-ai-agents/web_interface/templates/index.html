@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoedUitje AI Content Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>GoedUitje AI Content Generator</h1>
+            <p>Create engaging Dutch workshop content with AI assistance</p>
+        </header>
+
+        <main>
+            <form id="content-form" action="/generate" method="POST" class="content-form">
+                <div class="form-section">
+                    <h2>Content Brief</h2>
+
+                    <div class="form-group">
+                        <label for="topic">Topic *</label>
+                        <input
+                            type="text"
+                            id="topic"
+                            name="topic"
+                            required
+                            placeholder="e.g., Traditional Dutch cheese making workshop"
+                            maxlength="200"
+                        >
+                        <small>Describe the main subject of your content</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="platform">Platform *</label>
+                        <select id="platform" name="platform" required>
+                            <option value="">Choose platform...</option>
+                            <option value="instagram">Instagram</option>
+                            <option value="facebook">Facebook</option>
+                            <option value="tiktok">TikTok</option>
+                            <option value="linkedin">LinkedIn</option>
+                            <option value="youtube">YouTube</option>
+                            <option value="website">Website</option>
+                        </select>
+                        <small>Select the target social media platform</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="content_pillar">Content Pillar *</label>
+                        <select id="content_pillar" name="content_pillar" required>
+                            <option value="">Choose pillar...</option>
+                            <option value="Cultural Education">Cultural Education</option>
+                            <option value="Hands-on Learning">Hands-on Learning</option>
+                            <option value="Community Building">Community Building</option>
+                            <option value="Culinary Excellence">Culinary Excellence</option>
+                            <option value="Sustainable Practices">Sustainable Practices</option>
+                            <option value="Local Heritage">Local Heritage</option>
+                        </select>
+                        <small>Choose the content category that best fits</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="target_audience">Target Audience *</label>
+                        <select id="target_audience" name="target_audience" required>
+                            <option value="">Choose audience...</option>
+                            <option value="food_enthusiasts">Food Enthusiasts</option>
+                            <option value="cultural_explorers">Cultural Explorers</option>
+                            <option value="workshop_seekers">Workshop Seekers</option>
+                            <option value="local_community">Local Community</option>
+                            <option value="tourists">Tourists</option>
+                            <option value="families">Families</option>
+                            <option value="professionals">Culinary Professionals</option>
+                        </select>
+                        <small>Who is this content primarily for?</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="key_message">Key Message *</label>
+                        <textarea
+                            id="key_message"
+                            name="key_message"
+                            required
+                            placeholder="e.g., Discover authentic Dutch artisan cheese-making techniques in our hands-on workshop"
+                            maxlength="500"
+                            rows="3"
+                        ></textarea>
+                        <small>What's the main message you want to communicate?</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="chef_featured">Featured Chef (Optional)</label>
+                        <input
+                            type="text"
+                            id="chef_featured"
+                            name="chef_featured"
+                            placeholder="e.g., Chef Maria van der Berg"
+                            maxlength="100"
+                        >
+                        <small>Mention a specific chef if featuring someone</small>
+                    </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary" id="generate-btn">
+                        Generate Content
+                    </button>
+                    <button type="button" class="btn-secondary" onclick="resetForm()">
+                        Clear Form
+                    </button>
+                </div>
+            </form>
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Generating your content...</p>
+                <small>This may take a few moments while our AI creates optimized content</small>
+            </div>
+        </main>
+
+        <aside class="sidebar">
+            <div class="info-card">
+                <h3>Quick Tips</h3>
+                <ul>
+                    <li>Be specific about your workshop topic</li>
+                    <li>Choose the platform that matches your audience</li>
+                    <li>Keep your key message clear and engaging</li>
+                    <li>Consider Dutch cultural context</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <h3>Content Pillars Guide</h3>
+                <dl>
+                    <dt>Cultural Education</dt>
+                    <dd>Dutch traditions, history, and heritage</dd>
+
+                    <dt>Hands-on Learning</dt>
+                    <dd>Interactive workshops and skill-building</dd>
+
+                    <dt>Community Building</dt>
+                    <dd>Bringing people together through food</dd>
+
+                    <dt>Culinary Excellence</dt>
+                    <dd>High-quality cooking and techniques</dd>
+                </dl>
+            </div>
+        </aside>
+    </div>
+
+    <script>
+        // Simple form validation and loading state
+        document.getElementById('content-form').addEventListener('submit', function(e) {
+            const form = e.target;
+            const loading = document.getElementById('loading');
+            const generateBtn = document.getElementById('generate-btn');
+
+            // Show loading state
+            loading.classList.remove('hidden');
+            generateBtn.disabled = true;
+            generateBtn.textContent = 'Generating...';
+
+            // Scroll to loading indicator
+            loading.scrollIntoView({ behavior: 'smooth' });
+        });
+
+        function resetForm() {
+            document.getElementById('content-form').reset();
+            document.getElementById('loading').classList.add('hidden');
+            const generateBtn = document.getElementById('generate-btn');
+            generateBtn.disabled = false;
+            generateBtn.textContent = 'Generate Content';
+        }
+
+        // Character count for textarea
+        const keyMessageTextarea = document.getElementById('key_message');
+        const topicInput = document.getElementById('topic');
+
+        function addCharacterCount(input, maxLength) {
+            const counter = document.createElement('div');
+            counter.className = 'char-counter';
+            input.parentNode.appendChild(counter);
+
+            function updateCounter() {
+                const remaining = maxLength - input.value.length;
+                counter.textContent = `${remaining} characters remaining`;
+                counter.className = remaining < 50 ? 'char-counter warning' : 'char-counter';
+            }
+
+            input.addEventListener('input', updateCounter);
+            updateCounter();
+        }
+
+        addCharacterCount(keyMessageTextarea, 500);
+        addCharacterCount(topicInput, 200);
+    </script>
+</body>
+</html>

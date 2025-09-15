@@ -1,0 +1,41 @@
+[
+  {
+    "pattern_type": "community_engagement",
+    "engagement_correlation": 0.78,
+    "content_elements": [
+      "community",
+      "together",
+      "sharing",
+      "learning"
+    ],
+    "platform_specific": false,
+    "cultural_context": "GoedUitje emphasizes community building and inclusive learning",
+    "confidence_score": 0.8
+  },
+  {
+    "pattern_type": "cultural_authenticity",
+    "engagement_correlation": 0.82,
+    "content_elements": [
+      "authentic",
+      "traditional",
+      "cultural",
+      "heritage"
+    ],
+    "platform_specific": false,
+    "cultural_context": "Dutch workshop community values authenticity and cultural learning",
+    "confidence_score": 0.75
+  },
+  {
+    "pattern_type": "educational_content",
+    "engagement_correlation": 0.75,
+    "content_elements": [
+      "learn",
+      "technique",
+      "recipe",
+      "workshop"
+    ],
+    "platform_specific": true,
+    "cultural_context": "Educational content performs well across all platforms",
+    "confidence_score": 0.72
+  }
+]

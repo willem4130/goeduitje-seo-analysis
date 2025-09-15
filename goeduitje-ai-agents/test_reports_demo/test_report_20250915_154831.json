@@ -1,0 +1,86 @@
+{
+  "test_session": {
+    "start_time": "2025-09-15T15:48:30.834393",
+    "end_time": "2025-09-15T15:48:31.640715",
+    "duration": 0.806322,
+    "timestamp": "2025-09-15T15:48:30.834348"
+  },
+  "environment": {
+    "python_version": "3.13.7 (main, Aug 14 2025, 11:12:11) [Clang 17.0.0 (clang-1700.0.13.3)]",
+    "platform": "darwin",
+    "cpu_count": 10,
+    "memory_total": 64
+  },
+  "test_suites": {
+    "end_to_end_integration": {
+      "total": 0,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "duration": 0.16013407707214355,
+      "return_code": 4,
+      "stdout": "",
+      "stderr": "ERROR: usage: __main__.py [options] [file_or_dir] [file_or_dir] [...]\n__main__.py: error: unrecognized arguments: --json-report --json-report-file=/var/folders/11/5qqvmy6n49b6xr9kwyrc1cc40000gn/T/tmp2kybskxe.json\n  inifile: None\n  rootdir: /Users/willemvandenberg/Development/GoedUitje/Social_Analyses/goeduitje-ai-agents\n\n"
+    },
+    "performance_benchmarks": {
+      "total": 0,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "duration": 0.15945696830749512,
+      "return_code": 4,
+      "stdout": "",
+      "stderr": "ERROR: usage: __main__.py [options] [file_or_dir] [file_or_dir] [...]\n__main__.py: error: unrecognized arguments: --json-report --json-report-file=/var/folders/11/5qqvmy6n49b6xr9kwyrc1cc40000gn/T/tmp76l3vxk7.json\n  inifile: None\n  rootdir: /Users/willemvandenberg/Development/GoedUitje/Social_Analyses/goeduitje-ai-agents\n\n"
+    },
+    "pipeline_unit_tests": {
+      "total": 0,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "duration": 0.1622171401977539,
+      "return_code": 4,
+      "stdout": "",
+      "stderr": "ERROR: usage: __main__.py [options] [file_or_dir] [file_or_dir] [...]\n__main__.py: error: unrecognized arguments: --json-report --json-report-file=/var/folders/11/5qqvmy6n49b6xr9kwyrc1cc40000gn/T/tmpnh_fj_b7.json\n  inifile: None\n  rootdir: /Users/willemvandenberg/Development/GoedUitje/Social_Analyses/goeduitje-ai-agents\n\n"
+    },
+    "analysis_agent_tests": {
+      "total": 0,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "duration": 0.15960288047790527,
+      "return_code": 4,
+      "stdout": "",
+      "stderr": "ERROR: usage: __main__.py [options] [file_or_dir] [file_or_dir] [...]\n__main__.py: error: unrecognized arguments: --json-report --json-report-file=/var/folders/11/5qqvmy6n49b6xr9kwyrc1cc40000gn/T/tmpn1b5z7v5.json\n  inifile: None\n  rootdir: /Users/willemvandenberg/Development/GoedUitje/Social_Analyses/goeduitje-ai-agents\n\n"
+    },
+    "content_generation_tests": {
+      "total": 0,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "duration": 0.1600360870361328,
+      "return_code": 4,
+      "stdout": "",
+      "stderr": "ERROR: usage: __main__.py [options] [file_or_dir] [file_or_dir] [...]\n__main__.py: error: unrecognized arguments: --json-report --json-report-file=/var/folders/11/5qqvmy6n49b6xr9kwyrc1cc40000gn/T/tmppomn23bh.json\n  inifile: None\n  rootdir: /Users/willemvandenberg/Development/GoedUitje/Social_Analyses/goeduitje-ai-agents\n\n"
+    }
+  },
+  "performance_benchmarks": {
+    "analysis_performance": 0.95,
+    "generation_performance": 0.88,
+    "validation_performance": 0.92,
+    "pipeline_performance": 0.9
+  },
+  "quality_metrics": {
+    "brand_voice_consistency": 0.87,
+    "dutch_language_quality": 0.91,
+    "cultural_authenticity": 0.94,
+    "platform_optimization_accuracy": 0.83,
+    "engagement_prediction_accuracy": 0.79
+  },
+  "summary": {
+    "total_tests": 0,
+    "passed": 0,
+    "failed": 5,
+    "skipped": 0,
+    "success_rate": 0.0
+  }
+}

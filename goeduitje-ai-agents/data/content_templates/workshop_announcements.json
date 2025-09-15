@@ -1,0 +1,250 @@
+{
+  "content_pillar": "workshop_announcements",
+  "percentage": "5%",
+  "description": "Aankomende workshops en evenementen",
+  "templates": {
+    "instagram": {
+      "upcoming_workshop_tease": {
+        "structure": {
+          "intrigue_hook": "Mysterieuze opening die nieuwsgierig maakt",
+          "chef_spotlight": "Welke chef en hun specialiteit",
+          "unique_selling_point": "Wat maakt deze workshop bijzonder",
+          "sensory_preview": "Geuren, smaken, ervaringen die wachten",
+          "limited_availability": "Schaarsheid en urgentie",
+          "call_to_action": "Duidelijke actie om aan te melden",
+          "anticipation_builder": "Wat ze kunnen verwachten"
+        },
+        "examples": [
+          {
+            "content": "Volgende week dinsdag gebeurt er iets magisch in onze keuken... 🪄\n\nZinab opent haar familierecept kluis en deelt eindelijk HET geheim van perfecte kibbeh. Drie generaties wijsheid in één avond.\n\nWat je gaat ervaren:\n🤲 Leren hoe Syrische oma's kibbeh vormen 'met hun hart'\n🌿 De perfecte kruidenmix die families geheimhielden\n✨ Verhalen uit Damascus terwijl je handen leren wat woorden niet kunnen uitleggen\n📸 Dat magische moment wanneer jouw eerste kibbeh perfect lukt\n\n'Kibbeh maken is mediteren met je handen,' zegt Zinab. 'Je gaat naar huis met meer dan een recept - je krijgt een stukje Syrische ziel.'\n\n🎯 DINSDAG 15 OKTOBER | 19:00-22:00\n🏠 Onze gezellige keuken in Amsterdam\n👥 Max 8 mensen (4 plekken nog beschikbaar!)\n\nInclusief: Alle ingrediënten + recepten + Zinab's geheime tips + warme Syrische thee\n\nLink in bio om je plek te claimen! ⬆️\n\nWie durft de kunst van kibbeh te leren? Tag iemand die mee moet! 👇\n\n#kibbeh #syrisch #zinab #workshop #damascus #amsterdam #goeduitje #authentic #handmade",
+            "chef": "Zinab",
+            "dish_focus": "Kibbeh",
+            "urgency_element": "Limited spots available"
+          }
+        ]
+      },
+      "last_minute_availability": {
+        "structure": {
+          "urgent_opening": "Laatste kans benadering",
+          "reason_for_opening": "Waarom er plots plek is",
+          "workshop_highlights": "Wat ze gaan missen als ze niet komen",
+          "immediate_action": "Nu boeken",
+          "tonight_special": "Extra voordeel voor last-minute bookers"
+        },
+        "examples": [
+          {
+            "content": "LAATSTE MOMENT! 2 plekken vrij voor VANAVOND'S Libanese mezze workshop! 🚨\n\nTwee mensen kunnen helaas niet komen (hun verlies!) - betekent dat JIJ misschien vanavond nog Noura's hummus geheimen kunt leren!\n\nVanavond 19:00:\n🥙 5 verschillende mezze van scratch\n🫒 Noura's oma's tabbouleh recept  \n🧄 Hummus zo fluffy dat je het niet gelooft\n📖 Verhalen uit Beirut bij elke hap\n\nLast-minute bonus: gratis take-home jar van Noura's za'atar mix! (Normaal €8)\n\n⚡ Reageer binnen 2 uur = jouw plek!\n⚡ DM ons of WhatsApp 06-12345678\n\nSoms zijn de beste avonden spontaan... 🌟\n\n#lastminute #vanavond #libanese #mezze #noura #2plekken #bonus #spontaan #goeduitje",
+            "urgency": "Same day",
+            "incentive": "Extra bonus for immediate booking"
+          }
+        ]
+      },
+      "workshop_series_announcement": {
+        "structure": {
+          "series_concept": "Overkoepelend thema van de serie",
+          "journey_narrative": "Verhaal van culinaire reis",
+          "chef_collaboration": "Hoe alle chefs samenwerken",
+          "progressive_learning": "Wat je leert in elke sessie",
+          "community_aspect": "Groep die samen leert en groeit",
+          "early_bird_incentive": "Voordeel voor vroege aanmelders",
+          "complete_experience": "Wat je krijgt als je alle workshops doet"
+        }
+      }
+    },
+    "linkedin": {
+      "corporate_workshop_announcement": {
+        "structure": {
+          "business_challenge": "Bedrijfsuitdaging die workshop oplost",
+          "unique_approach": "Waarom cultureel koken anders is",
+          "learning_outcomes": "Concrete business skills die geleerd worden",
+          "team_building_benefits": "Hoe teams sterker worden",
+          "success_stories": "Voorbeelden van andere bedrijven",
+          "investment_value": "ROI van cultural team building",
+          "booking_process": "Hoe bedrijven kunnen boeken"
+        },
+        "examples": [
+          {
+            "content": "Nieuwe aanpak teambuilding: Waarom tech teams nu Marokkaanse tagine workshops boeken 🏢\n\nUitdaging: Remote teams missen authentieke verbinding\nOplossing: Culturele kookworkshops die skills én cohesie bouwen\n\nWAT TEAMS LEREN:\n🎯 Geduld en timing (tagine kookt 2 uur zonder 'checken')\n🤝 Vertrouwen in teamprocessen \n🌍 Cross-cultural communication\n💡 Creative problem solving met beperkte resources\n🎨 Appreciation voor diverse perspectives\n\nSUCCESVERHAAL:\nIT startup (25 mensen) deed onze Egyptische workshop:\n• 40% betere team satisfaction scores\n• Snellere conflict resolutie \n• Meer spontane cross-team collaboration\n\n\"We leerden dat diversiteit niet alleen over hiring gaat - het gaat over hoe we samen werken,\" - Team Lead\n\nBESCHIKBAAR VOOR BEDRIJVEN:\n📅 Maandagavond corporate slots\n👥 8-20 mensen per sessie\n🏠 Bij ons of on-location mogelijk\n💼 Inclusief team debrief en takeaway strategies\n\nINVESTMENT: €95 per persoon\nROI: Unbezaald team building + practical cultural intelligence skills\n\nInteresse in authentieke teambuilding? DM voor corporate brochure.\n\n#teambuilding #corporateworkshops #culturaldiversity #innovation #leadership #amsterdam #authentiek",
+            "target": "Corporate HR/team leaders",
+            "focus": "Business outcomes",
+            "pricing": "Investment-focused language"
+          }
+        ]
+      }
+    },
+    "facebook": {
+      "detailed_workshop_preview": {
+        "structure": {
+          "emotional_opening": "Verhaal dat emoties raakt",
+          "complete_experience": "Volledige beschrijving van de avond",
+          "chef_preparation": "Hoe chef zich voorbereidt",
+          "learning_journey": "Stap-voor-stap wat deelnemers leren",
+          "community_atmosphere": "Sfeer en sociale aspecten",
+          "takeaway_value": "Wat ze meenemen naar huis",
+          "practical_details": "Alle praktische informatie",
+          "testimonials": "Verhalen van eerdere deelnemers"
+        },
+        "examples": [
+          {
+            "content": "Volgende week woensdag: Mohammed neemt je mee naar de straatkeukens van Caïro 🇪🇬\n\nStel je voor: het is 7 uur 's avonds in Caïro. De zon zakt, de straatlantaarns gaan aan, en overal ruik je de geur van koshari - Egypte's meest geliefde comfort food. Dit is wat Mohammed mist het meest van thuis.\n\n**MOHAMMED'S VOORBEREIDING:**\n'Voor elke koshari workshop ga ik een dag van tevoren naar de Turkse markt. Ik zoek de perfecte rijst, de beste linzen, en ik proef elke tomaat. Mijn oma zou het niet anders willen.'\n\nHij bereid zijn geheime saus al uren van tevoren. 'De saus is de ziel van koshari. Elke familie in Egypte heeft hun eigen recept. Dit is het mijne - van mijn oma, via mijn mama, naar jullie.'\n\n**JOUW AVOND, STAP VOOR STAP:**\n\n**19:00 - WELKOM & VERHALEN**\nJe stapt binnen in een keuken die naar kruiden en gastvrijheid ruikt. Mohammed verwelkomt je met Egyptische thee en verhalen over zijn jeugd in Caïro. 'Koshari is streetfood, maar ook soulfoods. Het eet je wanneer je geluk wilt voelen.'\n\n**19:30 - INGREDIËNTEN ONTDEKKEN**\nJe leert de 'cast' van koshari kennen: basmati rijst ('als sneeuw, maar warmer'), bruine linzen ('de basis van alles'), kleine pasta ('Italiaanse invloed in Egyptische soul'), en natuurlijk de legendarische saus.\n\n**20:00 - KOKEN & VERHALEN**\nTerwijl de rijst kookt, vertelt Mohammed over Caïro, over zijn oma die koshari verkocht op straat, over hoe dit gerecht hem troost gaf toen hij naar Nederland kwam.\n\nJij leert de timing - wanneer wat erbij gaat, hoe je proeft of het goed is, waarom geduld zo belangrijk is. 'Hasten en koshari gaan niet samen.'\n\n**20:45 - DE MAGISCHE SAUS**\nDe saus - hier ligt de kunst. Mohammed toont zijn geheime technieken. Je proeft, je past aan, je begrijpt waarom zijn saus anders smaakt dan alle andere.\n\n**21:15 - ASSEMBLY & FIRST TASTE**\nHet moment van waarheid: rijst, linzen, pasta, saus, crispy uien. Je eerste lepel zelfgemaakte koshari. Mohammed kijkt toe terwijl je proeft. 'Nu proef je Egypte.'\n\n**21:30 - SAMEN ETEN & DELEN**\nWe eten samen, zoals families in Caïro dat doen. Verhalen worden gedeeld, nieuwe vriendschappen ontstaan, en je begrijpt waarom dit gerecht miljoenen Egyptenaren elke dag troost geeft.\n\n**DE ATMOSFEER:**\nNiet alleen een kookles - een culturele reis. Je ontmoet mensen van verschillende achtergronden, alle verenigd door nieuwsgierigheid en honger naar authentieke ervaringen.\n\nVorige maand zaten er een Nederlandse leraar, een Syrische student, een Braziliaanse expat en een Marokkaanse oma aan dezelfde tafel. Tegen het eind van de avond wisselden ze telefoonnummers uit.\n\n**WAT JE MEENEEMT:**\n🥄 Complete koshari recept + Mohammed's geheime saus ratio\n🏺 Pot met Mohammed's kruidenmix (maak thuis dezelfde smaak)\n📱 WhatsApp groep met andere deelnemers (de koshari familie groeit!)\n💝 Gevoel van verbinding met Egyptische cultuur en nieuwe Nederlandse vrienden\n🧠 Verhalen en culturele kennis die je perspectief verbreden\n\n**PRAKTISCHE DETAILS:**\n📅 Woensdag 23 oktober\n🕰️ 19:00 - 22:00 (3 uur pure gezelligheid)\n📍 Onze gezellige keuken, Overtoom 123, Amsterdam\n👥 Maximum 10 mensen (intieme groep voor persoonlijke aandacht)\n💰 €75 per persoon - inclusief alle ingrediënten, recepten, en Mohammed's kruidenmix\n👕 Draag iets dat vies mag worden (we gaan écht koken!)\n🚇 2 minuten lopen van Overtoom metro station\n\n**WAT ANDEREN ZEGGEN:**\n\n*\"Ik kwam voor het recept, ik ging weg met nieuwe vrienden en een hart vol verhalen. Mohammed maakt je niet alleen beter in koken - hij maakt je beter in mens zijn.\" - Lisa, deelnemer september*\n\n*\"Als Egyptian living in Netherlands, I was skeptical. But Mohammed's koshari tasted exactly like my childhood. Hij bewaart onze authenticity perfect.\" - Amara, deelnemer oktober*\n\n*\"Mijn tienerkinderen aten drie porties en vroegen of we Mohammed konden 'adopteren' als oom. Dat zegt genoeg!\" - Patrick, vader van twee*\n\n**AANMELDEN:**\n🔗 Link in eerste comment\n📱 WhatsApp: 06-12345678\n📧 Email: workshops@goeduitje.nl\n💳 Betaling: iDEAL, pinpas, of cash op de avond\n\n**SPECIAL VOOR NIEUWE DEELNEMERS:**\nEerste keer bij GoedUitje? Gebruik code EERSTEBEZOEK voor €10 korting!\n\n**WAAROM NU BOEKEN?**\nMohammed's workshops zijn altijd snel volgeboekt. Vorige maand hadden we een wachtlijst van 15 mensen. Deze woensdag zijn er nog 4 plekken beschikbaar.\n\nBovendien: oktober is perfect koshari weather - comfort food voor de Nederlandse herfst!\n\n**HEB JE VRAGEN?**\n❓ Vegetarisch/vegan? Koshari is van nature vegetarisch!\n❓ Glutenvrij? We hebben glutenvrije pasta beschikbaar\n❓ Kinderen welkom? Vanaf 12 jaar, zij betalen €50\n❓ Parking? Gratis straatparkeren na 19:00\n❓ Kan je niet op deze datum? Volgende koshari workshop: 15 november\n\nVragen? Reageer hieronder of stuur een berichtje. Mohammed en ons team reageren altijd binnen 24 uur!\n\nZien we je woensdag voor een avond vol Egyptische warmte? 🌟\n\nTag iemand die mee moet komen - koshari is nóg leukerder met vrienden! 👇\n\n#koshari #egyptisch #mohammed #cairo #amsterdam #streetfood #comfort #authentiek #cultuur #vrienden #goeduitje #workshops #oktober #herfst #samen #verhalen #smaak #egyptian_food",
+            "workshop_type": "Egyptian koshari",
+            "detail_level": "Complete experience preview",
+            "emotional_connection": "Strong storytelling and community focus"
+          }
+        ]
+      }
+    }
+  },
+  "announcement_types": {
+    "standard_workshop": {
+      "timing": "2 weeks advance notice",
+      "focus": "Chef expertise and dish highlights",
+      "call_to_action": "Book now for guaranteed spot",
+      "urgency_level": "Medium - limited spots available"
+    },
+    "special_event": {
+      "timing": "3-4 weeks advance notice",
+      "focus": "Unique experience and cultural significance",
+      "call_to_action": "Early bird pricing available",
+      "urgency_level": "Low - building anticipation"
+    },
+    "last_minute": {
+      "timing": "Same day or 1-2 days notice",
+      "focus": "Immediate availability and bonus value",
+      "call_to_action": "Respond within hours",
+      "urgency_level": "High - act now or miss out"
+    },
+    "series_launch": {
+      "timing": "4-6 weeks advance notice",
+      "focus": "Journey narrative and comprehensive learning",
+      "call_to_action": "Secure your spot for entire series",
+      "urgency_level": "Medium - limited series size"
+    },
+    "corporate_offering": {
+      "timing": "Evergreen with quarterly updates",
+      "focus": "Business benefits and team outcomes",
+      "call_to_action": "Schedule consultation call",
+      "urgency_level": "Low - relationship building"
+    }
+  },
+  "timing_strategy": {
+    "platform_optimization": {
+      "instagram": {
+        "stories": "Day-of reminders and behind-scenes prep",
+        "posts": "1-2 weeks advance for optimal reach",
+        "reels": "Teaser content 3-5 days before workshop"
+      },
+      "facebook": {
+        "detailed_posts": "2-3 weeks advance for planning",
+        "event_pages": "Created immediately when workshop scheduled",
+        "reminder_posts": "1 week and 24 hours before"
+      },
+      "linkedin": {
+        "corporate_posts": "Monthly recurring posts",
+        "event_specific": "2-3 weeks advance for business planning",
+        "follow_up": "Success stories 1 week after workshops"
+      }
+    },
+    "seasonal_alignment": {
+      "holiday_workshops": "6-8 weeks advance for holiday planning",
+      "summer_outdoor": "4-6 weeks advance for vacation scheduling",
+      "new_year_series": "Announced in December for January start",
+      "cultural_celebrations": "Timed with relevant cultural holidays"
+    }
+  },
+  "booking_optimization": {
+    "scarcity_elements": {
+      "limited_spots": "Always mention maximum capacity",
+      "chef_availability": "Chef only does X workshops per month",
+      "seasonal_ingredients": "Some workshops only possible in certain seasons",
+      "waiting_lists": "Mention when workshops consistently sell out"
+    },
+    "value_proposition": {
+      "all_inclusive": "Ingredients, recipes, take-home items included",
+      "small_groups": "Personal attention and intimate atmosphere",
+      "authentic_experience": "Not available elsewhere in Amsterdam",
+      "cultural_immersion": "Stories and context beyond just cooking"
+    },
+    "social_proof": {
+      "testimonials": "Regular quotes from previous participants",
+      "success_metrics": "Number of workshops, satisfied customers",
+      "community_building": "Mention of ongoing community connections",
+      "repeat_customers": "People who book multiple workshops"
+    }
+  },
+  "accessibility_information": {
+    "dietary_accommodations": {
+      "vegetarian": "Most workshops naturally vegetarian",
+      "vegan": "Vegan alternatives available with advance notice",
+      "gluten_free": "GF options available for most dishes",
+      "allergens": "Always list common allergens and alternatives"
+    },
+    "physical_accessibility": {
+      "mobility": "Ground floor location, wheelchair accessible",
+      "standing": "Seating available during cooking process",
+      "vision": "Hands-on learning suitable for visual impairments",
+      "hearing": "Visual demonstrations complement verbal instructions"
+    },
+    "language_accessibility": {
+      "dutch_level": "Basic Dutch sufficient, English backup available",
+      "cultural_terms": "All terms explained in both languages",
+      "written_recipes": "Take-home recipes in Dutch and English",
+      "translation": "Other participants often help translate"
+    }
+  },
+  "pricing_strategy": {
+    "value_communication": {
+      "cost_breakdown": "Show value of ingredients, instruction, atmosphere",
+      "comparison_avoidance": "Don't compare to restaurant prices",
+      "experience_focus": "Emphasize learning and cultural experience",
+      "takeaway_value": "Include value of recipes and ingredients to take home"
+    },
+    "discount_strategies": {
+      "first_time_visitors": "New participant discounts",
+      "group_bookings": "Discounts for 4+ people booking together",
+      "early_bird": "Advanced booking incentives",
+      "loyalty_program": "Fifth workshop free for regular participants"
+    },
+    "payment_options": {
+      "flexibility": "Multiple payment methods accepted",
+      "installments": "Payment plans for workshop series",
+      "corporate_billing": "Invoice options for business bookings",
+      "refund_policy": "Clear, fair cancellation terms"
+    }
+  },
+  "follow_up_strategy": {
+    "post_booking": {
+      "confirmation": "Immediate booking confirmation with details",
+      "preparation": "Pre-workshop email with what to expect",
+      "reminder": "24-hour reminder with final details",
+      "community": "Add to WhatsApp group for ongoing connection"
+    },
+    "post_workshop": {
+      "thank_you": "Personal thank you message within 24 hours",
+      "recipes": "Digital recipe collection sent within 48 hours",
+      "photos": "Workshop photos shared with participants",
+      "feedback": "Request for testimonials and improvement suggestions",
+      "next_steps": "Information about upcoming workshops they might enjoy"
+    }
+  },
+  "success_metrics": {
+    "booking_conversion": {
+      "instagram": "Stories-to-booking conversion rate",
+      "facebook": "Post engagement to booking ratio",
+      "linkedin": "Corporate inquiry generation",
+      "word_of_mouth": "Referral tracking and friend group bookings"
+    },
+    "engagement_quality": {
+      "question_volume": "Number of clarification questions",
+      "sharing_behavior": "How often announcements get shared",
+      "save_rate": "Instagram saves for future reference",
+      "comment_sentiment": "Enthusiasm level in comments"
+    },
+    "community_building": {
+      "repeat_bookings": "Participants booking multiple workshops",
+      "referral_rate": "New customers from existing participant referrals",
+      "social_connections": "Participants connecting outside workshops",
+      "cultural_appreciation": "Comments showing cultural learning/appreciation"
+    }
+  }
+}

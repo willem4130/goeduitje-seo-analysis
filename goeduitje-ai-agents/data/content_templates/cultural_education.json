@@ -1,0 +1,125 @@
+{
+  "content_pillar": "cultural_education",
+  "percentage": "25%",
+  "description": "Uitleg over tradities, ingrediënten, en culturele achtergronden van gerechten",
+  "templates": {
+    "instagram": {
+      "ingredient_spotlight": {
+        "structure": {
+          "hook": "Wist je dat [ingrediënt] eigenlijk [verrassend feit]?",
+          "education": "In [cultuur] wordt [ingrediënt] gebruikt voor [traditionele toepassing] omdat [culturele reden].",
+          "dutch_connection": "Hier in Nederland vinden we het in [Nederlandse context/vergelijking].",
+          "cta": "Welk ingrediënt uit jouw cultuur zou je willen uitleggen aan anderen?"
+        },
+        "examples": [
+          {
+            "content": "Wist je dat sumak eigenlijk geen specerij is, maar gedroogde bessen? 🍇\n\nIn de Libanese keuken wordt sumak gebruikt om een frisse, zure smaak toe te voegen zonder azijn. Het geeft die prachtige rode kleur aan fattoush salade en is essentieel voor de authentieke smaak.\n\nHier in Nederland vergelijken we het vaak met de frisheid van citroensap, maar dan met een heel eigen karakter. Noura legt altijd uit: 'Het is alsof je de zon van de Middellandse Zee proeft.'\n\n📸 Zie je hoe prachtig rood sumak is? Volgende week leren we ermee koken!\n\nWelk ingrediënt uit jouw cultuur zou je willen uitleggen aan anderen?\n\n#sumak #libaneeskoken #cultureleworkshops #goeduitje #authentiekesmaken",
+            "chef": "Noura",
+            "cultural_focus": "Libanees"
+          }
+        ],
+        "variations": {
+          "technique_focus": "Focus op kooktechniek in plaats van ingrediënt",
+          "historical_context": "Historische achtergrond van het gerecht",
+          "regional_differences": "Verschillen binnen dezelfde cultuur"
+        }
+      },
+      "tradition_explanation": {
+        "structure": {
+          "hook": "Waarom [traditie/gewoonte] zo belangrijk is in [cultuur]",
+          "story": "Persoonlijk verhaal van chef over deze traditie",
+          "cultural_context": "Bredere betekenis binnen de cultuur",
+          "universal_connection": "Hoe dit ook in Nederland herkenbaar is",
+          "cta": "Welke traditie uit jouw cultuur wil je delen?"
+        },
+        "examples": [
+          {
+            "content": "Waarom we in de Marokkaanse cultuur altijd met de rechterhand eten 🤚\n\nAmira vertelt: 'Mijn oma leerde me dat eten een daad van dankbaarheid is. De rechterhand is de 'schone' hand - het toont respect voor het eten en voor degenen aan tafel.'\n\nBij onze workshops zien we hoe dit respectvol omgaan met eten universeel is. Ook in Nederland hebben we tafelmanieren die respect tonen - gewoon andere!\n\nHet mooie? Wanneer Nederlandse deelnemers dit proberen, ontstaan er prachtige gesprekken over hoe verschillende culturen respect uitdrukken.\n\nWelke traditie uit jouw cultuur wil je delen?\n\n#marokkaanskeuken #cultuuruitwisseling #respect #tradities #goeduitje",
+            "chef": "Amira",
+            "cultural_focus": "Marokkaans"
+          }
+        ]
+      },
+      "language_lesson": {
+        "structure": {
+          "hook": "Het verhaal achter het woord '[culinaire term]'",
+          "etymology": "Waar het woord vandaan komt",
+          "cultural_significance": "Wat het betekent binnen de cultuur",
+          "pronunciation": "Hoe je het uitspreekt",
+          "cta": "Probeer het uit te spreken!"
+        },
+        "examples": [
+          {
+            "content": "Het verhaal achter het woord 'Kibbeh' 🥟\n\nZinab legt uit: 'Kibbeh komt van het Arabische woord voor 'bal' - maar het is zoveel meer dan dat. Het is ons comfort food, ons thuisgevoel.'\n\nKIB-beh (met nadruk op de eerste lettergreep) betekent letterlijk 'gevormd tot een bal', maar in Syrische families betekent het 'mama's liefde in de vorm van eten.'\n\nElke familie heeft hun eigen kibbeh-vorm. Zinab's oma maakte ze altijd lang en puntig, 'zoals kleine bootjes naar het thuisland.'\n\nProbeer het uit te spreken: KIB-beh! 🗣️\n\nWelk woord uit jouw keuken heeft een mooi verhaal?\n\n#kibbeh #syrischkoken #woordverhalen #goeduitje #cultureleworkshops",
+            "chef": "Zinab",
+            "cultural_focus": "Syrisch"
+          }
+        ]
+      }
+    },
+    "linkedin": {
+      "cultural_competence": {
+        "structure": {
+          "hook": "Waarom culturele kookworkshops de beste teambuilding zijn",
+          "business_case": "Concrete voordelen voor bedrijven",
+          "example": "Voorbeeld van een bedrijfsteam",
+          "learning_outcome": "Wat teams leren over samenwerking",
+          "cta": "Hoe implementeer jij culturele diversiteit in je team?"
+        },
+        "examples": [
+          {
+            "content": "Waarom culturele kookworkshops de beste teambuilding zijn voor moderne bedrijven\n\nVorige week hadden we een IT-team bij onze Libanese workshop met Noura. Het fascinerende? Hoe ze ontdekten dat precisiekeukentechnieken parallellen hebben met code review processen.\n\n'In beide gevallen gaat het om stap-voor-stap werken, elkaar feedback geven, en samen naar perfectie streven,' vertelde hun team lead.\n\nCulturele kookworkshops leren teams:\n• Geduld met verschillende werkstijlen\n• Respectvolle feedback geven\n• Leren van elkaars expertise\n• Samenwerken ondanks verschillen\n\nHet resultaat? Een team dat niet alleen samen kan koken, maar ook beter kan communiceren over complexe projecten.\n\nHoe implementeer jij culturele diversiteit in je teamontwikkeling?\n\n#teambuilding #culturaldiversity #leiderschap #inclusiviteit #nederland",
+            "chef": "Noura",
+            "business_angle": "Team development"
+          }
+        ]
+      }
+    },
+    "facebook": {
+      "deep_cultural_dive": {
+        "structure": {
+          "introduction": "Uitgebreide introductie tot een cultureel concept",
+          "personal_story": "Persoonlijk verhaal van chef",
+          "historical_context": "Historische achtergrond",
+          "modern_relevance": "Hoe het vandaag nog relevant is",
+          "community_connection": "Hoe onze community dit ervaart",
+          "discussion_starter": "Vraag aan community"
+        },
+        "examples": [
+          {
+            "content": "De kunst van de Egyptische 'Sufra' - meer dan een maaltijd 🍽️\n\nMohammed vertelt ons over een prachtig concept uit zijn jeugd in Caïro: de Sufra. Dit is niet gewoon een tafel met eten - het is een complete filosofie over samen zijn.\n\nHISTORISCHE CONTEXT:\nDe Sufra traditie gaat eeuwen terug. In het oude Egypte geloofde men dat delen van eten de zielen met elkaar verbond. Families legden grote kleedjes op de grond en plaatsten alle gerechten eromheen. Iedereen at van hetzelfde bord - een teken van gelijkwaardigheid en vertrouwen.\n\nMOHAMMED'S VERHAAL:\n'Ik herinner me de vrijdagavonden bij mijn oma. Ze spreidde haar mooiste kleed uit en plaatste wel 15 verschillende schaaltjes eromheen. Koshari in het midden natuurlijk, maar ook ful medames, tahini, verse komkommers, radijsjes... Niemand begon te eten voordat iedereen er was. Ook de buren waren welkom.'\n\nMODERNE RELEVANTIE:\nIn onze snelle wereld heeft deze traditie nog steeds waarde. Bij onze workshops creëren we onze eigen moderne Sufra. Nederlandse, Marokkaanse, Libanese en Syrische gerechten samen op één tafel. Verschillende culturen, maar dezelfde warmte van samen delen.\n\nONZE COMMUNITY ERVAART:\nVolgende week hebben we deelnemers die vertellen dat ze thuis ook 'Sufra-avonden' zijn begonnen te organiseren. Vrienden van verschillende achtergronden die hun gerechten meebrengen en samen op de grond eten. Pure magie!\n\nWelke traditie uit jouw cultuur gaat over samen eten? Deel je verhaal hieronder! 👇\n\n#sufra #egyptischkeuken #sameneten #tradities #goeduitje #cultureleworkshops #amsterdam",
+            "chef": "Mohammed",
+            "cultural_focus": "Egyptisch",
+            "engagement_type": "Discussion starter"
+          }
+        ]
+      }
+    }
+  },
+  "seasonal_adaptations": {
+    "ramadan": {
+      "focus": "Iftar tradities en respectvolle educatie",
+      "approach": "Inclusieve uitleg voor niet-muslims",
+      "examples": [
+        "De betekenis van dadels bij het verbreken van de vasten",
+        "Waarom water het eerste is wat je drinkt na zonsondergang",
+        "Hoe verschillende culturen iftar vieren"
+      ]
+    },
+    "christmas": {
+      "focus": "Diverse feesttraditie\u00ebn",
+      "approach": "Inclusiviteit van verschillende vieringen",
+      "examples": [
+        "Kersttraditie\u00ebn uit het Midden-Oosten",
+        "Hoe Coptic Christians kerst vieren in Egypte",
+        "Winterse gerechten uit warme landen"
+      ]
+    }
+  },
+  "engagement_metrics": {
+    "target_engagement_rate": "4-6% voor Instagram posts",
+    "comment_goal": "Educatieve discussies in comments",
+    "share_potential": "Hoog - mensen delen interessante cultuurfeiten",
+    "save_rate": "Hoog voor ingredient/technique posts"
+  }
+}

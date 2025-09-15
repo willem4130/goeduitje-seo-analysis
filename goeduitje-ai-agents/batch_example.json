@@ -1,0 +1,37 @@
+{
+  "description": "Example batch content generation for GoedUitje",
+  "briefs": [
+    {
+      "topic": "Libanese mezze",
+      "platform": "instagram",
+      "pillar": "Cultural Education",
+      "message": "Authentieke smaken ontdekken",
+      "chef": "Noura",
+      "cultural_focus": "Libanees"
+    },
+    {
+      "topic": "Marokkaanse tagine technieken",
+      "platform": "linkedin",
+      "pillar": "Chef Spotlights",
+      "message": "Traditionele kookmethoden in moderne bedrijfscontext",
+      "chef": "Amira",
+      "cultural_focus": "Marokkaans"
+    },
+    {
+      "topic": "Syrische comfort food",
+      "platform": "facebook",
+      "pillar": "Community Stories",
+      "message": "Verhalen van thuis en herinneringen",
+      "chef": "Zinab",
+      "cultural_focus": "Syrisch"
+    },
+    {
+      "topic": "Ramadan iftar tradities",
+      "platform": "instagram",
+      "pillar": "Seasonal Content",
+      "message": "Samen breken van de vasten",
+      "seasonal_context": "ramadan",
+      "cultural_focus": "Diverse"
+    }
+  ]
+}

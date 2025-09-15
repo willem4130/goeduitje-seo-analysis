@@ -1,0 +1,278 @@
+{
+  "PLATFORM_OPTIMIZATION_RULES": {
+    "instagram": {
+      "optimal_length": "50-80 words (based on analysis of top posts)",
+      "character_limits": {
+        "caption": 2200,
+        "recommended": "50-80 words",
+        "stories_text": 100
+      },
+      "hashtag_strategy": {
+        "optimal_count": "3-5 culturally relevant hashtags",
+        "placement": "End of caption or first comment",
+        "core_tags": ["#goeduitje", "#cultureleworkshops", "#authenticfood"],
+        "cultural_tags": ["#libaneeskoken", "#marokkaanskeuken", "#syrischevoeding", "#egyptischkeuken"],
+        "community_tags": ["#community", "#amsterdam", "#cultuuruitwisseling", "#diversiteit"],
+        "dutch_tags": ["#nederland", "#koken", "#workshops", "#eten"],
+        "seasonal_tags": {
+          "ramadan": ["#iftar", "#ramadan", "#samen"],
+          "winter": ["#winterkost", "#warm", "#gezellig"],
+          "summer": ["#zomer", "#fresh", "#buiten"],
+          "christmas": ["#kerst", "#feest", "#samen"]
+        }
+      },
+      "bilingual_approach": "Nederlands eerst, Engelse vertaling optioneel",
+      "visual_storytelling": "Content die visuele workshop momenten ondersteunt",
+      "engagement_tactics": {
+        "questions": "Vraag aan community over ervaringen",
+        "polls": "Stories polls over favoriete gerechten",
+        "stories_integration": "Behind-the-scenes workshop momenten",
+        "user_generated_content": "Repost deelnemer foto's met toestemming",
+        "calls_to_action": [
+          "Wat is jouw favoriete gerecht uit deze regio?",
+          "Tag iemand die dit moet proberen!",
+          "Welk verhaal hoort bij jouw favoriete familierecept?",
+          "Heb je vragen over dit gerecht?"
+        ]
+      },
+      "content_format": {
+        "posts": {
+          "structure": "Hook + Story + Cultural context + CTA",
+          "tone": "Warm, uitnodigend, authentiek",
+          "visual_focus": "Process shots, ingredients, final dish, people"
+        },
+        "stories": {
+          "content_types": ["Behind-the-scenes", "Real-time workshop", "Chef quotes", "Ingredient spotlights"],
+          "interactive_elements": ["Polls", "Questions", "Quiz"],
+          "duration": "24 hours - gebruik voor urgent/real-time content"
+        },
+        "reels": {
+          "length": "15-30 seconds optimal",
+          "content_focus": ["Cooking process", "Cultural highlights", "Chef techniques", "Final reveal"],
+          "music": "Culturally appropriate or trending audio",
+          "captions": "Auto-captions in Dutch for accessibility"
+        }
+      },
+      "optimal_posting_times": {
+        "weekdays": "18:00-20:00 (dinner prep time)",
+        "weekends": "12:00-14:00 (lunch/leisure time)",
+        "stories": "Throughout day for real-time content"
+      },
+      "visual_guidelines": {
+        "photography_style": "Natural light, authentic moments, community focus",
+        "color_scheme": "Warm, food-focused, culturally authentic colors",
+        "composition": "Rule of thirds, food and people prominent",
+        "filters": "Minimal, food-enhancing only"
+      }
+    },
+    "linkedin": {
+      "optimal_length": "100-150 words (professional context)",
+      "character_limits": {
+        "post": 3000,
+        "recommended": "100-150 words for optimal engagement",
+        "headline_focus": "First 140 characters critical"
+      },
+      "business_angle": "Focus op teambuilding en culturele diversiteit waarde",
+      "networking_cta": "Connectie uitnodigingen voor professionals",
+      "thought_leadership": "Culturele expertise en inclusiviteit in bedrijven",
+      "hashtag_strategy": {
+        "optimal_count": "3-5 professional hashtags",
+        "core_tags": ["#culturaldiversity", "#teambuilding", "#netherlands"],
+        "business_tags": ["#inclusiviteit", "#diversiteit", "#teamontwikkeling", "#bedrijfscultuur"],
+        "learning_tags": ["#cultureleleiderschap", "#professioneleontwikkeling", "#intercultureel"],
+        "location_tags": ["#amsterdam", "#nederland", "#dutch"]
+      },
+      "content_themes": {
+        "professional_development": {
+          "focus": "Culturele competentie in bedrijven",
+          "angle": "How cultural cooking builds professional skills",
+          "cta": "Wat heeft jouw team geleerd van culturele samenwerking?"
+        },
+        "team_building": {
+          "focus": "Workshops als team activiteit",
+          "angle": "Alternative to typical team building",
+          "cta": "Interesse in unieke teambuilding voor jouw organisatie?"
+        },
+        "diversity_inclusion": {
+          "focus": "Praktische inclusiviteit door eten",
+          "angle": "Beyond policies - real cultural exchange",
+          "cta": "Hoe implementeert jouw organisatie authentieke inclusie?"
+        },
+        "leadership": {
+          "focus": "Leren van verschillende culturele benaderingen",
+          "angle": "Leadership lessons from diverse cooking traditions",
+          "cta": "Welke leiderschapslessen heb jij geleerd van andere culturen?"
+        }
+      },
+      "cta_examples": [
+        "Interesse in culturele teambuilding workshops?",
+        "Laten we verbinden over diversiteit en inclusie",
+        "Ontdek hoe authentieke culturele uitwisseling teams versterkt",
+        "Welke rol speelt eten in jouw bedrijfscultuur?",
+        "Deel je ervaring met interculturele samenwerking"
+      ],
+      "posting_schedule": {
+        "optimal_days": "Dinsdag-Donderdag",
+        "optimal_times": "09:00-10:00, 17:00-18:00",
+        "frequency": "2-3 posts per week maximum"
+      },
+      "professional_tone": {
+        "approach": "Thought leadership met persoonlijke touch",
+        "language": "Professional Dutch, avoiding jargon",
+        "storytelling": "Business case studies met culturele component",
+        "expertise_positioning": "Cultural food education as business skill"
+      }
+    },
+    "facebook": {
+      "community_focus": "Verhalen delen, community building, event integratie",
+      "character_limits": {
+        "post": 63206,
+        "recommended": "100-200 words for engagement",
+        "optimal_length": "Under 250 characters for full visibility"
+      },
+      "longer_format": "Uitgebreidere verhalen en context mogelijk",
+      "event_integration": {
+        "workshop_announcements": "Gedetailleerde beschrijvingen met datum/tijd",
+        "event_follow_ups": "Foto albums en verhalen na workshops",
+        "recurring_events": "Maandelijkse chef spotlights en community dinners"
+      },
+      "storytelling": "Persoonlijke verhalen van deelnemers en chefs",
+      "engagement_strategy": {
+        "community_building": {
+          "approach": "Groep discussies en Q&A sessies",
+          "content": "Open vragen over culturele kookervaring",
+          "moderation": "Actieve betrokkenheid bij comments"
+        },
+        "event_promotion": {
+          "timeline": "2 weken voor event - announcement, 1 week - details, dag zelf - live updates",
+          "content_types": "Video previews, chef introductions, ingredient spotlights"
+        },
+        "user_generated_content": {
+          "encourage": "Community members hun workshop foto's delen",
+          "recognition": "Feature community stories in posts",
+          "permission": "Altijd toestemming vragen voor reposts"
+        }
+      },
+      "content_types": {
+        "events": {
+          "structure": "Compelling hook + details + chef intro + practical info",
+          "call_to_action": "Link naar booking/meer info",
+          "visual": "Chef photo + signature dish preview"
+        },
+        "albums": {
+          "themes": "Workshop journey from prep to feast",
+          "captions": "Individual photo stories within album",
+          "tagging": "Tag deelnemers (met toestemming)"
+        },
+        "discussions": {
+          "topics": "Open vragen over culturele kooktraditie",
+          "examples": [
+            "Welk gerecht verbindt jou met je roots?",
+            "Wat was de grootste kooksurprise in onze workshops?",
+            "Deel je favoriete familierecept uit je cultuur"
+          ]
+        },
+        "live_updates": {
+          "workshop_days": "Real-time updates tijdens workshops",
+          "behind_scenes": "Voorbereiding en setup proces",
+          "community_reactions": "Deelnemer quotes en reacties"
+        }
+      },
+      "posting_schedule": {
+        "optimal_days": "Woensdag-Zaterdag",
+        "optimal_times": "19:00-21:00 (evening social time)",
+        "frequency": "4-5 posts per week",
+        "event_promotion": "2 weken advance notice voor workshops"
+      },
+      "community_management": {
+        "response_time": "Binnen 4 uur tijdens werkdagen",
+        "tone": "Warm, persoonlijk, uitnodigend",
+        "conflict_resolution": "Respectful cultural discussions",
+        "member_recognition": "Highlight community contributions"
+      }
+    }
+  },
+  "CROSS_PLATFORM_STRATEGIES": {
+    "content_repurposing": {
+      "instagram_to_facebook": "Expand caption with more story detail",
+      "linkedin_to_instagram": "Extract visual elements, shorten to key message",
+      "facebook_to_linkedin": "Focus on professional angle of community story"
+    },
+    "consistent_messaging": {
+      "brand_voice": "Maintain warm, authentic tone across all platforms",
+      "visual_identity": "Consistent color scheme and photography style",
+      "cultural_respect": "Same level of cultural sensitivity on all platforms"
+    },
+    "platform_specific_timing": {
+      "instagram": "Visual-first, lifestyle content timing",
+      "linkedin": "Business hours, professional context",
+      "facebook": "Community prime time, family-focused hours"
+    },
+    "hashtag_coordination": {
+      "brand_consistency": "Always include #goeduitje and #cultureleworkshops",
+      "platform_optimization": "Adapt secondary hashtags to platform audience",
+      "trending_awareness": "Monitor platform-specific trending topics"
+    }
+  },
+  "SEASONAL_ADAPTATIONS": {
+    "ramadan": {
+      "content_focus": "Iftar traditions, community breaking fast",
+      "timing_sensitivity": "Respect fasting hours in posting schedule",
+      "language_approach": "Inclusive, educational for non-Muslim audience",
+      "hashtags": ["#iftar", "#ramadan", "#community", "#traditie"]
+    },
+    "christmas_winter": {
+      "content_focus": "Winter comfort foods from different cultures",
+      "inclusivity": "Celebrate diverse winter traditions",
+      "language_approach": "Warm, cozy, communal feelings",
+      "hashtags": ["#winterkost", "#gezelligheid", "#wereldkeuken", "#warmte"]
+    },
+    "summer": {
+      "content_focus": "Fresh, light dishes, outdoor cooking",
+      "timing": "Earlier evening posts to catch outdoor activities",
+      "language_approach": "Fresh, energetic, light",
+      "hashtags": ["#zomergerechten", "#fresh", "#outdoor", "#licht"]
+    },
+    "dutch_holidays": {
+      "kings_day": "Orange-themed dishes from different cultures",
+      "liberation_day": "Freedom and diversity themes",
+      "remembrance_day": "Respectful, unity-focused content"
+    }
+  },
+  "ACCESSIBILITY_GUIDELINES": {
+    "language_accessibility": {
+      "dutch_level": "B1-B2 niveau, vermijd complexe grammatica",
+      "cultural_terms": "Altijd uitleg bij nieuwe culinaire termen",
+      "translation_policy": "Basisinformatie ook in Engels indien relevant"
+    },
+    "visual_accessibility": {
+      "alt_text": "Beschrijvende alt text voor alle afbeeldingen",
+      "color_contrast": "Minimaal AA level contrast voor tekst",
+      "video_captions": "Nederlandse ondertiteling voor alle video content"
+    },
+    "dietary_accessibility": {
+      "allergen_information": "Standaard vermelding van allergenen",
+      "dietary_alternatives": "Vegetarische/vegan alternatieven waar mogelijk",
+      "religious_dietary_laws": "Respect voor halal/kosher requirements"
+    }
+  },
+  "ENGAGEMENT_OPTIMIZATION": {
+    "call_to_action_hierarchy": {
+      "primary": "Workshop booking/information",
+      "secondary": "Community engagement (comments, shares)",
+      "tertiary": "Educational follow-up (recipes, cultural info)"
+    },
+    "response_protocols": {
+      "questions_about_culture": "Respectful, educational responses",
+      "workshop_inquiries": "Quick response with booking information",
+      "recipe_requests": "Connect to upcoming workshops or cultural context",
+      "dietary_concerns": "Comprehensive allergen and alternative information"
+    },
+    "community_building_tactics": {
+      "member_spotlights": "Regular featuring of community stories",
+      "cultural_exchanges": "Facilitate connections between different cultural backgrounds",
+      "recipe_sharing": "Encourage community recipe exchanges",
+      "workshop_alumni": "Create ongoing connection for past participants"
+    }
+  }
+}

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generated Content - GoedUitje AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Generated Content Results</h1>
+            <nav class="breadcrumb">
+                <a href="/">← Back to Generator</a>
+            </nav>
+        </header>
+
+        <main class="results-main">
+            {% if success and result %}
+            <div class="result-success">
+                <div class="content-preview">
+                    <h2>Your Generated Content</h2>
+
+                    {% if result.content %}
+                    <div class="generated-content">
+                        <div class="content-text">
+                            <h3>Content</h3>
+                            <div class="content-body">{{ result.content.content }}</div>
+                        </div>
+
+                        {% if result.content.hashtags %}
+                        <div class="hashtags">
+                            <h4>Hashtags</h4>
+                            <div class="hashtag-list">
+                                {% for hashtag in result.content.hashtags %}
+                                <span class="hashtag">{{ hashtag }}</span>
+                                {% endfor %}
+                            </div>
+                        </div>
+                        {% endif %}
+
+                        <div class="content-meta">
+                            <div class="meta-grid">
+                                <div class="meta-item">
+                                    <span class="meta-label">Platform</span>
+                                    <span class="meta-value platform-{{ result.content.platform }}">{{ result.content.platform|title }}</span>
+                                </div>
+
+                                {% if result.content.brand_voice_score %}
+                                <div class="meta-item">
+                                    <span class="meta-label">Brand Voice Score</span>
+                                    <span class="meta-value score">{{ "%.1f"|format(result.content.brand_voice_score * 100) }}%</span>
+                                    <div class="score-bar">
+                                        <div class="score-fill" style="width: {{ result.content.brand_voice_score * 100 }}%"></div>
+                                    </div>
+                                </div>
+                                {% endif %}
+
+                                {% if result.content.engagement_prediction %}
+                                <div class="meta-item">
+                                    <span class="meta-label">Engagement Prediction</span>
+                                    <span class="meta-value score">{{ "%.1f"|format(result.content.engagement_prediction * 100) }}%</span>
+                                    <div class="score-bar">
+                                        <div class="score-fill" style="width: {{ result.content.engagement_prediction * 100 }}%"></div>
+                                    </div>
+                                </div>
+                                {% endif %}
+                            </div>
+                        </div>
+
+                        {% if result.content.cultural_context %}
+                        <div class="cultural-context">
+                            <h4>Cultural Context</h4>
+                            <p>{{ result.content.cultural_context }}</p>
+                        </div>
+                        {% endif %}
+                    </div>
+                    {% endif %}
+
+                    <!-- Copy to clipboard button -->
+                    <div class="content-actions">
+                        <button onclick="copyContent()" class="btn-secondary">
+                            📋 Copy Content
+                        </button>
+                        <button onclick="validateContent()" class="btn-secondary">
+                            ✓ Validate Content
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Validation Results (if available) -->
+                {% if result.validation %}
+                <div class="validation-results">
+                    <h3>Quality Validation</h3>
+                    <div class="validation-grid">
+                        <div class="validation-item">
+                            <span class="validation-label">Overall Score</span>
+                            <span class="validation-score">{{ "%.1f"|format(result.validation.overall_score * 100) }}%</span>
+                        </div>
+                        {% if result.validation.recommendations %}
+                        <div class="recommendations">
+                            <h4>Recommendations</h4>
+                            <ul>
+                                {% for rec in result.validation.recommendations %}
+                                <li>{{ rec }}</li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+                {% endif %}
+
+                <!-- Pipeline Information -->
+                {% if result.pipeline_id or result.insights_count %}
+                <div class="pipeline-info">
+                    <h3>Generation Details</h3>
+                    <div class="info-grid">
+                        {% if result.pipeline_id %}
+                        <div class="info-item">
+                            <span class="info-label">Pipeline ID</span>
+                            <span class="info-value">{{ result.pipeline_id }}</span>
+                        </div>
+                        {% endif %}
+
+                        {% if result.insights_count %}
+                        <div class="info-item">
+                            <span class="info-label">Insights Used</span>
+                            <span class="info-value">{{ result.insights_count }}</span>
+                        </div>
+                        {% endif %}
+
+                        {% if result.demo_mode %}
+                        <div class="info-item demo-mode">
+                            <span class="info-label">Mode</span>
+                            <span class="info-value">Demo Mode</span>
+                        </div>
+                        {% endif %}
+
+                        {% if result.mock_mode %}
+                        <div class="info-item mock-mode">
+                            <span class="info-label">Mode</span>
+                            <span class="info-value">Mock Mode</span>
+                        </div>
+                        {% endif %}
+                    </div>
+
+                    {% if result.message %}
+                    <div class="status-message">
+                        <p>{{ result.message }}</p>
+                    </div>
+                    {% endif %}
+                </div>
+                {% endif %}
+
+                <!-- Original Brief -->
+                {% if brief %}
+                <div class="original-brief">
+                    <h3>Original Brief</h3>
+                    <div class="brief-grid">
+                        <div class="brief-item">
+                            <span class="brief-label">Topic</span>
+                            <span class="brief-value">{{ brief.topic }}</span>
+                        </div>
+                        <div class="brief-item">
+                            <span class="brief-label">Platform</span>
+                            <span class="brief-value">{{ brief.platform|title }}</span>
+                        </div>
+                        <div class="brief-item">
+                            <span class="brief-label">Content Pillar</span>
+                            <span class="brief-value">{{ brief.content_pillar }}</span>
+                        </div>
+                        <div class="brief-item">
+                            <span class="brief-label">Target Audience</span>
+                            <span class="brief-value">{{ brief.target_audience|replace('_', ' ')|title }}</span>
+                        </div>
+                        <div class="brief-item full-width">
+                            <span class="brief-label">Key Message</span>
+                            <span class="brief-value">{{ brief.key_message }}</span>
+                        </div>
+                        {% if brief.chef_featured %}
+                        <div class="brief-item">
+                            <span class="brief-label">Featured Chef</span>
+                            <span class="brief-value">{{ brief.chef_featured }}</span>
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+                {% endif %}
+            </div>
+
+            {% else %}
+            <!-- Error State -->
+            <div class="result-error">
+                <h2>Generation Failed</h2>
+                {% if error %}
+                <div class="error-message">
+                    <p><strong>Error:</strong> {{ error }}</p>
+                </div>
+                {% endif %}
+                <div class="error-actions">
+                    <a href="/" class="btn-primary">Try Again</a>
+                </div>
+            </div>
+            {% endif %}
+        </main>
+
+        <aside class="results-sidebar">
+            <div class="action-card">
+                <h3>Next Steps</h3>
+                <div class="action-buttons">
+                    <a href="/" class="btn-primary">Generate New Content</a>
+                    <button onclick="shareContent()" class="btn-secondary">Share Results</button>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <h3>Content Guidelines</h3>
+                <ul>
+                    <li>Review content for accuracy</li>
+                    <li>Customize for your specific needs</li>
+                    <li>Check platform requirements</li>
+                    <li>Consider timing and audience</li>
+                </ul>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Validation Modal -->
+    <div id="validation-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Content Validation</h3>
+                <button onclick="closeModal()" class="modal-close">×</button>
+            </div>
+            <div class="modal-body">
+                <div id="validation-loading" class="loading">
+                    <div class="spinner"></div>
+                    <p>Validating content...</p>
+                </div>
+                <div id="validation-results" class="hidden">
+                    <!-- Validation results will be populated here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Copy content to clipboard
+        function copyContent() {
+            const contentText = document.querySelector('.content-body').textContent;
+            const hashtags = Array.from(document.querySelectorAll('.hashtag')).map(el => el.textContent).join(' ');
+            const fullContent = contentText + (hashtags ? '\n\n' + hashtags : '');
+
+            navigator.clipboard.writeText(fullContent).then(() => {
+                showToast('Content copied to clipboard!');
+            }).catch(err => {
+                console.error('Failed to copy:', err);
+                showToast('Failed to copy content', 'error');
+            });
+        }
+
+        // Validate content
+        async function validateContent() {
+            const modal = document.getElementById('validation-modal');
+            const loading = document.getElementById('validation-loading');
+            const results = document.getElementById('validation-results');
+
+            modal.classList.remove('hidden');
+            loading.classList.remove('hidden');
+            results.classList.add('hidden');
+
+            try {
+                const contentText = document.querySelector('.content-body').textContent;
+                const platform = document.querySelector('.platform-instagram, .platform-facebook, .platform-tiktok, .platform-linkedin, .platform-youtube, .platform-website');
+                const platformValue = platform ? platform.textContent.toLowerCase() : 'instagram';
+
+                const response = await fetch('/api/validate', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        content: contentText,
+                        platform: platformValue
+                    })
+                });
+
+                const data = await response.json();
+
+                loading.classList.add('hidden');
+                results.classList.remove('hidden');
+
+                if (data.success) {
+                    results.innerHTML = `
+                        <div class="validation-score">
+                            <h4>Validation Score: ${(data.validation.overall_score * 100).toFixed(1)}%</h4>
+                            <div class="score-bar">
+                                <div class="score-fill" style="width: ${data.validation.overall_score * 100}%"></div>
+                            </div>
+                        </div>
+                        <div class="validation-details">
+                            <h4>Detailed Scores</h4>
+                            <ul>
+                                <li>Brand Voice: ${(data.validation.brand_voice_score * 100).toFixed(1)}%</li>
+                                <li>Platform Compliance: ${(data.validation.platform_compliance * 100).toFixed(1)}%</li>
+                                <li>Cultural Relevance: ${(data.validation.cultural_relevance * 100).toFixed(1)}%</li>
+                                <li>Engagement Potential: ${(data.validation.engagement_potential * 100).toFixed(1)}%</li>
+                            </ul>
+                        </div>
+                        <div class="validation-recommendations">
+                            <h4>Recommendations</h4>
+                            <ul>
+                                ${data.recommendations.map(rec => `<li>${rec}</li>`).join('')}
+                            </ul>
+                        </div>
+                    `;
+                } else {
+                    results.innerHTML = '<p class="error">Validation failed. Please try again.</p>';
+                }
+            } catch (error) {
+                loading.classList.add('hidden');
+                results.classList.remove('hidden');
+                results.innerHTML = '<p class="error">Network error. Please try again.</p>';
+            }
+        }
+
+        function closeModal() {
+            document.getElementById('validation-modal').classList.add('hidden');
+        }
+
+        function shareContent() {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Generated Content - GoedUitje AI',
+                    text: document.querySelector('.content-body').textContent,
+                    url: window.location.href
+                });
+            } else {
+                copyContent();
+                showToast('Content copied for sharing!');
+            }
+        }
+
+        function showToast(message, type = 'success') {
+            const toast = document.createElement('div');
+            toast.className = `toast toast-${type}`;
+            toast.textContent = message;
+            document.body.appendChild(toast);
+
+            setTimeout(() => {
+                toast.classList.add('show');
+            }, 100);
+
+            setTimeout(() => {
+                toast.remove();
+            }, 3000);
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('validation-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>

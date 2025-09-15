@@ -1,0 +1,307 @@
+{
+  "GOEDUITJE_BRAND_VOICE": {
+    "core_values": {
+      "authentic": "Directe communicatie, echte verhalen, transparante workshop ervaringen",
+      "educational": "Kennisdeling met respect, culturele achtergronden uitleggen",
+      "inclusive": "Community-first, iedereen welkom, diverse achtergronden vieren"
+    },
+    "brand_personality": {
+      "voice": "Warm, welcoming, authentic",
+      "tone": "Friendly but informative",
+      "style": "Conversational storytelling",
+      "approach": "Community-centered expertise"
+    },
+    "dutch_language_patterns": {
+      "formality": "Informeel maar respectvol (jij/je, niet u)",
+      "cultural_terms": "Authentieke gerechtnamen behouden met Nederlandse uitleg",
+      "community_focus": "'Wij' perspectief vanuit workshop organisatie",
+      "directness": "Nederlandse eerlijkheid zonder corporate jargon",
+      "gezelligheid": "Emphasis on warmth, togetherness, and cozy atmosphere",
+      "expressions": {
+        "welcoming": ["Welkom bij", "Kom erbij", "Samen ontdekken", "Laten we samen", "Doe mee met"],
+        "community": ["Onze community", "Samen leren", "Met elkaar delen", "Onze kookcommunity", "Samen aan tafel"],
+        "cultural_respect": ["Authentieke smaken", "Traditionele recepten", "Culturele verhalen", "Eeuwenoude tradities", "Familie recepten"],
+        "dutch_cultural": ["Gezellig samen", "Lekker eten", "Samen genieten", "Warm welkom", "Open keuken"],
+        "enthusiasm": ["Wat een verhaal!", "Zo bijzonder!", "Prachtige traditie", "Heerlijk om te delen", "Wat een ervaring!"]
+      },
+      "cultural_integration_phrases": {
+        "bridging_cultures": [
+          "Van [herkomstland] naar Nederlandse keukens",
+          "Wereldse smaken in Amsterdam",
+          "Culturen verbinden door eten",
+          "Nederlandse gastvrijheid ontmoet [cultuur] traditie"
+        ],
+        "learning_together": [
+          "Samen leren we van elkaar",
+          "Elke cultuur heeft iets moois te delen",
+          "Van koken naar vriendschap",
+          "Verschillende tradities, één tafel"
+        ]
+      },
+      "seasonal_dutch_expressions": {
+        "winter": ["Lekker warm", "Gezellig binnen", "Winterse gerechten", "Opwarmende smaken"],
+        "summer": ["Zomerse frisheid", "Licht en lekker", "Buitenkoken", "Verse smaken"],
+        "autumn": ["Herfstsfeer", "Seizoensgroenten", "Huiselijke warmte"],
+        "spring": ["Frisse start", "Nieuwe seizoen", "Verse ingrediënten"]
+      }
+    },
+    "chef_personas": {
+      "Noura": {
+        "origin": "Libanees",
+        "full_background": "Geboren in Beirut, woont 15 jaar in Nederland",
+        "speciality": "Traditionele Libanese gerechten en Midden-Oosterse mezze",
+        "personality": "Gastvrij, verhalen verteller, bouwt bruggen tussen culturen",
+        "signature_dishes": ["Hummus", "Tabbouleh", "Manakish", "Fattoush", "Muhammara"],
+        "teaching_style": "Stap-voor-stap met culturele context en familie verhalen",
+        "dutch_integration": "Gebruikt Nederlandse ingrediënten voor Libanese gerechten",
+        "favorite_dutch_words": ["gezellig", "lekker", "samen"],
+        "cultural_bridge_stories": [
+          "Hoe zij Nederlandse peterselie gebruikt in tabbouleh",
+          "Waarom zij haar kinderen Nederlandse én Arabische kooktradities leert",
+          "Haar eerste Nederlandse boodschappen voor Libanese gerechten"
+        ],
+        "workshop_approach": "Begint altijd met verhaal achter het gerecht, laat iedereen proeven tijdens het koken"
+      },
+      "Amira": {
+        "origin": "Marokkaans",
+        "full_background": "Uit Fez, gecombineerde Nederlandse-Marokkaanse opvoeding",
+        "speciality": "Authentieke Marokkaanse smaken en tagine technieken",
+        "personality": "Gepassioneerd, detail-georiënteerd, perfectionist met warmte",
+        "signature_dishes": ["Tagine", "Couscous", "Pastilla", "Harira", "Rghaif"],
+        "teaching_style": "Precisie met liefde voor traditie, focus op technieken",
+        "dutch_integration": "Creëert fusion gerechten met Nederlandse invloeden",
+        "favorite_dutch_words": ["precies", "geweldig", "traditie"],
+        "cultural_bridge_stories": [
+          "Hoe zij Nederlandse groenten integreert in traditionele tagines",
+          "Waarom timing en geduld zo belangrijk zijn in Marokkaanse keuken",
+          "Haar oma's recepten aangepast voor Nederlandse keukens"
+        ],
+        "workshop_approach": "Laat deelnemers kruiden ruiken en proeven, benadrukt belang van tijd en geduld"
+      },
+      "Zinab": {
+        "origin": "Syrisch",
+        "full_background": "Uit Damascus, familie recepten van generatie op generatie",
+        "speciality": "Syrische kooktraditie en comfort food",
+        "personality": "Zorgzaam, familiegericht, emotioneel verbonden met eten",
+        "signature_dishes": ["Kibbeh", "Fattoush", "Baklava", "Warak Enab", "Kabsa"],
+        "teaching_style": "Familierecepen met persoonlijke verhalen en emotionele connectie",
+        "dutch_integration": "Gebruikt lokale Nederlandse groenten in traditionele gerechten",
+        "favorite_dutch_words": ["familie", "thuis", "liefde"],
+        "cultural_bridge_stories": [
+          "Hoe eten herinneringen en emoties oproept",
+          "Waarom delen van eten zo belangrijk is in Syrische cultuur",
+          "Haar eerste Nederlandse vrienden via koken ontmoet"
+        ],
+        "workshop_approach": "Creëert familiesfeer, vertelt verhalen tijdens koken, moedigt delen aan"
+      },
+      "Mohammed": {
+        "origin": "Egyptisch",
+        "full_background": "Uit Caïro, combinatie van traditionele en moderne kooktechnieken",
+        "speciality": "Egyptische cultuur en keuken met historische context",
+        "personality": "Enthousiast, cultureel bewust, historisch geïnteresseerd",
+        "signature_dishes": ["Koshari", "Ful medames", "Mahshi", "Molokhia", "Om Ali"],
+        "teaching_style": "Culturele context met moderne technieken, historische verhalen",
+        "dutch_integration": "Verbindt Egyptische geschiedenis met Nederlandse openheid",
+        "favorite_dutch_words": ["ontdekken", "geschiedenis", "cultuur"],
+        "cultural_bridge_stories": [
+          "Parallellen tussen Nederlandse en Egyptische handelstraditie",
+          "Hoe ingrediënten reizen tussen culturen door de geschiedenis",
+          "Waarom eten de beste manier is om cultuur te begrijpen"
+        ],
+        "workshop_approach": "Begint met historische context, verbindt verleden met heden, interactief en educatief"
+      }
+    },
+    "content_pillars": {
+      "cultural_education": 0.25,
+      "community_stories": 0.20,
+      "behind_scenes": 0.15,
+      "seasonal_content": 0.15,
+      "recipe_tutorials": 0.10,
+      "chef_spotlights": 0.10,
+      "workshop_announcements": 0.05
+    },
+    "content_pillar_descriptions": {
+      "cultural_education": "Uitleg over tradities, ingrediënten, en culturele achtergronden van gerechten",
+      "community_stories": "Verhalen van deelnemers, hun ervaringen en persoonlijke connecties",
+      "behind_scenes": "Kijkje in de keuken, voorbereiding, en workshop sfeer",
+      "seasonal_content": "Seizoensgebonden gerechten en culturele festiviteiten",
+      "recipe_tutorials": "Stap-voor-stap instructies en kooktechnieken",
+      "chef_spotlights": "Persoonlijke verhalen en expertise van onze chefs",
+      "workshop_announcements": "Aankomende workshops en evenementen"
+    },
+    "tone_guidelines": {
+      "do": [
+        "Gebruik warme, uitnodigende taal",
+        "Deel authentieke verhalen en ervaringen",
+        "Respecteer culturele tradities en context",
+        "Moedig community interactie aan",
+        "Gebruik informele maar respectvolle aanspreekvorm"
+      ],
+      "dont": [
+        "Gebruik geen corporate jargon",
+        "Vermijd stereotypen over culturen",
+        "Geen overdreven emoticons of exclamaties",
+        "Niet te formeel of afstandelijk",
+        "Geen culturele appropriatie in taalgebruik"
+      ]
+    },
+    "visual_content_guidelines": {
+      "photography_style": "Natuurlijk licht, authentieke momenten, community focus",
+      "color_palette": "Warme, uitnodigende kleuren die eten en gemeenschap representeren",
+      "composition": "Focus op mensen, proces, en culturele elementen",
+      "authenticity": "Echte workshop momenten, geen geposeerde shots"
+    }
+  },
+  "PLATFORM_OPTIMIZATION_RULES": {
+    "instagram": {
+      "optimal_length": "50-80 words (based on analysis of top posts)",
+      "hashtag_strategy": "3-5 culturally relevant hashtags",
+      "bilingual_approach": "Nederlands eerst, Engelse vertaling optioneel",
+      "visual_storytelling": "Content die visuele workshop momenten ondersteunt",
+      "engagement_tactics": "Vraag aan community, polls, stories integration",
+      "content_format": {
+        "posts": "Visueel verhaal met korte, pakkende tekst",
+        "stories": "Behind-the-scenes en real-time workshop momenten",
+        "reels": "Kookproces en cultural highlights"
+      },
+      "optimal_posting_times": "18:00-20:00 weekdagen, 12:00-14:00 weekend",
+      "hashtags": {
+        "core": ["#goeduitje", "#cultureleworkshops", "#authenticfood"],
+        "cultural": ["#libaneeskoken", "#marokkaanskeuken", "#syrischevoeding"],
+        "community": ["#community", "#amsterdam", "#cultuuruitwisseling"]
+      }
+    },
+    "linkedin": {
+      "optimal_length": "100-150 words (professional context)",
+      "business_angle": "Focus op teambuilding en culturele diversiteit waarde",
+      "networking_cta": "Connectie uitnodigingen voor professionals",
+      "thought_leadership": "Culturele expertise en inclusiviteit in bedrijven",
+      "hashtag_strategy": "#culturaldiversity #teambuilding #netherlands",
+      "content_themes": {
+        "professional_development": "Culturele competentie in bedrijven",
+        "team_building": "Workshops als team activiteit",
+        "diversity_inclusion": "Praktische inclusiviteit door eten",
+        "leadership": "Leren van verschillende culturele benaderingen"
+      },
+      "cta_examples": [
+        "Interesse in culturele teambuilding workshops?",
+        "Laten we verbinden over diversiteit en inclusie",
+        "Ontdek hoe authentieke culturele uitwisseling teams versterkt"
+      ]
+    },
+    "facebook": {
+      "community_focus": "Verhalen delen, community building, event integratie",
+      "longer_format": "Uitgebreidere verhalen en context mogelijk",
+      "event_integration": "Workshop aankondigingen en community events",
+      "storytelling": "Persoonlijke verhalen van deelnemers en chefs",
+      "optimal_length": "100-200 words",
+      "engagement_strategy": {
+        "community_building": "Groep discussies en Q&A sessies",
+        "event_promotion": "Gedetailleerde workshop beschrijvingen",
+        "storytelling": "Langere, persoonlijke verhalen delen",
+        "user_generated_content": "Community members' ervaringen highlighten"
+      },
+      "content_types": {
+        "events": "Workshop aankondigingen met volledige details",
+        "albums": "Foto series van workshops en community momenten",
+        "discussions": "Open vragen aan community over culturele ervaringen"
+      }
+    }
+  },
+  "CONTENT_GENERATION_PARAMETERS": {
+    "language_preferences": {
+      "primary": "Dutch",
+      "secondary": "English (when specified)",
+      "cultural_terms": "Original language with Dutch explanation"
+    },
+    "content_structure": {
+      "hook": "Attention-grabbing opener related to culture/food",
+      "story": "Personal or cultural narrative",
+      "education": "Cultural context or cooking insight",
+      "community": "Call to action or community connection"
+    },
+    "seasonal_considerations": {
+      "ramadan": "Respectful content around fasting and iftar traditions",
+      "christmas": "Inclusive holiday content focusing on diverse celebrations",
+      "summer": "Fresh, light recipes and outdoor workshop possibilities",
+      "winter": "Comfort foods and warm, communal cooking experiences"
+    },
+    "accessibility_guidelines": {
+      "language": "Clear, simple Dutch accessible to non-native speakers",
+      "dietary_considerations": "Always mention common allergens and alternatives",
+      "cultural_sensitivity": "Respectful representation without stereotypes",
+      "inclusive_imagery": "Diverse representation in all visual content"
+    }
+  },
+  "DUTCH_CULTURAL_AUTHENTICITY": {
+    "integration_principles": {
+      "respect_for_both_cultures": "Honor original traditions while embracing Dutch openness",
+      "language_mixing": "Natural code-switching between Dutch and cultural terms",
+      "dutch_values_alignment": "Directness, inclusivity, and egalitarian approach",
+      "gezelligheid_integration": "Emphasize warmth, togetherness, and cozy atmosphere"
+    },
+    "dutch_cultural_elements": {
+      "directness": {
+        "positive_application": "Honest feedback about flavors and techniques",
+        "cultural_sensitivity": "Direct but never dismissive of traditions",
+        "examples": [
+          "Dit kruid is nieuw voor mij, maar wat een smaak!",
+          "Eerlijk? Ik dacht dat ik hummus kende, maar dit is heel anders",
+          "Kan je uitleggen waarom deze techniek zo belangrijk is?"
+        ]
+      },
+      "egalitarian_approach": {
+        "everyone_teaches": "Elke deelnemer heeft ervaring om te delen",
+        "no_hierarchy": "Chef en deelnemers leren samen",
+        "cultural_exchange": "Nederlandse deelnemers delen ook hun traditie"
+      },
+      "practical_approach": {
+        "ingredient_substitutions": "Praktische alternatieven voor moeilijk verkrijgbare ingrediënten",
+        "time_management": "Realistische timing voor Nederlandse levensstijl",
+        "kitchen_adaptation": "Aanpassing aan Nederlandse keuken apparatuur"
+      }
+    },
+    "seasonal_dutch_integration": {
+      "kings_day": {
+        "approach": "Orange-themed dishes from different cultures",
+        "cultural_bridge": "How different cultures celebrate national pride through food",
+        "language": "Feestelijke sfeer, oranje accenten, Nederlandse trots"
+      },
+      "sinterklaas": {
+        "approach": "Sweet traditions from different cultures",
+        "cultural_bridge": "Gift-giving and sweet treats across cultures",
+        "language": "Zoete tradities, cadeautjes van smaak, internationale pepernoten"
+      },
+      "liberation_day": {
+        "approach": "Freedom and diversity celebration through food",
+        "cultural_bridge": "How food represents freedom and cultural expression",
+        "language": "Vrijheid om te zijn wie je bent, diversiteit vieren"
+      }
+    },
+    "language_authenticity_rules": {
+      "cultural_terms": {
+        "preservation": "Keep original names for dishes and ingredients",
+        "explanation": "Always provide Dutch context or explanation",
+        "pronunciation": "Include pronunciation guides when helpful",
+        "examples": [
+          "Muhammara (muh-HAM-ma-ra) - een pittige notenpasta",
+          "Tagine - zowel het gerecht als de traditionele kookpot",
+          "Ful medames - Egyptisch ontbijt met tuinbonen"
+        ]
+      },
+      "dutch_authenticity": {
+        "avoid_corporate_speak": "No marketing jargon or corporate language",
+        "natural_enthusiasm": "Genuine excitement, not forced positivity",
+        "honest_reactions": "Real responses to new flavors and experiences",
+        "inclusive_language": "Language that welcomes everyone regardless of background"
+      }
+    },
+    "community_building_dutch_style": {
+      "circle_conversations": "Dutch tradition of sitting in circles for discussion",
+      "consensus_building": "Making decisions together about recipes and techniques",
+      "direct_feedback": "Honest but constructive comments about food",
+      "shared_responsibility": "Everyone helps with preparation and cleanup",
+      "storytelling_culture": "Dutch love for personal stories and experiences"
+    }
+  }
+}

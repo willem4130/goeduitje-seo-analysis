@@ -1,0 +1,114 @@
+{
+  "realistic_briefs": [
+    {
+      "topic": "Traditional Dutch cheese making workshop",
+      "platform": "instagram",
+      "content_pillar": "Cultural Education",
+      "target_audience": "food_enthusiasts",
+      "key_message": "Learn authentic Dutch cheese making techniques from our master cheesemaker",
+      "chef_featured": "Chef Willem van Berg"
+    },
+    {
+      "topic": "Community story: Sarah's first stroopwafel baking experience",
+      "platform": "facebook",
+      "content_pillar": "Community Stories",
+      "target_audience": "community_members",
+      "key_message": "Join our inclusive community where everyone learns together",
+      "chef_featured": null
+    },
+    {
+      "topic": "Recipe sharing: Grandmother's authentic stamppot",
+      "platform": "instagram",
+      "content_pillar": "Recipe Sharing",
+      "target_audience": "cooking_enthusiasts",
+      "key_message": "Pass down Dutch culinary traditions to the next generation",
+      "chef_featured": "Chef Anna de Vries"
+    },
+    {
+      "topic": "Workshop announcement: Weekend Dutch bread baking intensive",
+      "platform": "facebook",
+      "content_pillar": "Workshop Announcements",
+      "target_audience": "workshop_participants",
+      "key_message": "Limited spots available for our intensive bread making workshop",
+      "chef_featured": "Chef Peter Bakker"
+    },
+    {
+      "topic": "Behind the scenes: Early morning preparation at GoedUitje kitchen",
+      "platform": "instagram",
+      "content_pillar": "Behind the Scenes",
+      "target_audience": "food_enthusiasts",
+      "key_message": "See the dedication and passion behind every workshop",
+      "chef_featured": "Chef Willem van Berg"
+    },
+    {
+      "topic": "King's Day special cooking celebration",
+      "platform": "facebook",
+      "content_pillar": "Cultural Events",
+      "target_audience": "cultural_enthusiasts",
+      "key_message": "Celebrate Dutch culture through traditional King's Day recipes",
+      "chef_featured": null
+    }
+  ],
+  "performance_test_briefs": [
+    {
+      "topic": "Quick Dutch pancake tutorial",
+      "platform": "instagram",
+      "content_pillar": "Recipe Sharing",
+      "target_audience": "cooking_enthusiasts",
+      "key_message": "Fast and authentic Dutch pancake recipe for busy families",
+      "chef_featured": "Chef Anna de Vries"
+    },
+    {
+      "topic": "Community welcome message for new members",
+      "platform": "facebook",
+      "content_pillar": "Community Stories",
+      "target_audience": "community_members",
+      "key_message": "Welcome to our warm and inclusive GoedUitje family",
+      "chef_featured": null
+    },
+    {
+      "topic": "Dutch spice blend workshop announcement",
+      "platform": "instagram",
+      "content_pillar": "Workshop Announcements",
+      "target_audience": "workshop_participants",
+      "key_message": "Learn to create authentic Dutch spice blends from scratch",
+      "chef_featured": "Chef Peter Bakker"
+    }
+  ],
+  "brand_voice_test_briefs": [
+    {
+      "topic": "Learning together: Dutch baking fundamentals",
+      "platform": "instagram",
+      "content_pillar": "Cultural Education",
+      "target_audience": "cooking_enthusiasts",
+      "key_message": "We learn and grow together as a community",
+      "chef_featured": "Chef Willem van Berg"
+    },
+    {
+      "topic": "Inclusive workshop environment showcase",
+      "platform": "facebook",
+      "content_pillar": "Community Stories",
+      "target_audience": "community_members",
+      "key_message": "Everyone is welcome in our learning kitchen",
+      "chef_featured": null
+    }
+  ],
+  "cultural_authenticity_briefs": [
+    {
+      "topic": "Sinterklaas traditional cookie baking",
+      "platform": "instagram",
+      "content_pillar": "Cultural Events",
+      "target_audience": "cultural_enthusiasts",
+      "key_message": "Honor Dutch traditions through authentic Sinterklaas cookies",
+      "chef_featured": "Chef Anna de Vries"
+    },
+    {
+      "topic": "Traditional Dutch kitchen tools and techniques",
+      "platform": "facebook",
+      "content_pillar": "Cultural Education",
+      "target_audience": "food_enthusiasts",
+      "key_message": "Preserve Dutch culinary heritage with traditional methods",
+      "chef_featured": "Chef Willem van Berg"
+    }
+  ]
+}

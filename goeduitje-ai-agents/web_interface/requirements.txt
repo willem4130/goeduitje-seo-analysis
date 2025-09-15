@@ -1,0 +1,44 @@
+# GoedUitje AI Agent Pipeline Web Interface Dependencies
+# Minimal FastAPI web interface with essential packages only
+
+# Core FastAPI framework
+fastapi==0.104.1
+
+# ASGI server for running FastAPI
+uvicorn[standard]==0.24.0
+
+# Form handling and file uploads
+python-multipart==0.0.6
+
+# Template engine for HTML rendering
+Jinja2==3.1.2
+
+# Data validation and parsing
+pydantic==2.5.0
+
+# Static file serving
+aiofiles==23.2.1
+
+# HTTP client for API calls (if needed for external services)
+httpx==0.25.2
+
+# Environment variable management
+python-dotenv==1.0.0
+
+# Date/time handling utilities
+python-dateutil==2.8.2
+
+# JSON handling improvements
+orjson==3.9.10
+
+# Optional: Basic logging enhancements
+structlog==23.2.0
+
+# Note: The main agent dependencies are imported from the parent directory
+# This requirements file only includes web interface specific dependencies
+#
+# To install: pip install -r requirements.txt
+#
+# The web interface imports the agents package from the parent directory,
+# so make sure the main project dependencies are also installed:
+# pip install -r ../requirements.txt

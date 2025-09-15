@@ -1,0 +1,197 @@
+{
+  "content_pillar": "recipe_tutorials",
+  "percentage": "10%",
+  "description": "Stap-voor-stap instructies en kooktechnieken",
+  "templates": {
+    "instagram": {
+      "quick_technique": {
+        "structure": {
+          "technique_hook": "Geheime techniek van [chef naam]",
+          "why_important": "Waarom deze techniek het verschil maakt",
+          "step_by_step": "Korte, duidelijke stappen",
+          "pro_tip": "Chef's professionele tip",
+          "common_mistake": "Wat mensen vaak fout doen",
+          "workshop_tease": "Kom het leren in onze workshop",
+          "cta": "Ga je het proberen?"
+        },
+        "examples": [
+          {
+            "content": "Noura's geheime techniek voor fluffy hummus (die niemand kent!) 🤫\n\nWaarom haar hummus altijd zo luchtig is? 'Ijs-koud water, habibi!'\n\nSTAPPEN:\n1️⃣ Kikkererwten koken tot ze uit elkaar vallen\n2️⃣ Warm water weggieten, IJSkoud water erover\n3️⃣ Vel van kikkererwten wrijven (dit is de magic!)\n4️⃣ Blenden met ijskoud water, niet warm\n\n💡 NOURA'S TIP: 'Warme kikkererwten + koud water = fluffy clouds. Probeer het!'\n\n🚫 FOUT DIE IEDEREEN MAAKT: Blenden terwijl ze nog warm zijn. Dan wordt het pasta-achtig!\n\nIn onze Libanese workshop leer je waarom temperatuur zo belangrijk is. Plus 5 andere hummus geheimen! 🧄\n\nGa je het proberen thuis?\n\n#hummus #libanese #technique #noura #fluffy #secrets #goeduitje #proberen",
+            "chef": "Noura",
+            "technique": "Temperature contrast for texture",
+            "difficulty": "Beginner friendly"
+          }
+        ]
+      },
+      "ingredient_spotlight_tutorial": {
+        "structure": {
+          "ingredient_introduction": "Voorstelling van het ingrediënt",
+          "where_to_find": "Waar je het vindt in Nederland",
+          "selection_tips": "Hoe je de beste kwaliteit kiest",
+          "preparation_method": "Hoe je het voorbereidt",
+          "storage_advice": "Hoe je het bewaart",
+          "recipe_integration": "In welke gerechten je het gebruikt"
+        },
+        "examples": [
+          {
+            "content": "Sumak masterclass: Van onbekend tot onmisbaar! 🍇\n\nWAT IS HET?\nGedroogde bessen van de sumak boom - niet te verwarren met giftige sumac! Deze komt uit Turkije/Syrië.\n\nWAAR VINDEN?\n📍 Albert Heijn World Foods\n📍 Turkse/Arabische winkels\n📍 Online: Marqt, Ekoplaza\n\nKWALITEIT CHECK:\n✅ Diep rood, niet bruin\n✅ Ruikt fris, niet muf\n✅ Droog, niet kleverig\n\nGEBRUIK:\n• Strooi over salades (fattoush!)\n• Mix door yoghurt\n• Over gegrild vlees\n• In marinades\n\nBEWAREN:\n🏺 Luchtdichte pot, donkere plek\n⏰ 2 jaar houdbaar\n\nProef het eerst in onze Libanese workshop - dan weet je zeker dat je het goed gebruikt! 👩‍🍳\n\n#sumac #ingredients #libanese #fattoush #tutorial #goeduitje #spices",
+            "ingredient": "Sumac",
+            "cultural_origin": "Libanees/Syrisch",
+            "accessibility": "Beschikbaar in Nederland"
+          }
+        ]
+      },
+      "cooking_hack": {
+        "structure": {
+          "problem_identification": "Probleem dat veel mensen hebben",
+          "cultural_solution": "Hoe andere culturen dit oplossen",
+          "simple_hack": "Eenvoudige oplossing",
+          "why_it_works": "Waarom het werkt",
+          "additional_benefits": "Extra voordelen",
+          "try_it_challenge": "Uitdaging om het te proberen"
+        }
+      }
+    },
+    "linkedin": {
+      "skill_transfer_tutorial": {
+        "structure": {
+          "cooking_skill": "Kookvaardigheid die geleerd wordt",
+          "business_parallel": "Parallelle business skill",
+          "learning_process": "Hoe je beide leert",
+          "practice_application": "Hoe je oefent",
+          "mastery_indicators": "Hoe je weet dat je het beheerst",
+          "team_application": "Hoe teams dit kunnen toepassen"
+        },
+        "examples": [
+          {
+            "content": "Van tagine timing naar project management: Wat Amira me leerde over geduld ⏰\n\nGisteren leerde Amira ons de 2-uur tagine regel: 'Niet openmaken, niet roeren, vertrouwen op het proces.'\n\nCOOKING SKILL: Geduldig koken\n• Ingrediënten voorbereiden\n• Vertrouwen op timing\n• Weerstand bieden aan 'even kijken'\n• Resultaat evalueren aan het eind\n\nBUSINESS PARALLEL: Agile sprint management\n• Requirements vooraf vastleggen  \n• Sprint niet tussentijds aanpassen\n• Weerstand bieden aan scope creep\n• Review aan einde van sprint\n\nLEARNING PROCESS:\n1. Begin met kleinere 'kook-sprints'\n2. Bouw vertrouwen in het proces op\n3. Leer signalen herkennen zonder 'openmaken'\n4. Ontwikkel intuïtie voor timing\n\nMASTERY INDICATOR:\nJe ruikt wanneer het klaar is, zonder te kijken.\nJe voelt wanneer een project 'gaar' is, zonder micro-management.\n\nTEAM APPLICATION:\nOnze workshops leren teams geduld en vertrouwen - essentieel voor complexe projecten.\n\nWelke kookvaardigheden hebben jou geholpen in je werk?\n\n#projectmanagement #patience #culturallearning #tagine #agile #teamwork #morocco",
+            "chef": "Amira",
+            "skill_focus": "Patience and timing",
+            "business_application": "Project management"
+          }
+        ]
+      }
+    },
+    "facebook": {
+      "complete_recipe_tutorial": {
+        "structure": {
+          "recipe_introduction": "Verhaal achter het recept",
+          "cultural_significance": "Culturele betekenis van het gerecht",
+          "ingredient_list": "Complete ingrediëntenlijst met alternatieven",
+          "step_by_step": "Uitgebreide stap-voor-stap instructies",
+          "chef_tips": "Professionele tips en tricks",
+          "troubleshooting": "Wat te doen als het misgaat",
+          "variations": "Verschillende versies van het recept",
+          "serving_suggestions": "Hoe je het serveert",
+          "storage_instructions": "Bewaring en opwarmen",
+          "workshop_invitation": "Uitnodiging om het live te leren"
+        },
+        "examples": [
+          {
+            "content": "Mohammed's familie Koshari recept - Egypte op je bord! 🇪🇬\n\nMohammed deelt eindelijk het recept dat zijn oma hem leerde, haar oma haar leerde, en zo verder... Dit is geen gewoon recept - dit is een verhaal van generaties.\n\n**HET VERHAAL:**\n'Koshari is Egypte in een kom,' vertelt Mohammed. 'Rijst van de Nijldelta, linzen van Opper-Egypte, pasta van de Italiaanse invloed, en een saus die puur Caïro is. Elk ingrediënt vertelt de geschiedenis van ons land.'\n\nZijn oma maakte het elke vrijdag voor de hele familie - 15 mensen rond één tafel. 'Ze zei altijd: koshari is niet moeilijk, maar het vraagt liefde en geduld.'\n\n**INGREDIËNTEN (voor 6 personen):**\n\n*Voor de rijst:*\n• 2 kopjes basmati rijst\n• 4 kopjes bouillon\n• 1 tl kurkuma\n• Zout naar smaak\n\n*Voor de linzen:*\n• 1 kopje bruine linzen\n• 3 kopjes water\n• 1/2 tl komijn\n• Zout\n\n*Voor de pasta:*\n• 2 kopjes kleine pasta (ditalini of macaroni)\n• Gekookt volgens pakket instructies\n\n*Voor de magische saus:*\n• 6 grote tomaten, geraspt\n• 4 tenen knoflook, fijngehakt\n• 2 el tomatenconcentraat\n• 1 tl komijn\n• 1 tl koriander\n• 1/2 tl cayennepeper\n• 2 el azijn\n• Zout en peper\n• 3 el olijfolie\n\n*Voor de crispy uien:*\n• 3 grote uien, in ringen\n• Olie voor frituren\n\n**STAP-VOOR-STAP:**\n\n**1. RIJST (30 min):**\n- Rijst spoelen tot water helder is\n- Bouillon koken met kurkuma\n- Rijst toevoegen, zachte kook, deksel erop\n- 18 minuten, dan vuur uit en 10 min laten staan\n\n**2. LINZEN (25 min):**\n- Linzen spoelen en controleren op steentjes\n- Koken met komijn tot zacht maar niet mushy\n- Afgieten en warm houden\n\n**3. DE LEGENDARISCHE SAUS (20 min):**\n*Mohammed's geheim: 'Mijn oma liet de saus altijd 'dansen' - dat betekent zachtjes borrelen zonder deksel, zodat alle smaken één worden.'*\n\n- Olijfolie verhitten in diepe pan\n- Knoflook bakken tot geurig (niet bruin!)\n- Geraspi tomaten erbij, zacht laten koken\n- Tomatenconcentraat, kruiden, azijn toevoegen\n- 15 minuten laten 'dansen' tot dik\n- Proeven en bijstellen\n\n**4. CRISPY UIEN:**\n*'Deze maken het verschil tussen goed en geweldig koshari' - Mohammed*\n\n- Uien in dunne ringen snijden\n- Frituren tot goudbruin en crispy\n- Op keukenpapier laten uitlekken\n\n**5. ASSEMBLY (het kunstwerk!):**\n- Warme rijst in komm\n- Linzen erover\n- Pasta erbij\n- Ruim saus erover (niet zuinig zijn!)\n- Top met crispy uien\n\n**MOHAMMED'S CHEF TIPS:**\n\n🔥 'Maak alles apart - dan mix je. Samen koken wordt modder.'\n\n🍅 'Saus moet dik genoeg zijn om aan de rijst te blijven plakken, niet wegzakken.'\n\n🧅 'Extra crispy uien maken en bewaren in luchtdichte pot. Houdbaar 1 week!'\n\n⏰ 'Alles kan van tevoren. Opwarmen en assembly net voor serveren.'\n\n**ALS HET MISGAAT:**\n• Saus te dun? Nog 5 min inkoken\n• Rijst te droog? Lepel warme bouillon erover\n• Geen crispy uien? Gebakken spek werkt ook (niet traditioneel, maar lekker!)\n\n**VARIATIES:**\n• Vegetarisch: Extra linzen in plaats van vlees\n• Pittig: Extra cayenne in de saus\n• Nederlandse twist: Gebakken spekjes in plaats van crispy uien\n• Gezonder: Volkoren pasta en bruine rijst\n\n**SERVEREN:**\n'Koshari eet je met een lepel, niet met een vork. En altijd met mensen - nooit alleen,' zegt Mohammed.\n\nServeer met:\n• Kleine schaaltjes extra saus\n• Verse munt\n• Egyptische thee na\n• Veel verhalen en gelach\n\n**BEWAREN:**\n• Alles apart bewaren in koelkast\n• 3 dagen houdbaar\n• Opwarmen in magnetron of pan\n• Crispy uien apart bewaren!\n\n**MOHAMMED'S SLOTWOORD:**\n'Dit recept is niet alleen koken - het is verbinden. In Egypte zeggen we: 'De familie die samen koshari eet, blijft samen.' Probeer het, deel het, en voel de warmte van Egyptische gastvrijheid in je eigen keuken.'\n\n**WIST JE DAT:**\n• Koshari is Egypte's national dish\n• Het wordt verkocht op elke straathoek in Caïro\n• Elke familie heeft hun eigen geheime saus ratio\n• Het is 100% vegetarisch (traditioneel)\n\n**KOM HET LIVE LEREN!**\nWil je Mohammed's geheimen in persoon leren? En ontdekken waarom zijn versie zo speciaal is? Kom naar onze Egyptische workshop!\n\n📅 Volgende Egyptische workshop: 14 oktober\n🕐 Tijd: 19:00-22:00  \n📍 Locatie: Onze gezellige keuken in Amsterdam\n💰 Prijs: Inclusief alle ingrediënten en recepten\n\nBonus: Je krijgt Mohammed's geheime crispy uien techniek én zijn oma's original handgeschreven recept (in het Arabisch + Nederlandse vertaling)!\n\nAanmelden: link in comments of DM ons!\n\nHeb je het recept geprobeerd? Tag ons in je koshari foto's! We delen de mooiste creaties in onze stories ⭐\n\nWelk gerecht uit jouw cultuur zou je willen dat we delen? Laat het weten in de comments!\n\n#koshari #egyptisch #mohammed #familyrecipe #streetfood #cairo #cultureleworkshops #goeduitje #authentiek #generaties #recept #egyptian_food #amsterdam",
+            "chef": "Mohammed",
+            "recipe": "Koshari",
+            "complexity": "Intermediate",
+            "cultural_story": "Multi-generational family recipe"
+          }
+        ]
+      }
+    }
+  },
+  "tutorial_types": {
+    "technique_focused": {
+      "basic_techniques": ["Knife skills", "Spice toasting", "Dough making"],
+      "advanced_techniques": ["Fermentation", "Preservation", "Complex spice blends"],
+      "cultural_specific": ["Tagine cooking", "Bread making", "Pickling methods"]
+    },
+    "ingredient_focused": {
+      "exotic_ingredients": ["Where to find", "How to select", "Storage methods"],
+      "substitutions": ["Local alternatives", "Seasonal replacements", "Dietary adaptations"],
+      "preparation": ["Cleaning methods", "Cutting techniques", "Pre-cooking prep"]
+    },
+    "dish_focused": {
+      "signature_dishes": ["Complete recipes", "Cultural context", "Family stories"],
+      "quick_versions": ["30-minute adaptations", "Simplified methods", "Busy lifestyle versions"],
+      "fusion_adaptations": ["Dutch ingredient integration", "Local taste adaptations", "Modern twists"]
+    }
+  },
+  "accessibility_guidelines": {
+    "skill_levels": {
+      "beginner": "Clear, simple steps with lots of explanation",
+      "intermediate": "Assume basic cooking knowledge, focus on technique",
+      "advanced": "Complex techniques with cultural depth"
+    },
+    "dietary_accommodations": {
+      "vegetarian": "Always provide vegetarian options",
+      "vegan": "Plant-based alternatives when possible",
+      "gluten_free": "GF substitutions noted",
+      "halal": "Ensure all meat suggestions are halal",
+      "allergies": "Clear allergen warnings and alternatives"
+    },
+    "equipment_adaptations": {
+      "basic_kitchen": "Adaptations for minimal equipment",
+      "dutch_appliances": "Using standard Dutch kitchen equipment",
+      "alternatives": "What to do if you don't have specific tools"
+    }
+  },
+  "visual_guidelines": {
+    "instagram": {
+      "step_by_step_photos": "Each major step photographed",
+      "before_after": "Transformation shots",
+      "technique_closeups": "Hand movements and technique details",
+      "ingredient_layouts": "Beautiful ingredient spreads"
+    },
+    "reels": {
+      "time_lapse": "Condensed cooking process",
+      "technique_focus": "Key techniques in slow motion",
+      "transformation": "Ingredient to finished dish",
+      "chef_hands": "Focus on chef's technique"
+    },
+    "stories": {
+      "real_time_cooking": "Live cooking updates",
+      "tip_highlights": "Quick tip overlays",
+      "mistake_prevention": "Common errors to avoid",
+      "Q&A_integration": "Answer questions while cooking"
+    }
+  },
+  "engagement_strategies": {
+    "challenge_creation": {
+      "try_it_challenges": "Encourage followers to try at home",
+      "photo_contests": "Best recreation contests",
+      "variation_challenges": "Create your own version challenges",
+      "cultural_fusion": "Mix with your culture challenges"
+    },
+    "community_building": {
+      "recipe_sharing": "Encourage sharing of family recipes",
+      "tip_exchanges": "Community members sharing tips",
+      "failure_support": "Help when recipes don't work",
+      "success_celebration": "Celebrating community cooking wins"
+    },
+    "educational_integration": {
+      "cultural_context": "Always include cultural background",
+      "historical_information": "History of dishes and techniques",
+      "nutritional_education": "Health benefits of ingredients",
+      "sustainable_cooking": "Eco-friendly cooking practices"
+    }
+  },
+  "workshop_integration": {
+    "tutorial_to_workshop": "How tutorials lead to workshop attendance",
+    "workshop_to_content": "How workshop experiences become content",
+    "skill_progression": "Building skills from basic to advanced",
+    "community_recipes": "Sharing participant successes"
+  },
+  "success_metrics": {
+    "engagement_indicators": {
+      "save_rate": "High saves indicate valuable content",
+      "try_attempts": "Comments showing people tried recipes",
+      "questions": "Engagement through clarification requests",
+      "shares": "People sharing with friends to try together"
+    },
+    "learning_outcomes": {
+      "skill_development": "Progression in follower cooking skills",
+      "cultural_appreciation": "Understanding of cultural context",
+      "workshop_conversion": "Tutorials leading to workshop attendance",
+      "community_recipes": "Followers sharing their own cultural recipes"
+    }
+  }
+}

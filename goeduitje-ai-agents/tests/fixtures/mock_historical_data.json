@@ -1,0 +1,120 @@
+{
+  "historical_posts_sample": [
+    {
+      "post_id": "test_001",
+      "platform": "instagram",
+      "content": "Vandaag leren we samen de kunst van traditionele Nederlandse kaas maken! 🧀 Onze meester kaasmaker Willem deelt zijn erfgoed technieken met onze gemeenschap. #DutchCheese #LerenSamen #Traditie #GoedUitje",
+      "engagement_metrics": {
+        "likes": 342,
+        "comments": 28,
+        "shares": 15,
+        "engagement_rate": 0.087
+      },
+      "content_pillar": "Cultural Education",
+      "chef_featured": "Chef Willem van Berg",
+      "cultural_elements": ["kaas", "traditie", "erfgoed", "Nederlandse"],
+      "posting_time": "2024-03-15T14:30:00",
+      "hashtags": ["#DutchCheese", "#LerenSamen", "#Traditie", "#GoedUitje"],
+      "brand_voice_elements": ["leren", "samen", "gemeenschap", "traditie"]
+    },
+    {
+      "post_id": "test_002",
+      "platform": "facebook",
+      "content": "Sarah's eerste ervaring met stroopwafel maken was zo inspirerend! Ze kwam binnen als complete beginner en verliet onze workshop met een grote glimlach en een doos vol zelfgemaakte stroopwafels. Dit is waarom we doen wat we doen - samen leren en groeien in onze warme gemeenschap. Welkom bij de GoedUitje familie, Sarah!",
+      "engagement_metrics": {
+        "likes": 156,
+        "comments": 23,
+        "shares": 8,
+        "engagement_rate": 0.094
+      },
+      "content_pillar": "Community Stories",
+      "chef_featured": null,
+      "cultural_elements": ["stroopwafel", "Nederlandse", "traditie"],
+      "posting_time": "2024-03-18T16:45:00",
+      "hashtags": [],
+      "brand_voice_elements": ["samen", "leren", "gemeenschap", "welkom"]
+    },
+    {
+      "post_id": "test_003",
+      "platform": "instagram",
+      "content": "Recept van oma: Authentieke stamppot zoals onze grootmoeders hem maakten ✨ Deze warme Nederlandse comfort food verbindt generaties door de eeuwen heen. Kom leren hoe je deze traditie doorgeeft aan je kinderen! #Stamppot #OmaRecept #Nederlandse #Traditie #ComfortFood",
+      "engagement_metrics": {
+        "likes": 289,
+        "comments": 34,
+        "shares": 12,
+        "engagement_rate": 0.092
+      },
+      "content_pillar": "Recipe Sharing",
+      "chef_featured": "Chef Anna de Vries",
+      "cultural_elements": ["stamppot", "oma", "Nederlandse", "traditie", "generaties"],
+      "posting_time": "2024-03-20T12:15:00",
+      "hashtags": ["#Stamppot", "#OmaRecept", "#Nederlandse", "#Traditie", "#ComfortFood"],
+      "brand_voice_elements": ["leren", "traditie", "verbindt", "generaties"]
+    }
+  ],
+  "engagement_patterns": {
+    "high_performing_elements": {
+      "cultural_words": ["traditie", "authentiek", "erfgoed", "Nederlandse", "oma"],
+      "community_words": ["samen", "leren", "gemeenschap", "welkom", "familie"],
+      "emotional_triggers": ["inspirerend", "warme", "verbindt", "passie", "trots"],
+      "optimal_posting_times": ["12:00-14:00", "16:00-18:00"],
+      "hashtag_patterns": ["#LerenSamen", "#Nederlandse", "#Traditie", "#GoedUitje"]
+    },
+    "platform_preferences": {
+      "instagram": {
+        "content_length": "150-300 characters",
+        "hashtag_count": "4-6",
+        "visual_focus": true,
+        "emoji_usage": "moderate"
+      },
+      "facebook": {
+        "content_length": "300-800 characters",
+        "storytelling": true,
+        "personal_connection": true,
+        "hashtag_count": "0-2"
+      }
+    }
+  },
+  "brand_voice_analysis": {
+    "core_values": {
+      "inclusivity": 0.95,
+      "cultural_preservation": 0.92,
+      "community_building": 0.88,
+      "educational_focus": 0.87,
+      "authenticity": 0.94
+    },
+    "tone_distribution": {
+      "warm": 0.89,
+      "educational": 0.83,
+      "inspiring": 0.76,
+      "respectful": 0.91,
+      "passionate": 0.78
+    },
+    "language_patterns": {
+      "dutch_integration": 0.85,
+      "cultural_terminology": 0.88,
+      "community_language": 0.92,
+      "educational_framing": 0.79
+    }
+  },
+  "chef_performance_data": {
+    "Chef Willem van Berg": {
+      "avg_engagement_rate": 0.089,
+      "content_pillars": ["Cultural Education", "Behind the Scenes"],
+      "signature_elements": ["traditional techniques", "heritage recipes", "master craftsman"],
+      "audience_connection": 0.91
+    },
+    "Chef Anna de Vries": {
+      "avg_engagement_rate": 0.084,
+      "content_pillars": ["Recipe Sharing", "Cultural Events"],
+      "signature_elements": ["nurturing teaching", "family recipes", "generational wisdom"],
+      "audience_connection": 0.87
+    },
+    "Chef Peter Bakker": {
+      "avg_engagement_rate": 0.081,
+      "content_pillars": ["Workshop Announcements", "Cultural Education"],
+      "signature_elements": ["technique instruction", "patient guidance", "bread mastery"],
+      "audience_connection": 0.85
+    }
+  }
+}

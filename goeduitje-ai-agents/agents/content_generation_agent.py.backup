@@ -1,0 +1,539 @@
+"""
+Content Generation Agent for GoedUitje AI Pipeline
+
+Generates culturally authentic Dutch content for social media platforms
+using comprehensive prompt engineering and brand voice compliance.
+"""
+
+import json
+import os
+import openai
+from datetime import datetime
+from typing import Dict, List, Optional, Any, Union
+from dataclasses import dataclass, asdict
+from pathlib import Path
+import random
+
+
+@dataclass
+class ContentBrief:
+    """Content generation brief input structure."""
+    topic: str
+    platform: str  # instagram, linkedin, facebook
+    content_pillar: str
+    target_audience: str = 'nederlandse_food_enthusiasts'
+    key_message: str = ''
+    chef_featured: Optional[str] = None
+    seasonal_context: Optional[str] = None
+    cultural_focus: Optional[str] = None
+    additional_requirements: Optional[Dict[str, Any]] = None
+
+    def to_dict(self) -> Dict[str, Any]:
+        """Convert to dictionary for JSON serialization."""
+        return asdict(self)
+
+
+@dataclass
+class GeneratedContent:
+    """Generated content output structure."""
+    content: str
+    hashtags: List[str]
+    brand_voice_score: float
+    engagement_prediction: float
+    cultural_authenticity_score: float
+    platform_optimization_score: float
+    metadata: Dict[str, Any]
+    generation_timestamp: str
+    brief_used: ContentBrief
+
+    def to_dict(self) -> Dict[str, Any]:
+        """Convert to dictionary for JSON serialization."""
+        result = asdict(self)
+        result['brief_used'] = self.brief_used.to_dict()
+        return result
+
+
+class ContentGenerationAgent:
+    """
+    Generates culturally authentic Dutch content for GoedUitje social media
+    with comprehensive prompt engineering and brand voice compliance.
+    """
+
+    def __init__(self, openrouter_api_key: str, analysis_results_path: str = None):
+        """Initialize the Content Generation Agent.
+
+        Args:
+            openrouter_api_key: OpenRouter API key for LLM access
+            analysis_results_path: Path to analysis results file
+        """
+        self.api_key = openrouter_api_key
+        self.analysis_results_path = analysis_results_path
+        self.brand_voice_rules = self._load_brand_voice_rules()
+        self.content_templates = self._load_content_templates()
+        self.platform_rules = self.brand_voice_rules.get('PLATFORM_OPTIMIZATION_RULES', {})
+        self.analysis_insights = self._load_analysis_results()
+
+        # Initialize OpenAI client for OpenRouter
+        self.client = openai.OpenAI(
+            api_key=openrouter_api_key,
+            base_url="https://openrouter.ai/api/v1"
+        )
+
+    def _load_brand_voice_rules(self) -> Dict[str, Any]:
+        """Load brand voice rules from JSON file."""
+        try:
+            brand_voice_path = Path("./data/brand_voice_rules.json")
+            if brand_voice_path.exists():
+                with open(brand_voice_path, 'r', encoding='utf-8') as f:
+                    return json.load(f)
+        except Exception as e:
+            print(f"Warning: Could not load brand voice rules: {e}")
+        return {}
+
+    def _load_content_templates(self) -> Dict[str, Any]:
+        """Load content templates from template directory."""
+        templates = {}
+        template_dir = Path("./data/content_templates")
+
+        if not template_dir.exists():
+            return templates
+
+        for template_file in template_dir.glob("*.json"):
+            try:
+                with open(template_file, 'r', encoding='utf-8') as f:
+                    template_data = json.load(f)
+                    templates[template_file.stem] = template_data
+            except Exception as e:
+                print(f"Warning: Could not load template {template_file}: {e}")
+
+        return templates
+
+    def _load_analysis_results(self) -> Dict[str, Any]:
+        """Load analysis results if available."""
+        if not self.analysis_results_path:
+            return {}
+
+        try:
+            with open(self.analysis_results_path, 'r', encoding='utf-8') as f:
+                return json.load(f)
+        except Exception as e:
+            print(f"Info: Could not load analysis results: {e}")
+            return {}
+
+    def generate_content(self, brief: ContentBrief) -> GeneratedContent:
+        """Generate content based on the provided brief."""
+
+        # Build comprehensive prompt
+        prompt = self._build_generation_prompt(brief)
+
+        # Generate content using LLM
+        generated_text = self._call_llm(prompt, brief.platform)
+
+        # Extract hashtags from generated content
+        hashtags = self._extract_hashtags(generated_text, brief.platform)
+
+        # Clean content (remove hashtags for separate handling)
+        clean_content = self._clean_content(generated_text)
+
+        # Score the generated content
+        brand_voice_score = self._calculate_brand_voice_score(clean_content, brief)
+        engagement_prediction = self._predict_engagement(clean_content, brief)
+        cultural_authenticity_score = self._calculate_cultural_authenticity(clean_content, brief)
+        platform_optimization_score = self._calculate_platform_optimization(clean_content, brief)
+
+        # Create metadata
+        metadata = {
+            'word_count': len(clean_content.split()),
+            'character_count': len(clean_content),
+            'cultural_keywords_found': self._count_cultural_keywords(clean_content),
+            'prompt_tokens_estimated': len(prompt.split()) * 1.3,  # Rough estimate
+            'template_used': brief.content_pillar,
+            'chef_persona_applied': brief.chef_featured,
+            'seasonal_context_applied': brief.seasonal_context
+        }
+
+        return GeneratedContent(
+            content=clean_content,
+            hashtags=hashtags,
+            brand_voice_score=brand_voice_score,
+            engagement_prediction=engagement_prediction,
+            cultural_authenticity_score=cultural_authenticity_score,
+            platform_optimization_score=platform_optimization_score,
+            metadata=metadata,
+            generation_timestamp=datetime.now().isoformat(),
+            brief_used=brief
+        )
+
+    def _build_generation_prompt(self, brief: ContentBrief) -> str:
+        """Build comprehensive prompt for content generation."""
+
+        # Get platform-specific rules
+        platform_rules = self.platform_rules.get(brief.platform, {})
+
+        # Get chef persona if specified
+        chef_info = ""
+        if brief.chef_featured:
+            chef_personas = self.brand_voice_rules.get('GOEDUITJE_BRAND_VOICE', {}).get('chef_personas', {})
+            if brief.chef_featured in chef_personas:
+                chef_data = chef_personas[brief.chef_featured]
+                chef_info = f"""
+CHEF PERSONA - {brief.chef_featured}:
+- Origin: {chef_data.get('origin', '')}
+- Background: {chef_data.get('full_background', '')}
+- Specialty: {chef_data.get('speciality', '')}
+- Personality: {chef_data.get('personality', '')}
+- Teaching Style: {chef_data.get('teaching_style', '')}
+- Cultural Bridge Stories: {', '.join(chef_data.get('cultural_bridge_stories', []))}
+- Favorite Dutch Words: {', '.join(chef_data.get('favorite_dutch_words', []))}
+"""
+
+        # Get content pillar template
+        template_info = ""
+        if brief.content_pillar in self.content_templates:
+            template = self.content_templates[brief.content_pillar]
+            platform_templates = template.get('templates', {}).get(brief.platform, {})
+            if platform_templates:
+                template_info = f"""
+CONTENT TEMPLATE STRUCTURE for {brief.content_pillar}:
+{json.dumps(platform_templates, indent=2, ensure_ascii=False)}
+"""
+
+        # Get analysis insights
+        insights_info = ""
+        if self.analysis_insights:
+            insights_info = f"""
+HISTORICAL PERFORMANCE INSIGHTS:
+{json.dumps(self.analysis_insights, indent=2, ensure_ascii=False)[:1000]}...
+"""
+
+        # Build comprehensive prompt
+        prompt = f"""Je bent een expert content creator voor GoedUitje, een platform voor culturele kookworkshops in Nederland. Genereer authentieke Nederlandse social media content die culturele diversiteit viert en de GoedUitje brand voice respecteert.
+
+CONTENT BRIEF:
+- Topic: {brief.topic}
+- Platform: {brief.platform}
+- Content Pillar: {brief.content_pillar}
+- Target Audience: {brief.target_audience}
+- Key Message: {brief.key_message}
+- Chef Featured: {brief.chef_featured or 'None'}
+- Seasonal Context: {brief.seasonal_context or 'None'}
+
+{chef_info}
+
+BRAND VOICE REQUIREMENTS:
+- Warm, welcoming, authentic Dutch tone
+- Informeel maar respectvol (jij/je, niet u)
+- Emphasize gezelligheid, community, and cultural bridge-building
+- Include cultural authenticity without stereotypes
+- Use natural Dutch expressions and cultural integration phrases
+- Avoid corporate jargon - be genuine and direct
+
+PLATFORM OPTIMIZATION for {brief.platform}:
+- Optimal length: {platform_rules.get('optimal_length', '50-150 words')}
+- Engagement tactics: {platform_rules.get('engagement_tactics', 'Community questions and cultural sharing')}
+- Content format: {platform_rules.get('content_format', 'Visual storytelling with authentic moments')}
+
+DUTCH CULTURAL AUTHENTICITY RULES:
+- Honor original cultural traditions while embracing Dutch openness
+- Natural code-switching between Dutch and cultural terms
+- Emphasize directness with cultural sensitivity
+- Include practical Dutch adaptations (ingredients, timing, equipment)
+- Use seasonal Dutch expressions when relevant
+- Create egalitarian approach - everyone teaches and learns
+
+{template_info}
+
+CULTURAL INTEGRATION PHRASES to consider:
+Welcoming: {self.brand_voice_rules.get('GOEDUITJE_BRAND_VOICE', {}).get('dutch_language_patterns', {}).get('expressions', {}).get('welcoming', [])}
+Community: {self.brand_voice_rules.get('GOEDUITJE_BRAND_VOICE', {}).get('dutch_language_patterns', {}).get('expressions', {}).get('community', [])}
+Cultural Respect: {self.brand_voice_rules.get('GOEDUITJE_BRAND_VOICE', {}).get('dutch_language_patterns', {}).get('expressions', {}).get('cultural_respect', [])}
+
+{insights_info}
+
+CONTENT REQUIREMENTS:
+1. Start with an engaging hook that connects to Dutch culture or food experiences
+2. Include personal or cultural narrative that builds emotional connection
+3. Provide educational value or cultural insight
+4. End with community engagement question or call-to-action
+5. Include relevant hashtags (3-5 for Instagram, 2-3 for LinkedIn, 1-2 for Facebook)
+6. Respect cultural authenticity while making it accessible to Dutch audiences
+7. Avoid emojis unless they genuinely add cultural or emotional value
+8. Use inclusive language that welcomes people from all backgrounds
+
+Generate authentic, engaging content that embodies the GoedUitje values of cultural education, community building, and authentic food experiences in the Netherlands.
+
+CONTENT OUTPUT:
+"""
+
+        return prompt
+
+    def _call_llm(self, prompt: str, platform: str) -> str:
+        """Call the LLM to generate content."""
+        try:
+            # Choose model based on platform needs
+            model = "anthropic/claude-3.5-haiku"  # Fast and good for content generation
+
+            response = self.client.chat.completions.create(
+                model=model,
+                messages=[
+                    {
+                        "role": "system",
+                        "content": "Je bent een expert Nederlandse content creator voor culturele kookworkshops. Genereer authentieke, warme content die Nederlandse directheid combineert met culturele sensitiviteit."
+                    },
+                    {"role": "user", "content": prompt}
+                ],
+                max_tokens=800,
+                temperature=0.7,  # Some creativity but consistent with brand
+                top_p=0.9
+            )
+
+            return response.choices[0].message.content.strip()
+
+        except Exception as e:
+            print(f"Error calling LLM: {e}")
+            return self._generate_fallback_content(platform)
+
+    def _generate_fallback_content(self, platform: str) -> str:
+        """Generate fallback content if LLM fails."""
+        fallbacks = {
+            'instagram': """Vandaag in onze keuken: authentieke smaken die verhalen vertellen 🍽️
+
+Elke workshop is een reis naar een andere cultuur, maar altijd met Nederlandse gezelligheid. Onze chefs delen niet alleen recepten, maar ook de verhalen achter elk gerecht.
+
+Wat maakt een gerecht authentiek? Het respect voor de traditie én de liefde waarmee het wordt gedeeld.
+
+Welke culturele smaak wil jij ontdekken?
+
+#goeduitje #cultureleworkshops #authenticfood""",
+
+            'linkedin': """Culturele diversiteit in teambuilding: waarom kookworkshops werken
+
+Bij GoedUitje zien we dagelijks hoe teams sterker worden door samen te koken. Het gaat verder dan een leuke activiteit - het creëert echte verbinding.
+
+Wanneer collega's samen Libanese mezze maken of Marokkaanse tagine bereiden, leren ze van elkaars achtergronden en werkstijlen. Het resultaat? Teams die beter communiceren en meer begrip hebben voor verschillende perspectieven.
+
+Hoe zet jij culturele diversiteit in voor teamontwikkeling?
+
+#teambuilding #culturaldiversity #inclusiviteit""",
+
+            'facebook': """De magie van samen koken en culturen ontdekken
+
+Gisteren hadden we een prachtige workshop met deelnemers uit Nederland, Marokko, Syrië en Libanon. Wat begon als een kookles werd een avond vol verhalen, gelach en nieuwe vriendschappen.
+
+Het mooiste moment? Toen een Nederlandse deelnemer vertelde dat ze nu begrijpt waarom haar Syrische buurvrouw altijd extra kookt - het gaat om delen en gastvrijheid.
+
+Dit is waarom we doen wat we doen bij GoedUitje. Eten verbindt, verhalen creëren begrip, en samen koken bouwt bruggen.
+
+Heb jij ook zo'n mooi moment gehad waarbij eten culturen bij elkaar bracht?
+
+#goeduitje #cultureleworkshops #sameneten"""
+        }
+        return fallbacks.get(platform, fallbacks['instagram'])
+
+    def _extract_hashtags(self, content: str, platform: str) -> List[str]:
+        """Extract and optimize hashtags from generated content."""
+        import re
+
+        # Extract hashtags from content
+        hashtags = re.findall(r'#\w+', content)
+
+        # Platform-specific hashtag optimization
+        platform_hashtags = self.platform_rules.get(platform, {}).get('hashtags', {})
+        core_tags = platform_hashtags.get('core', ['#goeduitje'])
+
+        # Ensure core hashtags are included
+        for tag in core_tags:
+            if tag not in hashtags:
+                hashtags.append(tag)
+
+        # Limit hashtags based on platform
+        max_hashtags = {'instagram': 5, 'linkedin': 3, 'facebook': 2}
+        limit = max_hashtags.get(platform, 3)
+
+        return hashtags[:limit]
+
+    def _clean_content(self, content: str) -> str:
+        """Clean content by removing hashtags and extra whitespace."""
+        import re
+
+        # Remove hashtags from content
+        cleaned = re.sub(r'#\w+\s*', '', content)
+
+        # Clean up extra whitespace
+        cleaned = re.sub(r'\s+', ' ', cleaned)
+        cleaned = re.sub(r'\n\s*\n', '\n\n', cleaned)
+
+        return cleaned.strip()
+
+    def _calculate_brand_voice_score(self, content: str, brief: ContentBrief) -> float:
+        """Calculate brand voice compliance score."""
+        score = 0.0
+        content_lower = content.lower()
+
+        # Check for brand voice elements
+        brand_voice = self.brand_voice_rules.get('GOEDUITJE_BRAND_VOICE', {})
+        dutch_patterns = brand_voice.get('dutch_language_patterns', {})
+
+        # Check for welcoming expressions
+        welcoming = dutch_patterns.get('expressions', {}).get('welcoming', [])
+        if any(expr.lower() in content_lower for expr in welcoming):
+            score += 0.2
+
+        # Check for community focus
+        community = dutch_patterns.get('expressions', {}).get('community', [])
+        if any(expr.lower() in content_lower for expr in community):
+            score += 0.2
+
+        # Check for cultural respect
+        cultural_respect = dutch_patterns.get('expressions', {}).get('cultural_respect', [])
+        if any(expr.lower() in content_lower for expr in cultural_respect):
+            score += 0.2
+
+        # Check for Dutch cultural integration
+        if 'gezellig' in content_lower or 'samen' in content_lower:
+            score += 0.15
+
+        # Check for informality (jij/je instead of u)
+        if ('jij' in content_lower or 'je ' in content_lower) and 'u ' not in content_lower:
+            score += 0.1
+
+        # Check for authentic storytelling
+        if any(word in content_lower for word in ['verhaal', 'traditie', 'cultuur', 'erfenis']):
+            score += 0.15
+
+        return min(1.0, score)
+
+    def _predict_engagement(self, content: str, brief: ContentBrief) -> float:
+        """Predict engagement score based on content analysis."""
+        score = 0.5  # Base score
+        content_lower = content.lower()
+
+        # Length optimization by platform
+        word_count = len(content.split())
+        platform_optimal = {
+            'instagram': (50, 80),
+            'linkedin': (100, 150),
+            'facebook': (100, 200)
+        }
+
+        optimal_range = platform_optimal.get(brief.platform, (50, 150))
+        if optimal_range[0] <= word_count <= optimal_range[1]:
+            score += 0.15
+
+        # Question/engagement elements
+        if '?' in content:
+            score += 0.1
+
+        # Emotional connection words
+        emotional_words = ['verhaal', 'gevoel', 'ervaring', 'herinneringen', 'liefde', 'passie']
+        if any(word in content_lower for word in emotional_words):
+            score += 0.1
+
+        # Cultural keywords
+        cultural_keywords = ['authentiek', 'traditie', 'cultuur', 'heritage', 'familie']
+        if any(word in content_lower for word in cultural_keywords):
+            score += 0.1
+
+        # Community engagement
+        if any(word in content_lower for word in ['samen', 'community', 'delen', 'ontmoeten']):
+            score += 0.1
+
+        # Visual cues
+        if any(word in content_lower for word in ['zie', 'kijk', 'foto', 'beeld']):
+            score += 0.05
+
+        return min(1.0, score)
+
+    def _calculate_cultural_authenticity(self, content: str, brief: ContentBrief) -> float:
+        """Calculate cultural authenticity score."""
+        score = 0.5  # Base score
+        content_lower = content.lower()
+
+        # Check for original cultural terms
+        if any(char in content for char in ['ë', 'ü', 'ç', 'ş', 'ğ', 'ı']):
+            score += 0.1  # Contains non-Dutch characters, likely authentic terms
+
+        # Check for cultural education elements
+        educational_words = ['traditie', 'geschiedenis', 'cultuur', 'oorsprong', 'betekenis']
+        if any(word in content_lower for word in educational_words):
+            score += 0.15
+
+        # Check for respectful cultural representation
+        respectful_words = ['respect', 'waardering', 'eerbied', 'authentiek']
+        if any(word in content_lower for word in respectful_words):
+            score += 0.1
+
+        # Check for personal story elements
+        story_words = ['verhaal', 'ervaring', 'herinnering', 'familie', 'oma', 'traditie']
+        if any(word in content_lower for word in story_words):
+            score += 0.15
+
+        # Check for cultural bridge-building
+        bridge_words = ['samen', 'verbinden', 'ontmoeten', 'leren', 'delen', 'uitwisseling']
+        if any(word in content_lower for word in bridge_words):
+            score += 0.1
+
+        return min(1.0, score)
+
+    def _calculate_platform_optimization(self, content: str, brief: ContentBrief) -> float:
+        """Calculate platform optimization score."""
+        score = 0.0
+        platform_rules = self.platform_rules.get(brief.platform, {})
+
+        # Length optimization
+        word_count = len(content.split())
+        optimal_length = platform_rules.get('optimal_length', '50-150 words')
+
+        # Parse optimal length range
+        import re
+        length_match = re.findall(r'\d+', optimal_length)
+        if len(length_match) >= 2:
+            min_words, max_words = int(length_match[0]), int(length_match[1])
+            if min_words <= word_count <= max_words:
+                score += 0.4
+            elif abs(word_count - min_words) <= 20 or abs(word_count - max_words) <= 20:
+                score += 0.2  # Close to optimal
+
+        # Platform-specific content elements
+        if brief.platform == 'instagram':
+            # Visual storytelling elements
+            visual_words = ['zie', 'kijk', 'prachtig', 'mooi', 'kleur']
+            if any(word in content.lower() for word in visual_words):
+                score += 0.2
+
+        elif brief.platform == 'linkedin':
+            # Professional angle
+            professional_words = ['team', 'ontwikkeling', 'samenwerking', 'bedrijf', 'professioneel']
+            if any(word in content.lower() for word in professional_words):
+                score += 0.2
+
+        elif brief.platform == 'facebook':
+            # Community building
+            community_words = ['community', 'groep', 'samen', 'discussie', 'delen']
+            if any(word in content.lower() for word in community_words):
+                score += 0.2
+
+        # Call-to-action present
+        if '?' in content or any(word in content.lower() for word in ['deel', 'vertel', 'reageer']):
+            score += 0.2
+
+        # Readability (simple sentences)
+        sentences = content.split('.')
+        avg_sentence_length = sum(len(s.split()) for s in sentences) / len(sentences) if sentences else 0
+        if 10 <= avg_sentence_length <= 20:  # Optimal readability
+            score += 0.2
+
+        return min(1.0, score)
+
+    def _count_cultural_keywords(self, content: str) -> int:
+        """Count cultural keywords in content."""
+        cultural_keywords = self.brand_voice_rules.get('GOEDUITJE_BRAND_VOICE', {}).get('cultural_keywords', {})
+        count = 0
+        content_lower = content.lower()
+
+        for category, keywords in cultural_keywords.items():
+            for keyword in keywords:
+                if keyword.lower() in content_lower:
+                    count += 1
+
+        return count

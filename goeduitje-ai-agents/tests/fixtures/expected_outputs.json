@@ -1,0 +1,112 @@
+{
+  "brand_voice_patterns": {
+    "required_elements": [
+      "samen",
+      "leren",
+      "community",
+      "authentic",
+      "traditional",
+      "heritage"
+    ],
+    "tone_indicators": [
+      "warm",
+      "inclusive",
+      "educational",
+      "respectful",
+      "passionate"
+    ],
+    "cultural_markers": [
+      "Dutch",
+      "Nederlandse",
+      "traditie",
+      "erfgoed",
+      "gemeenschap"
+    ]
+  },
+  "performance_benchmarks": {
+    "analysis_agent": {
+      "max_duration_seconds": 30,
+      "min_insights_returned": 2,
+      "expected_insight_types": [
+        "high_engagement",
+        "cultural_relevance",
+        "platform_optimization",
+        "brand_voice_alignment"
+      ]
+    },
+    "content_generation": {
+      "max_duration_seconds": 90,
+      "min_duration_seconds": 60,
+      "min_brand_voice_score": 0.75,
+      "min_engagement_prediction": 0.70,
+      "required_hashtags_count": 3,
+      "max_hashtags_count": 8
+    },
+    "validation_stage": {
+      "max_duration_seconds": 10,
+      "min_overall_score": 0.80,
+      "min_cultural_authenticity": 0.85,
+      "min_platform_optimization": 0.75
+    },
+    "full_pipeline": {
+      "max_duration_seconds": 180,
+      "min_duration_seconds": 90,
+      "success_rate_threshold": 0.95
+    }
+  },
+  "quality_thresholds": {
+    "brand_voice_consistency": 0.85,
+    "dutch_language_quality": 0.90,
+    "cultural_authenticity": 1.0,
+    "platform_optimization": 0.80,
+    "engagement_prediction_accuracy": 0.75
+  },
+  "expected_content_patterns": {
+    "instagram": {
+      "max_length": 2200,
+      "hashtag_placement": "end",
+      "visual_indicators": ["📸", "✨", "🇳🇱"],
+      "call_to_action_required": true
+    },
+    "facebook": {
+      "max_length": 63206,
+      "storytelling_focus": true,
+      "community_engagement": true,
+      "detailed_descriptions": true
+    }
+  },
+  "chef_persona_validation": {
+    "Chef Willem van Berg": {
+      "specialties": ["cheese_making", "traditional_techniques", "heritage_recipes"],
+      "tone": "authoritative_yet_warm",
+      "cultural_emphasis": "high"
+    },
+    "Chef Anna de Vries": {
+      "specialties": ["baking", "desserts", "modern_traditional_fusion"],
+      "tone": "nurturing_teacher",
+      "cultural_emphasis": "medium"
+    },
+    "Chef Peter Bakker": {
+      "specialties": ["bread_making", "workshops", "technique_instruction"],
+      "tone": "patient_instructor",
+      "cultural_emphasis": "high"
+    }
+  },
+  "error_recovery_scenarios": [
+    {
+      "scenario": "api_timeout",
+      "expected_retry_count": 3,
+      "max_total_duration": 300
+    },
+    {
+      "scenario": "low_quality_output",
+      "expected_regeneration": true,
+      "quality_improvement_threshold": 0.1
+    },
+    {
+      "scenario": "cache_corruption",
+      "expected_fallback": "fresh_analysis",
+      "performance_degradation_acceptable": true
+    }
+  ]
+}

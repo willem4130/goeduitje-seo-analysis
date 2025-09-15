@@ -1,0 +1,70 @@
+{
+  "timestamp": "2025-09-15T14:54:16.308507",
+  "total_insights": 5,
+  "insights": {
+    "engagement_optimization": [],
+    "brand_voice": [],
+    "content_strategy": [
+      {
+        "pattern_type": "dutch_language_optimization",
+        "engagement_correlation": 0.5172413793103449,
+        "content_elements": [
+          "dutch_terms_0.52"
+        ],
+        "platform_specific": false,
+        "cultural_context": "dutch_cultural_workshop",
+        "confidence_score": 0.9
+      },
+      {
+        "pattern_type": "weekly_optimization",
+        "engagement_correlation": 10.277736821631162,
+        "content_elements": [
+          "Monday",
+          "Saturday",
+          "Friday"
+        ],
+        "platform_specific": false,
+        "cultural_context": "dutch_weekly_patterns",
+        "confidence_score": 0.9
+      }
+    ],
+    "temporal_optimization": [
+      {
+        "pattern_type": "temporal_optimization",
+        "engagement_correlation": 5.774268947776306,
+        "content_elements": [
+          "hour_18",
+          "hour_16",
+          "hour_22"
+        ],
+        "platform_specific": true,
+        "cultural_context": "dutch_daily_routine",
+        "confidence_score": 0.9
+      }
+    ],
+    "platform_specific": [
+      {
+        "pattern_type": "instagram_optimization",
+        "engagement_correlation": 52.6,
+        "content_elements": [
+          "op zoek",
+          "naar een",
+          "van een"
+        ],
+        "platform_specific": true,
+        "cultural_context": "dutch_workshop_community",
+        "confidence_score": 0.9
+      },
+      {
+        "pattern_type": "content_type_optimization",
+        "engagement_correlation": 7.792857142857141,
+        "content_elements": [
+          "prefer_text_content"
+        ],
+        "platform_specific": true,
+        "cultural_context": "visual_vs_text_preference",
+        "confidence_score": 0.9
+      }
+    ]
+  }
+}

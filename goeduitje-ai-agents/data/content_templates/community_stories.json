@@ -1,0 +1,176 @@
+{
+  "content_pillar": "community_stories",
+  "percentage": "20%",
+  "description": "Verhalen van deelnemers, hun ervaringen en persoonlijke connecties",
+  "templates": {
+    "instagram": {
+      "participant_spotlight": {
+        "structure": {
+          "hook": "Ontmoet [naam], deelnemer van onze [cultuur] workshop",
+          "personal_connection": "Waarom zij/hij kwam en wat het betekende",
+          "transformation": "Wat ze geleerd of ervaren hebben",
+          "quote": "Directe quote van de deelnemer",
+          "community_impact": "Hoe dit anderen inspireert",
+          "cta": "Herken je dit gevoel ook?"
+        },
+        "examples": [
+          {
+            "content": "Ontmoet Emma, deelnemer van onze Libanese workshop met Noura 👩‍🍳\n\nEmma kwam omdat ze geadopteerd is en altijd nieuwsgierig was naar andere familiesculturen. 'Ik wilde begrijpen hoe eten families bij elkaar brengt.'\n\nTijdens de workshop realiseerde ze zich: 'Het gaat niet om waar je vandaan komt, maar om de liefde die je in het eten stopt.' Ze maakte hummus met zoveel zorg dat Noura zei: 'Je hebt een Libanese ziel!'\n\n💬 Emma: 'Ik ben nu een van die mensen die vrienden uitnodigt om samen te koken. Eten maken is liefde delen geworden.'\n\nVorige week organiseerde Emma haar eigen 'mezze-avond' voor Nederlandse vrienden. Culturen verbinden door samen te maken én te delen.\n\nHerken je dit gevoel ook? Wanneer veranderde koken van noodzaak naar liefde voor jou?\n\n#communityliefde #goeduitje #libaneesworkshop #sameneten #amsterdam",
+            "participant": "Emma",
+            "workshop_type": "Libanese workshop",
+            "transformation_theme": "Van nieuwsgierigheid naar community building"
+          }
+        ],
+        "privacy_guidelines": {
+          "permission": "Altijd expliciete toestemming vragen",
+          "anonymization": "Voornamen alleen, geen achternamen",
+          "photo_consent": "Geschreven toestemming voor foto's",
+          "story_approval": "Laat deelnemers het verhaal goedkeuren"
+        }
+      },
+      "cultural_bridge_moment": {
+        "structure": {
+          "setup": "Situatie tijdens workshop waar culturen elkaar ontmoetten",
+          "moment": "Het specifieke moment van begrip/verbinding",
+          "reaction": "Hoe deelnemers reageerden",
+          "learning": "Wat iedereen ervan leerde",
+          "universal_truth": "De universele waarheid die ontdekt werd",
+          "cta": "Vraag om vergelijkbare ervaringen"
+        },
+        "examples": [
+          {
+            "content": "Het moment waarop Petra en Fatima elkaar vonden door één gerecht 🤝\n\nGisteren tijdens Amira's Marokkaanse workshop: Petra (Nederlandse oma) en Fatima (Marokkaanse studente) werkten samen aan tagine.\n\nHET MOMENT:\nPetra: 'In Limburg maken we ook stoofpot met dit soort geduld.'\nFatima: 'Echt? Vertel eens!'\n\nPlots ontstond er een gesprek over hoe verschillende culturen dezelfde wijsheid hebben: lang, langzaam koken met liefde. Petra's Limburgse stoofpot en Fatima's familiebtagine - andere ingrediënten, zelfde ziel.\n\nAmira keek toe hoe ze elkaars technieken uitwisselden. 'Dit is waarom ik workshops geef,' fluisterde ze.\n\nHET RESULTAAT:\nZe maakten plannen voor een 'fusion stoofpot' - Limburgse groenten met Marokkaanse kruiden. Twee oma-wijsheden in één pan! 👵👵\n\nHeb jij ook zo'n moment gehad waar je ontdekte dat verschillende culturen eigenlijk hetzelfde willen? Deel het! 👇\n\n#cultuurbruggen #generaties #wijsheid #samenlerenen #goeduitje",
+            "cultural_connection": "Nederlands-Marokkaans",
+            "universal_theme": "Intergenerationele wijsheid"
+          }
+        ]
+      },
+      "before_after_story": {
+        "structure": {
+          "before_state": "Hoe iemand was voor de workshop",
+          "expectation_vs_reality": "Wat ze verwachtten vs wat er gebeurde",
+          "transformation_moment": "Het moment dat alles veranderde",
+          "after_state": "Hoe ze nu zijn",
+          "ongoing_impact": "Hoe het hun leven blijft beïnvloeden",
+          "cta": "Wat zou jij willen transformeren?"
+        }
+      }
+    },
+    "linkedin": {
+      "professional_growth_story": {
+        "structure": {
+          "professional_context": "Zakelijke achtergrond van de deelnemer",
+          "workshop_experience": "Wat ze leerden tijdens de workshop",
+          "skill_transfer": "Hoe ze culinaire lessen toepassen op werk",
+          "team_impact": "Effect op hun team/organisatie",
+          "business_value": "Concrete waarde voor het bedrijf",
+          "cta": "Hoe pas jij diversiteit toe in je werk?"
+        },
+        "examples": [
+          {
+            "content": "Van kooktechnieken naar managementskills: Sarah's verhaal 👩‍💼\n\nSarah, projectmanager bij een tech startup, kwam naar onze Syrische workshop 'voor de gezelligheid'. Ze verliet de workshop met nieuwe inzichten over leiderschap.\n\nDE WORKSHOP ERVARING:\nZinab leerde het team kibbeh maken - een proces dat precisie, geduld én samenwerking vereist. Sarah merkte op: 'Iedereen had een andere manier van vouwen, maar het eindresultaat was altijd goed.'\n\nSKILL TRANSFER:\n'Ik realiseerde me dat ik in mijn team ook te gefocust was op één 'juiste' manier van werken. Verschillende benaderingen kunnen tot hetzelfde excellente resultaat leiden.'\n\nTEAM IMPACT:\nSarah introduceerde 'diversiteit in aanpak' in haar projectmethodiek. Teamleden krijgen nu ruimte voor hun eigen werkstijl, zolang de kwaliteitsstandaarden gehaald worden.\n\nBUSINESS VALUE:\nResultaat: 23% snellere projectoplevering en hogere medewerkertevredenheid. 'We realiseerden ons dat culturele diversiteit ook cognitieve diversiteit betekent.'\n\nHoe pas jij diversiteit toe als management tool in je organisatie?\n\n#culturalleadership #diversiteit #management #teambuilding #inclusiviteit #nederland",
+            "participant": "Sarah",
+            "professional_role": "Projectmanager tech startup",
+            "business_outcome": "Improved team performance"
+          }
+        ]
+      }
+    },
+    "facebook": {
+      "extended_community_story": {
+        "structure": {
+          "introduction": "Introductie van de community member",
+          "background_story": "Hun persoonlijke achtergrond en motivatie",
+          "workshop_journey": "Uitgebreide beschrijving van hun workshop ervaring",
+          "personal_growth": "Hoe het hen als persoon veranderde",
+          "community_impact": "Hoe ze nu bijdragen aan de community",
+          "ongoing_relationship": "Hun voortdurende relatie met GoedUitje",
+          "community_invitation": "Uitnodiging voor anderen om zich aan te sluiten"
+        },
+        "examples": [
+          {
+            "content": "Van eenzame expat naar community builder: Het verhaal van Michael 🌟\n\nWe willen jullie Michael voorstellen - een van onze meest geliefde community members en een perfect voorbeeld van hoe eten mensen bij elkaar brengt.\n\nMICHAEL'S ACHTERGROND:\nMichael verhuisde drie jaar geleden vanuit Canada naar Amsterdam voor zijn werk in sustainable energy. Als introvert vond hij het moeilijk om connecties te maken. 'Ik at elke avond alleen pasta of pizza. Nederlandse vrienden maken leek onmogelijk.'\n\nDE EERSTE WORKSHOP:\nZijn collega overhaalde hem om mee te gaan naar Mohammed's Egyptische workshop. 'Ik was doodsbang dat ik de enige niet-Nederlander zou zijn, maar het tegenovergestelde was waar. Iedereen kwam uit een ander land of had een andere achtergrond.'\n\nHET MAGISCHE MOMENT:\nTijdens het maken van koshari ontstond er een gesprek over heimwee. 'Plots realiseerde ik me dat iedereen - Nederlandse expats, immigranten, tweede generatie - hetzelfde gevoel had. We waren allemaal op zoek naar thuis.'\n\nTRANSFORMATIE:\n'Mohammed leerde ons niet alleen koken, hij leerde ons dat thuis iets is wat je créeert met de mensen om je heen. Dat koshari recept werd mijn eerste échte Nederlandse herinnering.'\n\nCOMMUNITY BIJDRAGE:\nMichael organiseert nu maandelijkse 'expat cooking nights' in zijn appartement. Mensen uit onze workshops brengen gerechten uit hun cultuur mee. Vorige maand hadden ze 12 nationaliteiten aan één tafel!\n\nVOORTDUREND VERHAAL:\n'Ik kom nog steeds naar workshops - nu niet meer om vrienden te maken, maar om mijn vrienden nieuwe culturen te laten ontdekken. Volgende maand neem ik mijn ouders mee als ze op bezoek komen.'\n\nHUN ADVIES:\n'Als je twijfelt, kom gewoon. Je hoeft niet te kunnen koken. Je hoeft alleen maar open te staan voor nieuwe smaken en nieuwe mensen. De rest gebeurt vanzelf.'\n\nBen jij ook nieuw in Amsterdam? Of ken je iemand die zich een beetje eenzaam voelt? Onze workshops zijn de perfecte plek om te ontdekken dat je niet alleen bent. Iedereen is welkom, altijd. ❤️\n\nVolgende workshops:\n🇱🇧 Libanese mezze met Noura - 23 september\n🇲🇦 Marokkaanse tagine met Amira - 30 september  \n🇸🇾 Syrische comfort food met Zinab - 7 oktober\n\nWelke workshop spreekt jou aan? En ken je iemand die we moeten uitnodigen?\n\n#expat #amsterdam #community #goeduitje #nieuwvrienden #cultureleworkshops #thuis #verbinding",
+            "participant": "Michael",
+            "theme": "Expat integration through food",
+            "community_role": "Event organizer",
+            "engagement_type": "Inspiration and invitation"
+          }
+        ]
+      },
+      "family_integration_story": {
+        "structure": {
+          "family_background": "Familiestatus en culturele achtergrond",
+          "challenge": "Uitdaging die ze hadden met culturele integratie",
+          "workshop_as_solution": "Hoe de workshop hielp",
+          "family_transformation": "Verandering in familiedynamiek",
+          "children_perspective": "Hoe kinderen reageerden",
+          "ongoing_tradition": "Nieuwe familitietradities die ontstonden",
+          "advice_to_parents": "Advies voor andere families"
+        }
+      },
+      "intergenerational_story": {
+        "structure": {
+          "generational_setup": "Verschillende generaties die deelnamen",
+          "initial_dynamics": "Hoe ze in het begin met elkaar omgingen",
+          "cooking_as_bridge": "Hoe koken als brug fungeerde",
+          "wisdom_exchange": "Uitwisseling van kennis tussen generaties",
+          "emotional_moments": "Emotionele momenten tijdens de workshop",
+          "lasting_bonds": "Blijvende verbindingen die ontstonden",
+          "universal_message": "Boodschap over generaties verbinden"
+        }
+      }
+    }
+  },
+  "story_collection_process": {
+    "identification": {
+      "during_workshops": "Observeren van mooie momenten tijdens workshops",
+      "follow_up_surveys": "Na-workshop vragenlijsten over ervaring",
+      "community_events": "Verhalen die ontstaan bij community dinners",
+      "word_of_mouth": "Verhalen die deelnemers zelf delen"
+    },
+    "permission_process": {
+      "initial_consent": "Toestemming vragen tijdens workshop",
+      "story_development": "Samen met deelnemer het verhaal ontwikkelen",
+      "final_approval": "Finale goedkeuring voor publicatie",
+      "photo_rights": "Aparte toestemming voor foto gebruik"
+    },
+    "authenticity_guidelines": {
+      "no_exaggeration": "Verhalen blijven waarheidsgetrouw",
+      "respect_privacy": "Gevoelige details worden weggelaten",
+      "cultural_sensitivity": "Verhalen respecteren alle betrokken culturen",
+      "diverse_representation": "Zorgen voor diverse verhalen qua achtergrond/leeftijd/gender"
+    }
+  },
+  "engagement_optimization": {
+    "instagram": {
+      "visual_elements": "Altijd foto van de persoon (met toestemming)",
+      "hashtag_strategy": "Mix van community en culturele hashtags",
+      "story_length": "Kort maar krachtig, focus op emotionele kern",
+      "cta_effectiveness": "Persoonlijke vragen werken het best"
+    },
+    "linkedin": {
+      "professional_angle": "Altijd verbinding maken met werk/carrière",
+      "business_relevance": "Concrete voordelen voor organisaties",
+      "networking_aspect": "Uitnodigen tot discussie over diversiteit",
+      "thought_leadership": "Positioneren als innovatieve HR/team approach"
+    },
+    "facebook": {
+      "detailed_storytelling": "Ruimte voor complete verhalen",
+      "community_building": "Focus op uitnodigen van nieuwe leden",
+      "emotional_connection": "Verhalen die emoties oproepen",
+      "discussion_generation": "Verhalen die anderen inspireren om te delen"
+    }
+  },
+  "success_metrics": {
+    "engagement_goals": {
+      "instagram": "Hoge save rate voor inspirerende verhalen",
+      "linkedin": "Professionele discussies in comments",
+      "facebook": "Veel shares en uitgebreide comments"
+    },
+    "community_impact": {
+      "new_registrations": "Verhalen die leiden tot workshop aanmeldingen",
+      "repeat_participation": "Menschen die terugkomen na verhalen lezen",
+      "word_of_mouth": "Verhalen die offline gedeeld worden"
+    }
+  }
+}
